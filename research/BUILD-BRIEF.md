@@ -7,6 +7,10 @@ do not run `next build` — it would clash with the other builders). Check your 
 localhost:3000 (`chromium.launch({ channel: "chrome" })`; Playwright is in node_modules — run scripts from the
 project root).
 
+**Next.js 16 differs from what you remember** (see `AGENTS.md`). Before writing route files, read the relevant
+guides in `node_modules/next/dist/docs/` (e.g. `app/` → layouts, pages, dynamic routes / `generateStaticParams`,
+`params` is a Promise, metadata, not-found). Heed deprecation notices.
+
 The client is **Bali Majesty Tour** (balimajestytour.com), a Bali tour operator: private day tours, multi-day
 packages, honeymoon packages, Nusa Penida trips, activities/ATV, car hire with driver. Three previews are being
 built in parallel, each a faithful rebuild of one Framer template with the client's content:

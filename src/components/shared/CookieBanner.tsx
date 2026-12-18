@@ -53,7 +53,7 @@ export function CookieBanner() {
       role="dialog"
       aria-modal="false"
       aria-labelledby="cookie-title"
-      className="z-cookie fixed inset-x-0 bottom-0 p-3 sm:p-4 md:left-auto md:right-4 md:max-w-lg"
+      className="z-cookie fixed inset-x-0 bottom-0 outline-none p-3 sm:p-4 md:left-auto md:right-4 md:max-w-lg"
     >
       <div className="r-md border border-line bg-surface p-5 text-ink shadow-[0_-2px_30px_rgba(0,0,0,0.16)] sm:p-6">
         <h2 id="cookie-title" className="display text-xl">

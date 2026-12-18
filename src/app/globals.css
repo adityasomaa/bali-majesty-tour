@@ -120,4 +120,33 @@
   .display { font-family: var(--f-display); }
   .bg-gold { background-color: var(--c-gold); }
   .text-ongold { color: var(--c-ongold); }
+
+  /* Screen-reader-only text (used by the shared DateField). */
+  .sr-only-x {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* The shared <Reveal>. */
+  .reveal {
+    opacity: 0;
+    transform: translate3d(var(--reveal-x, 0), var(--reveal-y, 16px), 0);
+    transition:
+      opacity 0.8s var(--ease-out-quint),
+      transform 0.8s var(--ease-out-quint);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal[data-shown="true"] {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
 }
