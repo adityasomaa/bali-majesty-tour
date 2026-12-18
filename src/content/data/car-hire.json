@@ -1,0 +1,387 @@
+{
+ "title": "Car Hire with Driver in Bali",
+ "metaDescription": "Hire a car with a driver in Bali from Bali Majesty Tour: cars, minivans and buses, by the full day, half day or self-drive, at affordable rates.",
+ "intro": [
+  "Car hire in Bali with a complete fleet at affordable rates, from Bali Majesty Tour & Rent Car.",
+  "Make your Bali holiday even more relaxed by exploring the island on your own terms. Travel by private air-conditioned car or minivan with an English-speaking driver. Full-day car hire is charged per car, according to the rates below.",
+  "You can choose your own destinations for the day without a fixed itinerary. Pickup and fuel are included. See the service areas under What's included.",
+  "We also offer airport pickups, hotel transfers and half-day hire to suit your plans in Bali. Have a look at our recommended itineraries and popular Bali tours for ideas for your holiday.",
+  "Bali Majesty Tour has been providing car hire in Bali, with a driver or self-drive, for more than 8 years. That experience has taught us how to look after our customers better. Our fleet is complete and well maintained, and our prices are relatively lower than our competitors'."
+ ],
+ "features": [
+  {
+   "title": "Affordable rates",
+   "text": "Our prices are lower than many others."
+  },
+  {
+   "title": "Complete fleet",
+   "text": "A full range of vehicles: book the one that fits your needs."
+  },
+  {
+   "title": "Professional drivers",
+   "text": "Our drivers are very friendly and experienced."
+  },
+  {
+   "title": "Well-maintained vehicles",
+   "text": "Every vehicle is serviced regularly."
+  }
+ ],
+ "image": "https://balimajestytour.com/wp-content/uploads/2024/07/all-car.jpg",
+ "vehicles": [
+  {
+   "name": "Bus (45 seats)",
+   "seats": "45 seats",
+   "image": "https://balimajestytour.com/wp-content/uploads/2022/09/bus-pariwisata.png",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 2,700,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 2,100,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Bus (35 seats)",
+   "seats": "35 seats",
+   "image": "https://balimajestytour.com/wp-content/uploads/2022/09/Medium-Bus-1.png",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 1,850,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 1,400,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Bus (30 seats)",
+   "seats": "30 seats",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 1,700,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 1,200,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Toyota Hiace",
+   "seats": "12 seats with luggage, 15 without",
+   "image": "https://balimajestytour.com/wp-content/uploads/2021/11/Hiace-1.png",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 1,200,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 950,000"
+    },
+    {
+     "label": "Full-day private tour with English-speaking driver (10 hours)",
+     "price": "IDR 1,200,000 / car"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel.",
+    "Extra hours within the service area: IDR 120,000 per hour.",
+    "Trips to Klungkung, Buleleng, Karangasem or Jembrana regency: IDR 300,000 surcharge per area."
+   ],
+   "tourSlug": "hire-bali-driver-toyota-hiace"
+  },
+  {
+   "name": "Toyota Hiace Premio",
+   "seats": null,
+   "image": "https://balimajestytour.com/wp-content/uploads/2022/09/2-hiace-premio-white.png",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 1,500,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 1,000,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Isuzu Elf Long Giga (19 seats)",
+   "seats": "19 seats",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 1,400,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 1,000,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Isuzu Elf Short",
+   "seats": null,
+   "image": "https://balimajestytour.com/wp-content/uploads/2021/11/elg-short.png",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 900,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 700,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Toyota Alphard Transformer",
+   "seats": null,
+   "image": "https://balimajestytour.com/wp-content/uploads/2021/11/alphard.png",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 2,600,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 2,100,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Toyota Fortuner",
+   "seats": null,
+   "image": "https://balimajestytour.com/wp-content/uploads/2024/05/Toyota-Fortuner-Legender-2023-1-wpv_600x_center_center.webp",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 1,500,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 1,100,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Toyota Innova Reborn",
+   "seats": "5 seats with luggage",
+   "image": "https://balimajestytour.com/wp-content/uploads/2021/11/reborn.png",
+   "rates": [
+    {
+     "label": "Full day with driver (12 hours)",
+     "price": "IDR 900,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 750,000"
+    },
+    {
+     "label": "Self-drive, automatic (24 hours)",
+     "price": "IDR 500,000"
+    },
+    {
+     "label": "Full-day private tour with English-speaking driver (10 hours)",
+     "price": "IDR 950,000 / car"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel.",
+    "Extra hours within the service area: IDR 90,000 per hour.",
+    "Trips to Klungkung, Buleleng, Karangasem or Jembrana regency: IDR 275,000 surcharge per area."
+   ],
+   "tourSlug": "hire-bali-driver-toyota-innova"
+  },
+  {
+   "name": "Mitsubishi Xpander",
+   "seats": null,
+   "image": "https://balimajestytour.com/wp-content/uploads/2023/10/mitsubishi_mitsubishi_full07.webp",
+   "rates": [
+    {
+     "label": "Full day with driver (11 hours)",
+     "price": "IDR 800,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 600,000"
+    },
+    {
+     "label": "Self-drive, automatic (24 hours)",
+     "price": "IDR 400,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Toyota Avanza",
+   "seats": "4 seats with luggage",
+   "image": "https://balimajestytour.com/wp-content/uploads/2026/08/avanza-berapa-cc.png",
+   "rates": [
+    {
+     "label": "Full day with driver (11 hours)",
+     "price": "IDR 650,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 450,000"
+    },
+    {
+     "label": "Self-drive, automatic (24 hours)",
+     "price": "IDR 300,000"
+    },
+    {
+     "label": "Full-day private tour with English-speaking driver (10 hours)",
+     "price": "IDR 650,000 / car"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel.",
+    "Extra hours within the service area: IDR 50,000 per hour.",
+    "Trips to Klungkung, Buleleng, Karangasem or Jembrana regency: IDR 275,000 surcharge per area."
+   ],
+   "tourSlug": "bali-private-car-hire"
+  },
+  {
+   "name": "Daihatsu Xenia",
+   "seats": null,
+   "image": "https://balimajestytour.com/wp-content/uploads/2026/08/file.png",
+   "rates": [
+    {
+     "label": "Full day with driver (11 hours)",
+     "price": "IDR 650,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 450,000"
+    },
+    {
+     "label": "Self-drive, automatic (24 hours)",
+     "price": "IDR 300,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  },
+  {
+   "name": "Suzuki APV",
+   "seats": "5 seats with luggage",
+   "image": "https://balimajestytour.com/wp-content/uploads/2021/11/apv.png",
+   "rates": [
+    {
+     "label": "Full day with driver (11 hours)",
+     "price": "IDR 650,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 450,000"
+    },
+    {
+     "label": "Self-drive, manual (24 hours)",
+     "price": "IDR 300,000"
+    },
+    {
+     "label": "Full-day private tour with English-speaking driver (10 hours)",
+     "price": "IDR 650,000 / car"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel.",
+    "Extra hours within the service area: IDR 50,000 per hour.",
+    "Trips to Klungkung, Buleleng, Karangasem or Jembrana regency: IDR 275,000 surcharge per area."
+   ],
+   "tourSlug": "bali-private-car-hire-2"
+  },
+  {
+   "name": "Suzuki Ertiga",
+   "seats": null,
+   "image": "https://balimajestytour.com/wp-content/uploads/2024/05/6cd2e0d6-eb0a-43db-a532-35408f33b883.jpeg",
+   "rates": [
+    {
+     "label": "Full day with driver (11 hours)",
+     "price": "IDR 650,000"
+    },
+    {
+     "label": "Half day with driver (6 hours)",
+     "price": "IDR 450,000"
+    },
+    {
+     "label": "Self-drive, automatic (24 hours)",
+     "price": "IDR 300,000"
+    }
+   ],
+   "notes": [
+    "Full-day and half-day rates include the driver and fuel."
+   ]
+  }
+ ],
+ "included": [
+  "Hotel pickup and drop-off in a private, fully air-conditioned car",
+  "Experienced English-speaking driver who acts as your local guide",
+  "Fuel and parking fees",
+  "Bottled mineral water each day (Avanza, APV and Innova)",
+  "10 hours of service in Ubud, Badung, Denpasar, Gianyar, Bangli and Tabanan",
+  "Government tax"
+ ],
+ "excluded": [
+  "Entrance tickets to the places you visit",
+  "Personal expenses"
+ ],
+ "pickupAreas": "Airport, or your hotel in Kuta, Sanur, Seminyak, Legian, Canggu, Tuban, Jimbaran, Kerobokan, Nusa Dua, Tanjung Benoa, Pecatu, Ubud or Denpasar.",
+ "terms": [
+  "Hire with a driver is counted as 10 hours. Time beyond that is charged as overtime per hour: one hour of overtime costs 10% of the vehicle's daily rate.",
+  "If you don't use the full 10 hours in a day, the remaining time can't be carried over to the next day.",
+  "If the pickup or drop-off location differs from the one given at booking, an extra charge may apply.",
+  "Please tell us about any change to your booking, such as a new pickup or drop-off location, pickup time or date.",
+  "Special requests such as a baby car seat or an English-speaking driver depend on availability.",
+  "We may refuse a booking if a customer is rude, insulting, abusive or violent, or if the number of passengers exceeds the vehicle's capacity.",
+  "Damage to the vehicle in an accident caused by the driver, intentionally or not, is fully Bali Majesty Tour's responsibility.",
+  "Damage to the vehicle in an accident caused by the renter or passengers, intentionally or not, is fully the renter's or passengers' responsibility.",
+  "Rental prices do not include life insurance or accident insurance.",
+  "Private hire: there are no other participants, only you and your companions.",
+  "Payment is collected on arrival, in cash or via PayPal or a credit card link.",
+  "Cancellation 2 × 24 hours or more before the booking date: no cancellation fee.",
+  "Cancellation less than 1 × 24 hours before the booking date: 50% of the vehicle's daily rate.",
+  "Cancellation on the day of hire: one full day's rate.",
+  "Cancelling or shortening the hours or days of the original booking is charged in full, as per the original booking."
+ ],
+ "sourceUrls": [
+  "https://balimajestytour.com/rent-car/",
+  "https://balimajestytour.com/rates-vehicles/",
+  "https://balimajestytour.com/syarat-ketentuan/"
+ ]
+}

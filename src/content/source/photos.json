@@ -1,0 +1,4310 @@
+{
+ "count": 342,
+ "totalMB": 109.5,
+ "failed": [
+  "https://balimajestytour.com/wp-content/uploads/2022/04/6-1.jpg HTTP 404",
+  "https://balimajestytour.com/wp-content/uploads/2022/04/9-1.jpg HTTP 404",
+  "https://balimajestytour.com/wp-content/uploads/2022/04/10-2.jpg HTTP 404",
+  "https://balimajestytour.com/wp-content/uploads/2022/04/bc.jpg HTTP 404"
+ ],
+ "photos": [
+  {
+   "file": "scratch/photos-raw/private-car-hire-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/avanza.jpg",
+   "width": 1920,
+   "height": 1283,
+   "bytes": 1219579,
+   "alt": "avanza",
+   "mediaId": 10992,
+   "usedBy": [
+    "tour:bali-private-car-hire"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/27-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 120618,
+   "alt": "27 (2)",
+   "mediaId": 11041,
+   "usedBy": [
+    "tour:bali-private-car-hire"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/1-10.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 393748,
+   "alt": "1 (10)",
+   "mediaId": 11042,
+   "usedBy": [
+    "tour:bali-private-car-hire"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/2-10.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 228286,
+   "alt": "2 (10)",
+   "mediaId": 11043,
+   "usedBy": [
+    "tour:bali-private-car-hire"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/3-9.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 185146,
+   "alt": "3 (9)",
+   "mediaId": 11044,
+   "usedBy": [
+    "tour:bali-private-car-hire"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/24-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 218103,
+   "alt": "24 (2)",
+   "mediaId": 11045,
+   "usedBy": [
+    "tour:bali-private-car-hire"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/25-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 183766,
+   "alt": "25 (2)",
+   "mediaId": 11046,
+   "usedBy": [
+    "tour:bali-private-car-hire"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/avanza-1.jpg",
+   "width": 1920,
+   "height": 1283,
+   "bytes": 1555245,
+   "alt": "avanza",
+   "mediaId": 10993,
+   "usedBy": [
+    "tour:bali-private-car-hire-2"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/26-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 114392,
+   "alt": "26 (2)",
+   "mediaId": 11052,
+   "usedBy": [
+    "tour:bali-private-car-hire-2"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/8-7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 217133,
+   "alt": "8 (7)",
+   "mediaId": 11048,
+   "usedBy": [
+    "tour:bali-private-car-hire-2"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/9-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 456156,
+   "alt": "9 (4)",
+   "mediaId": 11049,
+   "usedBy": [
+    "tour:bali-private-car-hire-2"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/10-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 449641,
+   "alt": "10 (4)",
+   "mediaId": 11050,
+   "usedBy": [
+    "tour:bali-private-car-hire-2"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/11-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 495659,
+   "alt": "11 (5)",
+   "mediaId": 11051,
+   "usedBy": [
+    "tour:bali-private-car-hire-2"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-hire-2-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/06/12-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 386306,
+   "alt": "12 (4)",
+   "mediaId": 11053,
+   "usedBy": [
+    "tour:bali-private-car-hire-2"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/innova.jpg",
+   "width": 1920,
+   "height": 1283,
+   "bytes": 1281346,
+   "alt": "innova",
+   "mediaId": 10991,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/4-8.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 215872,
+   "alt": "4 (8)",
+   "mediaId": 10948,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/5-9.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 269611,
+   "alt": "5 (9)",
+   "mediaId": 10949,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/6-8.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 284339,
+   "alt": "6 (8)",
+   "mediaId": 10950,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/7-9.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 313658,
+   "alt": "7 (9)",
+   "mediaId": 10951,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/13-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 243357,
+   "alt": "13 (3)",
+   "mediaId": 10952,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/16-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 195038,
+   "alt": "16 (2)",
+   "mediaId": 10953,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-innova-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/20-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 216370,
+   "alt": "20 (2)",
+   "mediaId": 10954,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-innova"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-hiace-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/hiace1-1.jpg",
+   "width": 1920,
+   "height": 1283,
+   "bytes": 894776,
+   "alt": "hiace1",
+   "mediaId": 10994,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-hiace"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-hiace-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/Rental-Toyota-Hiace-di-Makassar.jpg",
+   "width": 1024,
+   "height": 683,
+   "bytes": 83995,
+   "alt": "Rental-Toyota-Hiace-di-Makassar",
+   "mediaId": 10940,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-hiace"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-hiace-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/21-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 205211,
+   "alt": "21 (2)",
+   "mediaId": 10943,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-hiace"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/hire-bali-driver-toyota-hiace-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/23-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 124332,
+   "alt": "23 (2)",
+   "mediaId": 10944,
+   "usedBy": [
+    "tour:hire-bali-driver-toyota-hiace"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/25.jpg",
+   "width": 670,
+   "height": 446,
+   "bytes": 73690,
+   "alt": "25",
+   "mediaId": 10252,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/102.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 283890,
+   "alt": "102",
+   "mediaId": 10238,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/103.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 280017,
+   "alt": "103",
+   "mediaId": 10239,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/104.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 208164,
+   "alt": "104",
+   "mediaId": 10240,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/105.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 297555,
+   "alt": "105",
+   "mediaId": 10241,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/106.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 315476,
+   "alt": "106",
+   "mediaId": 10242,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/107.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 373793,
+   "alt": "107",
+   "mediaId": 10243,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-jeep-tour-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/108.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 281991,
+   "alt": "108",
+   "mediaId": 10244,
+   "usedBy": [
+    "tour:mount-batur-sunrise-jeep-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/one-day-trip-east-nusa-penida-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/diamond-beach-stairs-nusa-penida.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 182779,
+   "alt": "diamond-beach-stairs-nusa-penida",
+   "mediaId": 10225,
+   "usedBy": [
+    "tour:one-day-trip-east-nusa-penida"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/one-day-trip-east-nusa-penida-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/11-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 497317,
+   "alt": "11 (2)",
+   "mediaId": 10226,
+   "usedBy": [
+    "tour:one-day-trip-east-nusa-penida"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/one-day-trip-east-nusa-penida-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/13-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 320814,
+   "alt": "13 (2)",
+   "mediaId": 10227,
+   "usedBy": [
+    "tour:one-day-trip-east-nusa-penida"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/one-day-trip-east-nusa-penida-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/14-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 421470,
+   "alt": "14 (1)",
+   "mediaId": 10228,
+   "usedBy": [
+    "tour:one-day-trip-east-nusa-penida"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/one-day-trip-east-nusa-penida-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/94.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 507244,
+   "alt": "94",
+   "mediaId": 10229,
+   "usedBy": [
+    "tour:one-day-trip-east-nusa-penida"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/one-day-trip-east-nusa-penida-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/95.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 516947,
+   "alt": "95",
+   "mediaId": 10230,
+   "usedBy": [
+    "tour:one-day-trip-east-nusa-penida"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/tanahlot1.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 342123,
+   "alt": "tanahlot1",
+   "mediaId": 6745,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/29.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 373493,
+   "alt": "29",
+   "mediaId": 10033,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:bali-honeymoon-7-days-6-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/05/5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 366283,
+   "alt": "5",
+   "mediaId": 10059,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-7-days-6-nights",
+    "tour:bali-tour-package-5-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/05/26.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 539402,
+   "alt": "26",
+   "mediaId": 10060,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-7-days-6-nights",
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-4-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/05/11.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 474727,
+   "alt": "11",
+   "mediaId": 10061,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-7-days-6-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/24.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 454862,
+   "alt": "24",
+   "mediaId": 10057,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-honeymoon-7-days-6-nights",
+    "tour:bali-tour-package-5-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/9.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 438432,
+   "alt": "9",
+   "mediaId": 10056,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-5-days",
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/10.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 449372,
+   "alt": "10",
+   "mediaId": 10055,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-5-days",
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/23.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 317336,
+   "alt": "23",
+   "mediaId": 10049,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-honeymoon-7-days-6-nights",
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-4-days",
+    "tour:bali-tour-package-3-days",
+    "tour:jati-luwih-bedugul-and-tanah-lot",
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-10.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/17.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 449420,
+   "alt": "17",
+   "mediaId": 10037,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:ubud-kintamani-tour",
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-11.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/28.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 406474,
+   "alt": "28",
+   "mediaId": 10038,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:bali-honeymoon-7-days-6-nights",
+    "tour:bali-tour-package-4-days",
+    "tour:bali-tour-package-2-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-12.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 290346,
+   "alt": "7",
+   "mediaId": 10039,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:bali-honeymoon-7-days-6-nights",
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-4-days",
+    "tour:bali-tour-package-3-days",
+    "tour:bali-tour-package-2-days",
+    "tour:ubud-kintamani-tour",
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-7-days-6-nights-13.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/1-9.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 286960,
+   "alt": "1 (9)",
+   "mediaId": 10782,
+   "usedBy": [
+    "tour:bali-tour-package-7-days-6-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-4-days",
+    "tour:nusa-lembongan-day-activity",
+    "tour:bali-tour-package-3-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/02/relax-on-the-pool-at-viceroy-bali.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 297349,
+   "alt": "relax-on-the-pool-at-viceroy-bali",
+   "mediaId": 11344,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/02/WhatsApp-Image-2023-09-14-at-22.58.51-1.jpeg",
+   "width": 960,
+   "height": 719,
+   "bytes": 76555,
+   "alt": "WhatsApp Image 2023-09-14 at 22.58.51",
+   "mediaId": 10078,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-5-days-4-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 411026,
+   "alt": "2",
+   "mediaId": 10035,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:bali-tour-package-4-days",
+    "tour:bali-tour-package-2-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/28-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 406474,
+   "alt": "28",
+   "mediaId": 10054,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-tour-package-3-days",
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 231926,
+   "alt": "3",
+   "mediaId": 10041,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:bali-honeymoon-7-days-6-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/4-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 422669,
+   "alt": "4 (1)",
+   "mediaId": 10040,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:bali-honeymoon-7-days-6-nights",
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-4-days",
+    "tour:bali-tour-package-3-days",
+    "tour:bali-tour-package-2-days",
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/25.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 354978,
+   "alt": "25",
+   "mediaId": 10043,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:tanah-lot-uluwatu-tour",
+    "tour:bali-ayung-rafting-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-4-days-3-nights-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/05f40303-c194-4e50-90ef-d8a8054dc51a.jpg",
+   "width": 888,
+   "height": 636,
+   "bytes": 128971,
+   "alt": "05f40303-c194-4e50-90ef-d8a8054dc51a",
+   "mediaId": 7305,
+   "usedBy": [
+    "tour:bali-honeymoon-4-days-3-nights",
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-honeymoon-7-days-6-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-5-days-4-nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/Islands-for-Your-Honeymoon-1.jpg",
+   "width": 1200,
+   "height": 801,
+   "bytes": 146476,
+   "alt": "bali – majesty – tour – packages – honeymoon",
+   "mediaId": 10019,
+   "usedBy": [
+    "tour:bali-honeymoon-5-days-4-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-5-days-4-nights-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/affd4156-d4fc-48c5-b12a-fcbdf46e8363.jpeg",
+   "width": 1600,
+   "height": 1136,
+   "bytes": 260443,
+   "alt": "affd4156-d4fc-48c5-b12a-fcbdf46e8363",
+   "mediaId": 9560,
+   "usedBy": [
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-6days-5nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-5-days-4-nights-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/14.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 432559,
+   "alt": "14",
+   "mediaId": 10048,
+   "usedBy": [
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-tour-package-3-days",
+    "tour:jati-luwih-bedugul-and-tanah-lot",
+    "tour:bali-ayung-rafting-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-5-days-4-nights-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/12.1-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 323026,
+   "alt": "12.1 (5)",
+   "mediaId": 10050,
+   "usedBy": [
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-tour-package-5days-4nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-5-days-4-nights-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/4-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 407452,
+   "alt": "4",
+   "mediaId": 10053,
+   "usedBy": [
+    "tour:bali-honeymoon-5-days-4-nights",
+    "tour:bali-tour-package-5days-4nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-1.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/e242a26a-5006-425e-b0b3-767557dd7246.webp",
+   "width": 848,
+   "height": 565,
+   "bytes": 124450,
+   "alt": "e242a26a-5006-425e-b0b3-767557dd7246",
+   "mediaId": 9413,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/kuber-atv-ride.jpg",
+   "width": 720,
+   "height": 720,
+   "bytes": 108959,
+   "alt": "kuber-atv-ride",
+   "mediaId": 10532,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/kuber-atv-ride3.jpg",
+   "width": 720,
+   "height": 720,
+   "bytes": 135423,
+   "alt": "kuber-atv-ride3",
+   "mediaId": 10533,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/1-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 452521,
+   "alt": "1 (5)",
+   "mediaId": 10546,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/2-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 345924,
+   "alt": "2 (5)",
+   "mediaId": 10547,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/3-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 384768,
+   "alt": "3 (5)",
+   "mediaId": 10548,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/4-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 515235,
+   "alt": "4 (4)",
+   "mediaId": 10549,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/5-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 502660,
+   "alt": "5 (5)",
+   "mediaId": 10550,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/6-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 432585,
+   "alt": "6 (4)",
+   "mediaId": 10551,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-10.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/7-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 510744,
+   "alt": "7 (5)",
+   "mediaId": 10552,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-11.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/8-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 464382,
+   "alt": "8 (4)",
+   "mediaId": 10553,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-12.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/9-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 437170,
+   "alt": "9 (2)",
+   "mediaId": 10554,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-13.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/10-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 493157,
+   "alt": "10 (2)",
+   "mediaId": 10555,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/kuber-atv-ride-14.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/11-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 501955,
+   "alt": "11 (3)",
+   "mediaId": 10556,
+   "usedBy": [
+    "tour:kuber-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/ticbali-single-jambe-asri-atv-ride.jpg",
+   "width": 1042,
+   "height": 687,
+   "bytes": 636641,
+   "alt": "ticbali-single-jambe-asri-atv ride",
+   "mediaId": 10443,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/batubulan-atv-ride.jpg",
+   "width": 720,
+   "height": 480,
+   "bytes": 71185,
+   "alt": "batubulan-atv-ride",
+   "mediaId": 10535,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/batubulan-atv-ride-3.jpg",
+   "width": 720,
+   "height": 480,
+   "bytes": 75365,
+   "alt": "batubulan-atv-ride-3",
+   "mediaId": 10536,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/2-8.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 469612,
+   "alt": "2 (8)",
+   "mediaId": 10597,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/3-8.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 375658,
+   "alt": "3 (8)",
+   "mediaId": 10598,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/4-7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 377139,
+   "alt": "4 (7)",
+   "mediaId": 10599,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/5-8.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 260596,
+   "alt": "5 (8)",
+   "mediaId": 10600,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/6-7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 407447,
+   "alt": "6 (7)",
+   "mediaId": 10601,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/7-8.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 396958,
+   "alt": "7 (8)",
+   "mediaId": 10602,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-10.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/8-6.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 370416,
+   "alt": "8 (6)",
+   "mediaId": 10603,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-11.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/9-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 254652,
+   "alt": "9 (3)",
+   "mediaId": 10604,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-12.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/10-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 436700,
+   "alt": "10 (3)",
+   "mediaId": 10605,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/batubulan-atv-ride-13.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/11-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 327897,
+   "alt": "11 (4)",
+   "mediaId": 10606,
+   "usedBy": [
+    "tour:batubulan-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/283731249_1927269290995624_2513612695064191879_n.jpg",
+   "width": 822,
+   "height": 540,
+   "bytes": 113927,
+   "alt": "283731249_1927269290995624_2513612695064191879_n",
+   "mediaId": 10446,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/1-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 515298,
+   "alt": "1 (3)",
+   "mediaId": 10467,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/2-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 440456,
+   "alt": "2 (3)",
+   "mediaId": 10468,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/3-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 531188,
+   "alt": "3 (3)",
+   "mediaId": 10469,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/4-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 479850,
+   "alt": "4 (2)",
+   "mediaId": 10470,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/5-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 341589,
+   "alt": "5 (3)",
+   "mediaId": 10471,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/6-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 308216,
+   "alt": "6 (3)",
+   "mediaId": 10472,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/7-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 468162,
+   "alt": "7 (3)",
+   "mediaId": 10473,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tampak-siring-atv-ride-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/8-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 346317,
+   "alt": "8 (2)",
+   "mediaId": 10474,
+   "usedBy": [
+    "tour:tampak-siring-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/c61589e7-4bda-4c9e-aaee-0be3ab16c39f-1616590077914-becaa1fb283c6253981c0dbef39d2f17-1-1024x683-1.jpg",
+   "width": 1024,
+   "height": 683,
+   "bytes": 142241,
+   "alt": "c61589e7-4bda-4c9e-aaee-0be3ab16c39f-1616590077914-becaa1fb283c6253981c0dbef39d2f17-1-1024×683",
+   "mediaId": 10450,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/1-6.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 502755,
+   "alt": "1 (6)",
+   "mediaId": 10476,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/2-6.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 370106,
+   "alt": "2 (6)",
+   "mediaId": 10477,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/3-6.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 460116,
+   "alt": "3 (6)",
+   "mediaId": 10478,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/4-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 390269,
+   "alt": "4 (5)",
+   "mediaId": 10479,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/6-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 493917,
+   "alt": "6 (5)",
+   "mediaId": 10480,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/7-6.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 398831,
+   "alt": "7 (6)",
+   "mediaId": 10481,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/4-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 451909,
+   "alt": "4 (3)",
+   "mediaId": 10485,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting",
+    "tour:atv-ride-and-bali-swing",
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/3-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 469392,
+   "alt": "3 (4)",
+   "mediaId": 10484,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting",
+    "tour:atv-ride-and-bali-swing",
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-10.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/2-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 420958,
+   "alt": "2 (4)",
+   "mediaId": 10483,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting",
+    "tour:atv-ride-and-bali-swing",
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-ubud-rafting-11.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/1-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 470831,
+   "alt": "1 (4)",
+   "mediaId": 10482,
+   "usedBy": [
+    "tour:atv-ride-and-ubud-rafting",
+    "tour:atv-ride-and-bali-swing",
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-bali-swing-1.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/Lotus-3188246902.webp",
+   "width": 750,
+   "height": 500,
+   "bytes": 103368,
+   "alt": "Lotus-3188246902",
+   "mediaId": 10454,
+   "usedBy": [
+    "tour:atv-ride-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-bali-swing-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/1-7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 439329,
+   "alt": "1 (7)",
+   "mediaId": 10487,
+   "usedBy": [
+    "tour:atv-ride-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-bali-swing-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/2-7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 496677,
+   "alt": "2 (7)",
+   "mediaId": 10488,
+   "usedBy": [
+    "tour:atv-ride-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-bali-swing-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/4-6.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 367901,
+   "alt": "4 (6)",
+   "mediaId": 10490,
+   "usedBy": [
+    "tour:atv-ride-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-bali-swing-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/5-7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 551637,
+   "alt": "5 (7)",
+   "mediaId": 10492,
+   "usedBy": [
+    "tour:atv-ride-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-bali-swing-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/8-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 340829,
+   "alt": "8 (5)",
+   "mediaId": 10495,
+   "usedBy": [
+    "tour:atv-ride-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-bali-swing-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/3-7.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 371964,
+   "alt": "3 (7)",
+   "mediaId": 10489,
+   "usedBy": [
+    "tour:atv-ride-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/singapadu-atv-ride-1.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/ATV-Bali-Ubud-by-Abiansila-Adventure-42d600a8-b506-4dc9-bd4f-be6b97de4b5e.webp",
+   "width": 1080,
+   "height": 720,
+   "bytes": 134592,
+   "alt": "ATV-Bali-Ubud-by-Abiansila-Adventure-42d600a8-b506-4dc9-bd4f-be6b97de4b5e",
+   "mediaId": 10426,
+   "usedBy": [
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/singapadu-atv-ride-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/5-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 451708,
+   "alt": "5 (4)",
+   "mediaId": 10497,
+   "usedBy": [
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/singapadu-atv-ride-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/7-4.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 456766,
+   "alt": "7 (4)",
+   "mediaId": 10498,
+   "usedBy": [
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/singapadu-atv-ride-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/8-3.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 559567,
+   "alt": "8 (3)",
+   "mediaId": 10499,
+   "usedBy": [
+    "tour:singapadu-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-6-days-5-nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/Romantic-Getaway-to-Bali_-5-days-in-Paradise-JustWravel-1683633336-scaled.jpg",
+   "width": 2560,
+   "height": 1709,
+   "bytes": 505590,
+   "alt": "Romantic-Getaway-to-Bali_-5-days-in-Paradise-JustWravel-1683633336",
+   "mediaId": 10080,
+   "usedBy": [
+    "tour:bali-honeymoon-6-days-5-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-6-days-5-nights-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/7-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 291623,
+   "alt": "7 (1)",
+   "mediaId": 10058,
+   "usedBy": [
+    "tour:bali-honeymoon-6-days-5-nights",
+    "tour:bali-honeymoon-7-days-6-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-6-days-5-nights-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/16-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 466009,
+   "alt": "16",
+   "mediaId": 10051,
+   "usedBy": [
+    "tour:bali-honeymoon-6-days-5-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-6days-5nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/nusapenida-2.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 258670,
+   "alt": "nusapenida-2",
+   "mediaId": 7302,
+   "usedBy": [
+    "tour:bali-tour-package-6days-5nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-6days-5nights-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/2-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 585643,
+   "alt": "2 (1)",
+   "mediaId": 10045,
+   "usedBy": [
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-tour-package-4days-3nights",
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-6days-5nights-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/16.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 466009,
+   "alt": "16",
+   "mediaId": 10042,
+   "usedBy": [
+    "tour:bali-tour-package-6days-5nights",
+    "tour:bali-tour-package-3days-2nights",
+    "tour:bali-tour-package-4-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5days-4nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/2017_03_20_23739_1489984971._large.jpg",
+   "width": 1360,
+   "height": 910,
+   "bytes": 250500,
+   "alt": "",
+   "mediaId": 6492,
+   "usedBy": [
+    "tour:bali-tour-package-5days-4nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5days-4nights-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/16-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 466009,
+   "alt": "16",
+   "mediaId": 10047,
+   "usedBy": [
+    "tour:bali-tour-package-5days-4nights",
+    "tour:bali-instagram-tour",
+    "tour:bali-tour-package-3-days",
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5days-4nights-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/15.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 468614,
+   "alt": "15",
+   "mediaId": 10046,
+   "usedBy": [
+    "tour:bali-tour-package-5days-4nights",
+    "tour:tanah-lot-uluwatu-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-4days-3nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2017/01/kecak-dance-at-uluwatu-temple-bemyguest-kecak-dance-story.jpg",
+   "width": 1084,
+   "height": 720,
+   "bytes": 148783,
+   "alt": "kecak-dance-at-uluwatu-temple-bemyguest-kecak-dance-story",
+   "mediaId": 5457,
+   "usedBy": [
+    "tour:bali-tour-package-4days-3nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-4days-3nights-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/6.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 230452,
+   "alt": "6",
+   "mediaId": 10036,
+   "usedBy": [
+    "tour:bali-tour-package-4days-3nights",
+    "tour:bali-tour-package-3days-2nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-3days-2nights-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/IMG_8596-3.jpg",
+   "width": 1200,
+   "height": 785,
+   "bytes": 1116345,
+   "alt": "",
+   "mediaId": 7287,
+   "usedBy": [
+    "tour:bali-tour-package-3days-2nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-7-days-6-nights-1.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/11/e39606da-7d3b-4efb-95c6-e13624b339eb-1616224631233-788276806ccb4729093180ea4ea60529.webp",
+   "width": 1152,
+   "height": 768,
+   "bytes": 293104,
+   "alt": "e39606da-7d3b-4efb-95c6-e13624b339eb-1616224631233-788276806ccb4729093180ea4ea60529",
+   "mediaId": 10081,
+   "usedBy": [
+    "tour:bali-honeymoon-7-days-6-nights"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-charter-with-english-speakin-1.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/bali-private-car-hire-with-driver-1913856.webp",
+   "width": 1500,
+   "height": 1001,
+   "bytes": 170618,
+   "alt": "bali-private-car-hire-with-driver-1913856",
+   "mediaId": 10083,
+   "usedBy": [
+    "tour:bali-private-car-charter-with-english-speaking-driver"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-charter-with-english-speakin-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/WhatsApp-Image-2019-11-27-at-21.08.56.jpeg",
+   "width": 1280,
+   "height": 915,
+   "bytes": 225859,
+   "alt": "WhatsApp Image 2019-11-27 at 21.08.56",
+   "mediaId": 7086,
+   "usedBy": [
+    "tour:bali-private-car-charter-with-english-speaking-driver"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-charter-with-english-speakin-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/1200-x-800.jpeg",
+   "width": 1024,
+   "height": 683,
+   "bytes": 217001,
+   "alt": "1200 x 800",
+   "mediaId": 7093,
+   "usedBy": [
+    "tour:bali-private-car-charter-with-english-speaking-driver"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-charter-with-english-speakin-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/bali-private-car-charter.jpg",
+   "width": 1140,
+   "height": 760,
+   "bytes": 172208,
+   "alt": "bali-private-car-charter",
+   "mediaId": 7091,
+   "usedBy": [
+    "tour:bali-private-car-charter-with-english-speaking-driver"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-charter-with-english-speakin-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/WhatsApp-Image-2023-03-17-at-14.37.59-1.jpeg",
+   "width": 1600,
+   "height": 1200,
+   "bytes": 750199,
+   "alt": "WhatsApp Image 2023-03-17 at 14.37.59 (1)",
+   "mediaId": 9601,
+   "usedBy": [
+    "tour:bali-private-car-charter-with-english-speaking-driver"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/private-car-charter-with-english-speakin-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/WhatsApp-Image-2023-04-09-at-10.38.59.jpeg",
+   "width": 1280,
+   "height": 960,
+   "bytes": 130400,
+   "alt": "WhatsApp Image 2023-04-09 at 10.38.59",
+   "mediaId": 9602,
+   "usedBy": [
+    "tour:bali-private-car-charter-with-english-speaking-driver"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/Landsekap-air-terjun-Banyumala.-Pada-saat-saat-tertentu-pelangi-akan-muncul-di-dasar-air-terjun-menambah-keindahan..jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 1003155,
+   "alt": "Landsekap-air-terjun-Banyumala.-Pada-saat-saat-tertentu-pelangi-akan-muncul-di-dasar-air-terjun-menambah-keindahan.",
+   "mediaId": 10148,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/15-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 346074,
+   "alt": "15 (1)",
+   "mediaId": 10137,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/24-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 381678,
+   "alt": "24 (1)",
+   "mediaId": 10138,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+    "tour:bali-tour-package-4-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/116.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 568305,
+   "alt": "116",
+   "mediaId": 10139,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/88.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 425373,
+   "alt": "88",
+   "mediaId": 10140,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/93.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 495015,
+   "alt": "93",
+   "mediaId": 10141,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/12.1-5.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 323026,
+   "alt": "12.1 (5)",
+   "mediaId": 10142,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/90.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 432265,
+   "alt": "90",
+   "mediaId": 10143,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+    "tour:jati-luwih-bedugul-and-tanah-lot",
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/19-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 394310,
+   "alt": "19 (1)",
+   "mediaId": 10144,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-10.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/20-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 409600,
+   "alt": "20 (1)",
+   "mediaId": 10145,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/north-bali-of-instagram-tour-the-most-be-11.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/37.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 452650,
+   "alt": "37",
+   "mediaId": 10146,
+   "usedBy": [
+    "tour:north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/instagram-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/Lempuyang-Mireia-2-1200x800.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 318459,
+   "alt": "Lempuyang-Mireia-2-1200×800",
+   "mediaId": 6750,
+   "usedBy": [
+    "tour:bali-instagram-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/instagram-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/64.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 387609,
+   "alt": "64",
+   "mediaId": 10150,
+   "usedBy": [
+    "tour:bali-instagram-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/instagram-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/66.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 409083,
+   "alt": "66",
+   "mediaId": 10152,
+   "usedBy": [
+    "tour:bali-instagram-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/instagram-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/16-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 467580,
+   "alt": "16 (1)",
+   "mediaId": 10153,
+   "usedBy": [
+    "tour:bali-instagram-tour",
+    "tour:bali-tour-package-4-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/instagram-tour-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/11.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 474727,
+   "alt": "11",
+   "mediaId": 10154,
+   "usedBy": [
+    "tour:bali-instagram-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/instagram-tour-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/aa.jpg",
+   "width": 864,
+   "height": 619,
+   "bytes": 177108,
+   "alt": "aa",
+   "mediaId": 11357,
+   "usedBy": [
+    "tour:bali-instagram-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/instagram-tour-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/lampo.jpg",
+   "width": 866,
+   "height": 618,
+   "bytes": 180388,
+   "alt": "lampo",
+   "mediaId": 11358,
+   "usedBy": [
+    "tour:bali-instagram-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5-days-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/photo6260386799742461993.jpg",
+   "width": 1104,
+   "height": 828,
+   "bytes": 271446,
+   "alt": "photo6260386799742461993",
+   "mediaId": 6905,
+   "usedBy": [
+    "tour:bali-tour-package-5-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5-days-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/92.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 519430,
+   "alt": "92",
+   "mediaId": 10208,
+   "usedBy": [
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-4-days",
+    "tour:bali-tour-package-3-days",
+    "tour:bali-tour-package-2-days",
+    "tour:tanah-lot-uluwatu-tour",
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5-days-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/121.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 347784,
+   "alt": "121",
+   "mediaId": 10207,
+   "usedBy": [
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-4-days",
+    "tour:bali-tour-package-3-days",
+    "tour:jati-luwih-bedugul-and-tanah-lot",
+    "tour:ubud-tanah-lot-tour",
+    "tour:tanah-lot-uluwatu-tour",
+    "tour:bali-ayung-rafting-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5-days-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/51.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 462138,
+   "alt": "51",
+   "mediaId": 10195,
+   "usedBy": [
+    "tour:bali-tour-package-5-days",
+    "tour:bali-tour-package-3-days",
+    "tour:ubud-kintamani-tour",
+    "tour:ubud-tanah-lot-tour",
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-5-days-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/87.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 393067,
+   "alt": "87",
+   "mediaId": 10192,
+   "usedBy": [
+    "tour:bali-tour-package-5-days",
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/romantic-sunset-dinner-cruise-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/balihaisunsetdinnercruise.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 662277,
+   "alt": "balihaisunsetdinnercruise",
+   "mediaId": 6826,
+   "usedBy": [
+    "tour:bali-romantic-sunset-dinner-cruise"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/romantic-sunset-dinner-cruise-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/18.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 258536,
+   "alt": "18",
+   "mediaId": 10127,
+   "usedBy": [
+    "tour:bali-romantic-sunset-dinner-cruise"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/romantic-sunset-dinner-cruise-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/19.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 252439,
+   "alt": "19",
+   "mediaId": 10128,
+   "usedBy": [
+    "tour:bali-romantic-sunset-dinner-cruise"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/romantic-sunset-dinner-cruise-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/20.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 296757,
+   "alt": "20",
+   "mediaId": 10129,
+   "usedBy": [
+    "tour:bali-romantic-sunset-dinner-cruise"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/romantic-sunset-dinner-cruise-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/21.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 308507,
+   "alt": "21",
+   "mediaId": 10130,
+   "usedBy": [
+    "tour:bali-romantic-sunset-dinner-cruise"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/romantic-sunset-dinner-cruise-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/Pirate-Dinner-Cruise-Bali-3.jpg",
+   "width": 700,
+   "height": 492,
+   "bytes": 323307,
+   "alt": "Pirate-Dinner-Cruise-Bali-3",
+   "mediaId": 6377,
+   "usedBy": [
+    "tour:bali-romantic-sunset-dinner-cruise"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-dua-activities-sea-walking-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/TN-Seawalker.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 539673,
+   "alt": "TN-Seawalker",
+   "mediaId": 6720,
+   "usedBy": [
+    "tour:nusa-dua-activities-sea-walking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-dua-activities-sea-walking-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/96.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 257007,
+   "alt": "96",
+   "mediaId": 10131,
+   "usedBy": [
+    "tour:nusa-dua-activities-sea-walking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-dua-activities-sea-walking-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/97.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 252103,
+   "alt": "97",
+   "mediaId": 10132,
+   "usedBy": [
+    "tour:nusa-dua-activities-sea-walking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-dua-activities-sea-walking-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/98.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 252889,
+   "alt": "98",
+   "mediaId": 10133,
+   "usedBy": [
+    "tour:nusa-dua-activities-sea-walking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-dua-activities-sea-walking-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/99-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 237039,
+   "alt": "99 (1)",
+   "mediaId": 10134,
+   "usedBy": [
+    "tour:nusa-dua-activities-sea-walking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-dua-activities-sea-walking-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/100.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 248423,
+   "alt": "100",
+   "mediaId": 10135,
+   "usedBy": [
+    "tour:nusa-dua-activities-sea-walking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-dua-activities-sea-walking-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/101.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 251662,
+   "alt": "101",
+   "mediaId": 10136,
+   "usedBy": [
+    "tour:nusa-dua-activities-sea-walking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activity-cycling-ubud-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/large_46a47d27031e033f0708587044616d0a.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 133347,
+   "alt": "large_46a47d27031e033f0708587044616d0a",
+   "mediaId": 6719,
+   "usedBy": [
+    "tour:bali-activity-cycling-ubud"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activity-cycling-ubud-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/83.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 451317,
+   "alt": "83",
+   "mediaId": 10162,
+   "usedBy": [
+    "tour:bali-activity-cycling-ubud"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activity-cycling-ubud-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/54.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 553725,
+   "alt": "54",
+   "mediaId": 10161,
+   "usedBy": [
+    "tour:bali-activity-cycling-ubud"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activity-cycling-ubud-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/53.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 447664,
+   "alt": "53",
+   "mediaId": 10160,
+   "usedBy": [
+    "tour:bali-activity-cycling-ubud"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activity-cycling-ubud-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/52.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 330357,
+   "alt": "52",
+   "mediaId": 10159,
+   "usedBy": [
+    "tour:bali-activity-cycling-ubud"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activity-cycling-ubud-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/115.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 429882,
+   "alt": "115",
+   "mediaId": 10163,
+   "usedBy": [
+    "tour:bali-activity-cycling-ubud"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/Jeff-Schwartzenberg-20170818_khk_1464_web.jpg",
+   "width": 1233,
+   "height": 823,
+   "bytes": 107183,
+   "alt": "Jeff-Schwartzenberg-20170818_khk_1464_web",
+   "mediaId": 6718,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-23-at-22.25.43.jpeg",
+   "width": 768,
+   "height": 548,
+   "bytes": 88735,
+   "alt": "WhatsApp Image 2019-11-23 at 22.25.43",
+   "mediaId": 6953,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/109.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 249337,
+   "alt": "109",
+   "mediaId": 10164,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/110.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 261769,
+   "alt": "110",
+   "mediaId": 10165,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/111.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 265139,
+   "alt": "111",
+   "mediaId": 10166,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/112.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 238271,
+   "alt": "112",
+   "mediaId": 10167,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/113.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 259050,
+   "alt": "113",
+   "mediaId": 10168,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/activities-parasailing-adventure-jet-ski-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/114.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 264855,
+   "alt": "114",
+   "mediaId": 10169,
+   "usedBy": [
+    "tour:bali-activities-parasailing-adventure-jet-ski"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/amanecer-batur.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 461689,
+   "alt": "amanecer-batur",
+   "mediaId": 6717,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-23-at-22.41.26.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 46397,
+   "alt": "WhatsApp Image 2019-11-23 at 22.41.26",
+   "mediaId": 6960,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-23-at-22.45.01.jpeg",
+   "width": 864,
+   "height": 617,
+   "bytes": 86659,
+   "alt": "WhatsApp Image 2019-11-23 at 22.45.01",
+   "mediaId": 6963,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/77.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 265566,
+   "alt": "77",
+   "mediaId": 10170,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/78.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 277069,
+   "alt": "78",
+   "mediaId": 10171,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/79.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 181671,
+   "alt": "79",
+   "mediaId": 10172,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/80.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 293442,
+   "alt": "80",
+   "mediaId": 10173,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/81.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 311908,
+   "alt": "81",
+   "mediaId": 10174,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/mount-batur-sunrise-trekking-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/82.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 186700,
+   "alt": "82",
+   "mediaId": 10175,
+   "usedBy": [
+    "tour:mount-batur-sunrise-trekking"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-4-days-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/fixedw_large_4x-1.jpg",
+   "width": 1224,
+   "height": 918,
+   "bytes": 363415,
+   "alt": "fixedw_large_4x (1)",
+   "mediaId": 6833,
+   "usedBy": [
+    "tour:bali-tour-package-4-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-4-days-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/65.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 372219,
+   "alt": "65",
+   "mediaId": 10151,
+   "usedBy": [
+    "tour:bali-tour-package-4-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/gili-sea-express-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/12363153_545798925586111_607130672271517198_o_web.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 254941,
+   "alt": "12363153_545798925586111_607130672271517198_o_web",
+   "mediaId": 6839,
+   "usedBy": [
+    "tour:bali-gili-sea-express"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/gili-sea-express-2.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/1-7-1.png",
+   "width": 700,
+   "height": 400,
+   "bytes": 442538,
+   "alt": "1-7",
+   "mediaId": 5702,
+   "usedBy": [
+    "tour:bali-gili-sea-express"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/gili-sea-express-3.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/2-9-1.png",
+   "width": 700,
+   "height": 400,
+   "bytes": 396537,
+   "alt": "2-9",
+   "mediaId": 5703,
+   "usedBy": [
+    "tour:bali-gili-sea-express"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/gili-sea-express-4.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/3-8-1.png",
+   "width": 700,
+   "height": 400,
+   "bytes": 451876,
+   "alt": "3-8",
+   "mediaId": 5704,
+   "usedBy": [
+    "tour:bali-gili-sea-express"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/gili-sea-express-5.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/4-8-2.png",
+   "width": 700,
+   "height": 400,
+   "bytes": 534748,
+   "alt": "4-8",
+   "mediaId": 5705,
+   "usedBy": [
+    "tour:bali-gili-sea-express"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/gili-sea-express-6.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/5-4-3.png",
+   "width": 700,
+   "height": 400,
+   "bytes": 475813,
+   "alt": "5-4",
+   "mediaId": 5706,
+   "usedBy": [
+    "tour:bali-gili-sea-express"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-lembongan-day-activity-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/20170520-IMG_5000.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 155601,
+   "alt": "20170520-IMG_5000",
+   "mediaId": 6721,
+   "usedBy": [
+    "tour:nusa-lembongan-day-activity"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-lembongan-day-activity-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-23-at-22.58.51.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 129873,
+   "alt": "WhatsApp Image 2019-11-23 at 22.58.51",
+   "mediaId": 6969,
+   "usedBy": [
+    "tour:nusa-lembongan-day-activity"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-lembongan-day-activity-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/118.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 443292,
+   "alt": "118",
+   "mediaId": 10176,
+   "usedBy": [
+    "tour:nusa-lembongan-day-activity"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-lembongan-day-activity-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/119.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 427946,
+   "alt": "119",
+   "mediaId": 10177,
+   "usedBy": [
+    "tour:nusa-lembongan-day-activity"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-lembongan-day-activity-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/120.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 454363,
+   "alt": "120",
+   "mediaId": 10178,
+   "usedBy": [
+    "tour:nusa-lembongan-day-activity"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-lembongan-day-activity-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/43.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 348212,
+   "alt": "43",
+   "mediaId": 10179,
+   "usedBy": [
+    "tour:nusa-lembongan-day-activity"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-lembongan-day-activity-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/PhotoPictureResizer_191124_150231672_crop_681x486.jpg",
+   "width": 681,
+   "height": 486,
+   "bytes": 86310,
+   "alt": "PhotoPictureResizer_191124_150231672_crop_681x486",
+   "mediaId": 10306,
+   "usedBy": [
+    "tour:nusa-lembongan-day-activity"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rafting-activities-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/bali-adventure.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 259108,
+   "alt": "bali-adventure",
+   "mediaId": 6722,
+   "usedBy": [
+    "tour:bali-rafting-activities"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rafting-activities-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/122.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 356649,
+   "alt": "122",
+   "mediaId": 10180,
+   "usedBy": [
+    "tour:bali-rafting-activities",
+    "tour:bali-ayung-rafting-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rafting-activities-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/123.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 309914,
+   "alt": "123",
+   "mediaId": 10181,
+   "usedBy": [
+    "tour:bali-rafting-activities",
+    "tour:bali-ayung-rafting-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rafting-activities-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/75.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 368118,
+   "alt": "75",
+   "mediaId": 10182,
+   "usedBy": [
+    "tour:bali-rafting-activities",
+    "tour:bali-ayung-rafting-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rafting-activities-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/74.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 299968,
+   "alt": "74",
+   "mediaId": 10183,
+   "usedBy": [
+    "tour:bali-rafting-activities"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-1.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/02/e242a26a-5006-425e-b0b3-767557dd7246.webp",
+   "width": 848,
+   "height": 565,
+   "bytes": 124450,
+   "alt": "e242a26a-5006-425e-b0b3-767557dd7246",
+   "mediaId": 9552,
+   "usedBy": [
+    "tour:bali-atv-ride",
+    "page:best-atv-adventure-in-bali"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-04.37.51.jpeg",
+   "width": 768,
+   "height": 549,
+   "bytes": 181531,
+   "alt": "WhatsApp Image 2019-11-24 at 04.37.51",
+   "mediaId": 6974,
+   "usedBy": [
+    "tour:bali-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/48.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 468507,
+   "alt": "48",
+   "mediaId": 10184,
+   "usedBy": [
+    "tour:bali-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/49.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 307573,
+   "alt": "49",
+   "mediaId": 10185,
+   "usedBy": [
+    "tour:bali-atv-ride",
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/47.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 354443,
+   "alt": "47",
+   "mediaId": 10186,
+   "usedBy": [
+    "tour:bali-atv-ride",
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/50.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 342454,
+   "alt": "50",
+   "mediaId": 10187,
+   "usedBy": [
+    "tour:bali-atv-ride"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/8.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 404896,
+   "alt": "8",
+   "mediaId": 10188,
+   "usedBy": [
+    "tour:bali-atv-ride",
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/safari-and-marine-park-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/bali-safari10.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 598812,
+   "alt": "bali-safari10",
+   "mediaId": 6726,
+   "usedBy": [
+    "tour:bali-safari-and-marine-park"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/safari-and-marine-park-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-04.58.43.jpeg",
+   "width": 805,
+   "height": 576,
+   "bytes": 182707,
+   "alt": "WhatsApp Image 2019-11-24 at 04.58.43",
+   "mediaId": 6982,
+   "usedBy": [
+    "tour:bali-safari-and-marine-park"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/safari-and-marine-park-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-04.57.55.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 154768,
+   "alt": "WhatsApp Image 2019-11-24 at 04.57.55",
+   "mediaId": 6983,
+   "usedBy": [
+    "tour:bali-safari-and-marine-park"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/safari-and-marine-park-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-04.58.27.jpeg",
+   "width": 864,
+   "height": 617,
+   "bytes": 135255,
+   "alt": "WhatsApp Image 2019-11-24 at 04.58.27",
+   "mediaId": 6985,
+   "usedBy": [
+    "tour:bali-safari-and-marine-park"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/safari-and-marine-park-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-04.54.40.jpeg",
+   "width": 864,
+   "height": 617,
+   "bytes": 169977,
+   "alt": "WhatsApp Image 2019-11-24 at 04.54.40",
+   "mediaId": 6986,
+   "usedBy": [
+    "tour:bali-safari-and-marine-park",
+    "tour:elephant-safari-ride-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/safari-and-marine-park-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-04.54.23.jpeg",
+   "width": 864,
+   "height": 617,
+   "bytes": 152696,
+   "alt": "WhatsApp Image 2019-11-24 at 04.54.23",
+   "mediaId": 6987,
+   "usedBy": [
+    "tour:bali-safari-and-marine-park"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/safari-and-marine-park-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-04.57.35.jpeg",
+   "width": 806,
+   "height": 576,
+   "bytes": 101545,
+   "alt": "WhatsApp Image 2019-11-24 at 04.57.35",
+   "mediaId": 6988,
+   "usedBy": [
+    "tour:bali-safari-and-marine-park"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-3-days-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/3bbbd066-d1f2-49d2-9180-6c5a1be85f2e.jpg",
+   "width": 904,
+   "height": 648,
+   "bytes": 181605,
+   "alt": "3bbbd066-d1f2-49d2-9180-6c5a1be85f2e",
+   "mediaId": 7308,
+   "usedBy": [
+    "tour:bali-tour-package-3-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-3-days-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-22-at-20.59.53.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 136952,
+   "alt": "WhatsApp Image 2019-11-22 at 20.59.53",
+   "mediaId": 6884,
+   "usedBy": [
+    "tour:bali-tour-package-3-days",
+    "tour:bali-tour-package-2-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-3-days-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-22-at-20.47.28-1.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 112805,
+   "alt": "WhatsApp Image 2019-11-22 at 20.47.28",
+   "mediaId": 6973,
+   "usedBy": [
+    "tour:bali-tour-package-3-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-2-days-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/5785883d-8909-4953-9057-1b7a7b4652c4.jpg",
+   "width": 1080,
+   "height": 810,
+   "bytes": 131624,
+   "alt": "",
+   "mediaId": 6824,
+   "usedBy": [
+    "tour:bali-tour-package-2-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-2-days-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-22-at-20.47.28.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 112805,
+   "alt": "WhatsApp Image 2019-11-22 at 20.47.28",
+   "mediaId": 6878,
+   "usedBy": [
+    "tour:bali-tour-package-2-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-2-days-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/35.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 309555,
+   "alt": "35",
+   "mediaId": 10193,
+   "usedBy": [
+    "tour:bali-tour-package-2-days",
+    "tour:ubud-kintamani-tour",
+    "tour:ubud-water-fall-tour",
+    "tour:ubud-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-2-days-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2020/12/27.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 356586,
+   "alt": "27",
+   "mediaId": 10052,
+   "usedBy": [
+    "tour:bali-tour-package-2-days"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-2-days-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/91.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 452366,
+   "alt": "91",
+   "mediaId": 10209,
+   "usedBy": [
+    "tour:bali-tour-package-2-days",
+    "tour:tanah-lot-uluwatu-tour",
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tour-package-2-days-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/26-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 385476,
+   "alt": "26 (1)",
+   "mediaId": 10200,
+   "usedBy": [
+    "tour:bali-tour-package-2-days",
+    "tour:ubud-kintamani-tour",
+    "tour:ubud-water-fall-tour",
+    "tour:ubud-tanah-lot-tour",
+    "tour:best-of-ubud-tour-and-bali-swing",
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/empul3.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 605608,
+   "alt": "empul3",
+   "mediaId": 10304,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-05.41.46.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 198774,
+   "alt": "WhatsApp Image 2019-11-24 at 05.41.46",
+   "mediaId": 6996,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-24-at-05.42.29.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 220737,
+   "alt": "WhatsApp Image 2019-11-24 at 05.42.29",
+   "mediaId": 6998,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/84.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 277285,
+   "alt": "84",
+   "mediaId": 10189,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification",
+    "tour:ubud-kintamani-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/85.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 371978,
+   "alt": "85",
+   "mediaId": 10190,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/86.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 394938,
+   "alt": "86",
+   "mediaId": 10191,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/PhotoPictureResizer_191124_213503466_crop_864x617.jpg",
+   "width": 864,
+   "height": 617,
+   "bytes": 130261,
+   "alt": "PhotoPictureResizer_191124_213503466_crop_864x617",
+   "mediaId": 11143,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-8.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/PhotoPictureResizer_191124_213526931_crop_864x618.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 147489,
+   "alt": "PhotoPictureResizer_191124_213526931_crop_864x618",
+   "mediaId": 11144,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-9.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/PhotoPictureResizer_191124_213546278_crop_762x545.jpg",
+   "width": 762,
+   "height": 545,
+   "bytes": 115367,
+   "alt": "PhotoPictureResizer_191124_213546278_crop_762x545",
+   "mediaId": 11145,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/palm-reader-healers-and-purification-10.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/PhotoPictureResizer_191124_213556798_crop_762x545.jpg",
+   "width": 762,
+   "height": 545,
+   "bytes": 112108,
+   "alt": "PhotoPictureResizer_191124_213556798_crop_762x545",
+   "mediaId": 11146,
+   "usedBy": [
+    "tour:bali-palm-reader-healers-and-purification"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-kintamani-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/D246_66_438_1200-1.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 249451,
+   "alt": "D246_66_438_1200",
+   "mediaId": 7003,
+   "usedBy": [
+    "tour:ubud-kintamani-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-kintamani-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/1-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 570009,
+   "alt": "1 (2)",
+   "mediaId": 10196,
+   "usedBy": [
+    "tour:ubud-kintamani-tour",
+    "tour:ubud-water-fall-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-kintamani-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/2-2.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 540913,
+   "alt": "2 (2)",
+   "mediaId": 10197,
+   "usedBy": [
+    "tour:ubud-kintamani-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-kintamani-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/4-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 523938,
+   "alt": "4",
+   "mediaId": 10198,
+   "usedBy": [
+    "tour:ubud-kintamani-tour",
+    "tour:ubud-water-fall-tour",
+    "tour:ubud-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-kintamani-tour-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/16.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 466009,
+   "alt": "16",
+   "mediaId": 10199,
+   "usedBy": [
+    "tour:ubud-kintamani-tour",
+    "tour:ubud-water-fall-tour",
+    "tour:jati-luwih-bedugul-and-tanah-lot",
+    "tour:ubud-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-water-fall-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/D869_81_151_1200.jpg",
+   "width": 1200,
+   "height": 801,
+   "bytes": 305123,
+   "alt": "D869_81_151_1200",
+   "mediaId": 6732,
+   "usedBy": [
+    "tour:ubud-water-fall-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-water-fall-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-22-at-20.21.35.jpeg",
+   "width": 864,
+   "height": 617,
+   "bytes": 120457,
+   "alt": "WhatsApp Image 2019-11-22 at 20.21.35",
+   "mediaId": 6871,
+   "usedBy": [
+    "tour:ubud-water-fall-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-water-fall-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/117.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 554790,
+   "alt": "117",
+   "mediaId": 10201,
+   "usedBy": [
+    "tour:ubud-water-fall-tour",
+    "tour:ubud-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-water-fall-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/44.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 551000,
+   "alt": "44",
+   "mediaId": 10202,
+   "usedBy": [
+    "tour:ubud-water-fall-tour",
+    "tour:ubud-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-water-fall-tour-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/4-1-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 422669,
+   "alt": "4 (1)",
+   "mediaId": 10203,
+   "usedBy": [
+    "tour:ubud-water-fall-tour",
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-water-fall-tour-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/5-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 371124,
+   "alt": "5 (1)",
+   "mediaId": 10204,
+   "usedBy": [
+    "tour:ubud-water-fall-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/jati-luwih-bedugul-and-tanah-lot-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/1200x800-bedugul.jpeg",
+   "width": 1088,
+   "height": 726,
+   "bytes": 204991,
+   "alt": "",
+   "mediaId": 7095,
+   "usedBy": [
+    "tour:jati-luwih-bedugul-and-tanah-lot"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/jati-luwih-bedugul-and-tanah-lot-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/WhatsApp-Image-2019-11-23-at-19.52.25.jpeg",
+   "width": 847,
+   "height": 606,
+   "bytes": 121580,
+   "alt": "WhatsApp Image 2019-11-23 at 19.52.25",
+   "mediaId": 6935,
+   "usedBy": [
+    "tour:jati-luwih-bedugul-and-tanah-lot"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/jati-luwih-bedugul-and-tanah-lot-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/WhatsApp-Image-2019-11-23-at-19.23.34.jpeg",
+   "width": 1080,
+   "height": 778,
+   "bytes": 151707,
+   "alt": "WhatsApp Image 2019-11-23 at 19.23.34",
+   "mediaId": 6927,
+   "usedBy": [
+    "tour:jati-luwih-bedugul-and-tanah-lot"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/jati-luwih-bedugul-and-tanah-lot-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/45.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 294482,
+   "alt": "45",
+   "mediaId": 10205,
+   "usedBy": [
+    "tour:jati-luwih-bedugul-and-tanah-lot"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/jati-luwih-bedugul-and-tanah-lot-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/46.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 458277,
+   "alt": "46",
+   "mediaId": 10206,
+   "usedBy": [
+    "tour:jati-luwih-bedugul-and-tanah-lot"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ubud-tanah-lot-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/batuan1_1518417780.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 659071,
+   "alt": "batuan1_1518417780",
+   "mediaId": 10253,
+   "usedBy": [
+    "tour:ubud-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tanah-lot-uluwatu-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/uluwatu-temple-1024x683-1.jpg",
+   "width": 1024,
+   "height": 683,
+   "bytes": 110295,
+   "alt": "uluwatu-temple-1024×683",
+   "mediaId": 10305,
+   "usedBy": [
+    "tour:tanah-lot-uluwatu-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tanah-lot-uluwatu-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-25-at-04.23.08.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 152389,
+   "alt": "WhatsApp Image 2019-11-25 at 04.23.08",
+   "mediaId": 7016,
+   "usedBy": [
+    "tour:tanah-lot-uluwatu-tour",
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/tanah-lot-uluwatu-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-25-at-04.23.41.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 100192,
+   "alt": "WhatsApp Image 2019-11-25 at 04.23.41",
+   "mediaId": 7017,
+   "usedBy": [
+    "tour:tanah-lot-uluwatu-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/lovina-wild-dolphin-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/large_27a5cb31ef72c241d8b27e41a53a571c.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 105738,
+   "alt": "large_27a5cb31ef72c241d8b27e41a53a571c",
+   "mediaId": 6748,
+   "usedBy": [
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/lovina-wild-dolphin-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/129.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 346494,
+   "alt": "129",
+   "mediaId": 10213,
+   "usedBy": [
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/lovina-wild-dolphin-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/128.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 319876,
+   "alt": "128",
+   "mediaId": 10212,
+   "usedBy": [
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/lovina-wild-dolphin-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/126.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 251858,
+   "alt": "126",
+   "mediaId": 10210,
+   "usedBy": [
+    "tour:lovina-wild-dolphin-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/elephant-safari-ride-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/Full-Day-Bali-Elephant-Ride.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 839133,
+   "alt": "Full-Day-Bali-Elephant-Ride",
+   "mediaId": 6755,
+   "usedBy": [
+    "tour:elephant-safari-ride-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/elephant-safari-ride-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/58.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 517948,
+   "alt": "58",
+   "mediaId": 10214,
+   "usedBy": [
+    "tour:elephant-safari-ride-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/elephant-safari-ride-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/60.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 448474,
+   "alt": "60",
+   "mediaId": 10215,
+   "usedBy": [
+    "tour:elephant-safari-ride-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/elephant-safari-ride-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/61.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 562579,
+   "alt": "61",
+   "mediaId": 10216,
+   "usedBy": [
+    "tour:elephant-safari-ride-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/elephant-safari-ride-tour-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/maxresdefault-1-1.jpg",
+   "width": 1280,
+   "height": 720,
+   "bytes": 146828,
+   "alt": "maxresdefault (1)",
+   "mediaId": 6751,
+   "usedBy": [
+    "tour:elephant-safari-ride-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/best-of-ubud-tour-and-bali-swing-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/the-bali-swing.jpg",
+   "width": 1200,
+   "height": 797,
+   "bytes": 1520690,
+   "alt": "the-bali-swing",
+   "mediaId": 7191,
+   "usedBy": [
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/best-of-ubud-tour-and-bali-swing-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/124.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 461279,
+   "alt": "124",
+   "mediaId": 10149,
+   "usedBy": [
+    "tour:best-of-ubud-tour-and-bali-swing"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/uluwatu-sunset-kecak-dance-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/uluwatu-kecak-fire-dance-sunset.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 140047,
+   "alt": "uluwatu-kecak-fire-dance-sunset",
+   "mediaId": 6754,
+   "usedBy": [
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/uluwatu-sunset-kecak-dance-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-22-at-21.23.481.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 118117,
+   "alt": "WhatsApp Image 2019-11-22 at 21.23.48(1)",
+   "mediaId": 7024,
+   "usedBy": [
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/uluwatu-sunset-kecak-dance-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/31.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 304885,
+   "alt": "31",
+   "mediaId": 10156,
+   "usedBy": [
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/uluwatu-sunset-kecak-dance-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/30.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 333930,
+   "alt": "30",
+   "mediaId": 10155,
+   "usedBy": [
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/uluwatu-sunset-kecak-dance-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/33.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 251494,
+   "alt": "33",
+   "mediaId": 10217,
+   "usedBy": [
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/uluwatu-sunset-kecak-dance-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/32.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 320693,
+   "alt": "32",
+   "mediaId": 10218,
+   "usedBy": [
+    "tour:uluwatu-sunset-kecak-dance"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/west-nusa-penida-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/Kelingking-Secret-Point-at-Penida-Island-1.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 271288,
+   "alt": "Kelingking-Secret-Point-at-Penida-Island",
+   "mediaId": 6757,
+   "usedBy": [
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/west-nusa-penida-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/WhatsApp-Image-2019-11-26-at-02.28.55.jpeg",
+   "width": 864,
+   "height": 617,
+   "bytes": 149541,
+   "alt": "WhatsApp Image 2019-11-26 at 02.28.55",
+   "mediaId": 7048,
+   "usedBy": [
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/west-nusa-penida-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/9.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 504998,
+   "alt": "9",
+   "mediaId": 10220,
+   "usedBy": [
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/west-nusa-penida-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/PhotoPictureResizer_191126_181733234_crop_864x618.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 207592,
+   "alt": "PhotoPictureResizer_191126_181733234_crop_864x618",
+   "mediaId": 10307,
+   "usedBy": [
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/west-nusa-penida-tour-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/PhotoPictureResizer_191126_181849582_crop_864x618.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 207044,
+   "alt": "PhotoPictureResizer_191126_181849582_crop_864x618",
+   "mediaId": 10308,
+   "usedBy": [
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/west-nusa-penida-tour-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/PhotoPictureResizer_191126_181908331_crop_864x617.jpg",
+   "width": 864,
+   "height": 617,
+   "bytes": 227336,
+   "alt": "PhotoPictureResizer_191126_181908331_crop_864x617",
+   "mediaId": 10309,
+   "usedBy": [
+    "tour:west-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/ayung-rafting-tanah-lot-tour-1.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/tanahlot.webp",
+   "width": 1200,
+   "height": 800,
+   "bytes": 175226,
+   "alt": "tanahlot",
+   "mediaId": 10233,
+   "usedBy": [
+    "tour:bali-ayung-rafting-tanah-lot-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-kintamani-batur-volcano-tou-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/1200px-Mount_batur_and_lake.jpg",
+   "width": 1200,
+   "height": 800,
+   "bytes": 280236,
+   "alt": "1200px-Mount_batur_and_lake",
+   "mediaId": 6763,
+   "usedBy": [
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-kintamani-batur-volcano-tou-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/WhatsApp-Image-2019-11-22-at-23.37.05.jpeg",
+   "width": 864,
+   "height": 618,
+   "bytes": 138504,
+   "alt": "WhatsApp Image 2019-11-22 at 23.37.05",
+   "mediaId": 6910,
+   "usedBy": [
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/atv-ride-and-kintamani-batur-volcano-tou-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/01/21-1.jpg",
+   "width": 864,
+   "height": 618,
+   "bytes": 440303,
+   "alt": "21 (1)",
+   "mediaId": 10232,
+   "usedBy": [
+    "tour:bali-atv-ride-and-kintamani-batur-volcano-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/green-cliff-objek-wisata-baru-yang-ada-d-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/Pemandangan-di-Green-Cliff-Yehembang.jpg",
+   "width": 450,
+   "height": 275,
+   "bytes": 60247,
+   "alt": "Pemandangan-di-Green-Cliff-Yehembang",
+   "mediaId": 6200,
+   "usedBy": [
+    "post:green-cliff-objek-wisata-baru-yang-ada-di-daerah-jembrana-bali"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/green-cliff-objek-wisata-baru-yang-ada-d-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/Green-Cliff-Banjar-Bangli-Jembrana.jpg",
+   "width": 400,
+   "height": 244,
+   "bytes": 47036,
+   "alt": "Green-Cliff-Banjar-Bangli-Jembrana",
+   "mediaId": 6201,
+   "usedBy": [
+    "post:green-cliff-objek-wisata-baru-yang-ada-di-daerah-jembrana-bali"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/objek-wisata-pantai-ujung-perancak-jembr-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/sdaf.jpeg",
+   "width": 864,
+   "height": 864,
+   "bytes": 112403,
+   "alt": "sdaf",
+   "mediaId": 6179,
+   "usedBy": [
+    "post:objek-wisata-pantai-ujung-perancak-jembrana"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/about-us-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2026/02/1.jpg",
+   "width": 1080,
+   "height": 584,
+   "bytes": 137080,
+   "alt": "1",
+   "mediaId": 11304,
+   "usedBy": [
+    "page:about-us"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/honeymoon-tour-packages-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/36711810353_e9037b84d1_b.jpg",
+   "width": 1024,
+   "height": 683,
+   "bytes": 203967,
+   "alt": "36711810353_e9037b84d1_b",
+   "mediaId": 7131,
+   "usedBy": [
+    "page:bali-honeymoon-tour-packages",
+    "page:bali-tour-packages",
+    "page:multi-day-tour-tickets",
+    "page:popular-tour-in-bali"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/best-atv-adventure-in-bali-1.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/12/mobile.png",
+   "width": 554,
+   "height": 409,
+   "bytes": 521222,
+   "alt": "mobile",
+   "mediaId": 9533,
+   "usedBy": [
+    "page:best-atv-adventure-in-bali",
+    "page:home"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/destinations-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/Farizun-Amrod-Saad-1281x500.jpg",
+   "width": 1281,
+   "height": 500,
+   "bytes": 104132,
+   "alt": "Farizun-Amrod-Saad-1281×500",
+   "mediaId": 6239,
+   "usedBy": [
+    "page:destinations"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/destinations-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/tegallalang-ubud-1-1.jpg",
+   "width": 500,
+   "height": 300,
+   "bytes": 186464,
+   "alt": "tegallalang ubud 1",
+   "mediaId": 6313,
+   "usedBy": [
+    "page:destinations"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/destinations-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/04/foto_Tanah_Lot_Bali.jpg",
+   "width": 1000,
+   "height": 676,
+   "bytes": 144405,
+   "alt": "foto_Tanah_Lot_Bali",
+   "mediaId": 6021,
+   "usedBy": [
+    "page:destinations"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/destinations-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/03/kecak-dance-at-uluwatu-temple-bemyguest-kecak-dance-story.jpg",
+   "width": 1084,
+   "height": 720,
+   "bytes": 148783,
+   "alt": "Uluwatu",
+   "mediaId": 5436,
+   "usedBy": [
+    "page:destinations"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/home-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/05/pura-ulun-danu-bratan-temple-hindu-temple-sunset-lake-bali.jpg",
+   "width": 1920,
+   "height": 1200,
+   "bytes": 560003,
+   "alt": "pura-ulun-danu-bratan-temple-hindu-temple-sunset-lake-bali",
+   "mediaId": 6419,
+   "usedBy": [
+    "page:home"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/multi-day-tour-tickets-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2019/11/tukad-cepung-waterfall-4-1140x855.jpg",
+   "width": 1140,
+   "height": 855,
+   "bytes": 218691,
+   "alt": "tukad-cepung-waterfall-4-1140×855",
+   "mediaId": 7125,
+   "usedBy": [
+    "page:multi-day-tour-tickets",
+    "tour-category:multi-day-tour-tickets"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-penida-tour-1-hari-snorkeling-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/ac.jpg",
+   "width": 669,
+   "height": 446,
+   "bytes": 47510,
+   "alt": "ac",
+   "mediaId": 8675,
+   "usedBy": [
+    "page:nusa-penida-tour-1-hari-snorkeling",
+    "page:paket-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/nusa-penida-tour-kombinasi-barat-dan-tim-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/diamond-beach-nusa-penida-bali.jpg",
+   "width": 1000,
+   "height": 667,
+   "bytes": 200527,
+   "alt": "",
+   "mediaId": 8204,
+   "usedBy": [
+    "page:nusa-penida-tour-kombinasi-barat-dan-timur",
+    "page:paket-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/paket-nusa-penida-tour-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/1-3.jpg",
+   "width": 960,
+   "height": 400,
+   "bytes": 335483,
+   "alt": "1",
+   "mediaId": 8170,
+   "usedBy": [
+    "page:paket-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/paket-nusa-penida-tour-2.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/8-1.jpg",
+   "width": 1139,
+   "height": 471,
+   "bytes": 426568,
+   "alt": "8",
+   "mediaId": 8067,
+   "usedBy": [
+    "page:paket-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/paket-nusa-penida-tour-3.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/wisata-alam-raja-lima-atau-rumah-pohon-molenteng.jpg",
+   "width": 700,
+   "height": 393,
+   "bytes": 71356,
+   "alt": "",
+   "mediaId": 8202,
+   "usedBy": [
+    "page:paket-nusa-penida-tour"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/paket-nusa-penida-tour-4.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/99bde200-fe7f-46b9-bcb7-071aeacb95c7.jpg",
+   "width": 1600,
+   "height": 1066,
+   "bytes": 782162,
+   "alt": "99bde200-fe7f-46b9-bcb7-071aeacb95c7",
+   "mediaId": 8230,
+   "usedBy": [
+    "page:paket-nusa-penida-tour",
+    "page:paket-tour-nusa-penida-1-hari-barat"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/paket-nusa-penida-tour-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/tree-house.jpg",
+   "width": 960,
+   "height": 636,
+   "bytes": 158064,
+   "alt": "tree-house",
+   "mediaId": 8210,
+   "usedBy": [
+    "page:paket-nusa-penida-tour",
+    "page:paket-tour-nusa-penida-1-hari-timur"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/paket-nusa-penida-tour-6.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/01/326138890.jpg",
+   "width": 1024,
+   "height": 683,
+   "bytes": 65676,
+   "alt": "326138890",
+   "mediaId": 10386,
+   "usedBy": [
+    "page:paket-nusa-penida-tour",
+    "page:paket-tour-2-hari-1-malam-nusa-penida"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/paket-nusa-penida-tour-7.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/04/broken-beach-villa.jpg",
+   "width": 900,
+   "height": 600,
+   "bytes": 194492,
+   "alt": "broken-beach-villa",
+   "mediaId": 8701,
+   "usedBy": [
+    "page:paket-nusa-penida-tour",
+    "page:paket-tour-nusa-penida-2-hari-1-malam-snorkeling"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rates-vehicles-1.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/07/all-car.jpg",
+   "width": 1920,
+   "height": 1283,
+   "bytes": 845234,
+   "alt": "all car",
+   "mediaId": 10996,
+   "usedBy": [
+    "page:rates-vehicles",
+    "tour-category:rates-vehicles"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-1.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/elementor/thumbs/hiace-pfgz5w0xxz1a446agb9l6sww5sxbb94m0ou1bsy0zu.png",
+   "width": 500,
+   "height": 321,
+   "bytes": 130645,
+   "alt": "hiace",
+   "mediaId": null,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-2.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2021/11/hiace.png",
+   "width": 693,
+   "height": 445,
+   "bytes": 234594,
+   "alt": "hiace",
+   "mediaId": 7342,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-3.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/09/bus-pariwisata.png",
+   "width": 750,
+   "height": 450,
+   "bytes": 310062,
+   "alt": "bus-pariwisata",
+   "mediaId": 9212,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-4.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/09/Medium-Bus-1.png",
+   "width": 719,
+   "height": 450,
+   "bytes": 249385,
+   "alt": "Medium-Bus (1)",
+   "mediaId": 9209,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-5.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/alvaro-transport-jogja-sewa-bus-medium-jogja-murah-armada-terbaru-fasilitas-lengkap-082196027972-4.jpeg",
+   "width": 751,
+   "height": 563,
+   "bytes": 33282,
+   "alt": "alvaro-transport-jogja-sewa-bus-medium-jogja-murah—armada-terbaru–fasilitas-lengkap-082196027972-4",
+   "mediaId": 10848,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-6.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2021/11/Hiace-1.png",
+   "width": 633,
+   "height": 292,
+   "bytes": 246974,
+   "alt": "Hiace (1)",
+   "mediaId": 7416,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-7.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2022/09/2-hiace-premio-white.png",
+   "width": 688,
+   "height": 408,
+   "bytes": 67188,
+   "alt": "2 hiace premio white",
+   "mediaId": 9201,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-8.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/ELF-LONG-GIGA-19-seat-Kawanjelajahtor-Sewa-Mobil-Gresik.webp",
+   "width": 400,
+   "height": 283,
+   "bytes": 14196,
+   "alt": "ELF-LONG-GIGA-19-seat-Kawanjelajahtor-Sewa-Mobil-Gresik",
+   "mediaId": 10842,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-9.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2021/11/elg-short.png",
+   "width": 688,
+   "height": 408,
+   "bytes": 245158,
+   "alt": "elg-short",
+   "mediaId": 7419,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-10.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2021/11/alphard.png",
+   "width": 679,
+   "height": 331,
+   "bytes": 306919,
+   "alt": "alphard",
+   "mediaId": 7417,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-11.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/Toyota-Fortuner-Legender-2023-1-wpv_600x_center_center.webp",
+   "width": 600,
+   "height": 400,
+   "bytes": 23728,
+   "alt": "Toyota-Fortuner-Legender-2023-1-wpv_600x_center_center",
+   "mediaId": 10844,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-12.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2021/11/reborn.png",
+   "width": 658,
+   "height": 391,
+   "bytes": 247933,
+   "alt": "reborn",
+   "mediaId": 7411,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-13.webp",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2023/10/mitsubishi_mitsubishi_full07.webp",
+   "width": 800,
+   "height": 802,
+   "bytes": 27846,
+   "alt": "mitsubishi_mitsubishi_full07",
+   "mediaId": 10262,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-14.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2026/08/avanza-berapa-cc.png",
+   "width": 932,
+   "height": 500,
+   "bytes": 269713,
+   "alt": "avanza-berapa-cc",
+   "mediaId": 11456,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-15.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2026/08/file.png",
+   "width": 500,
+   "height": 358,
+   "bytes": 245573,
+   "alt": "file",
+   "mediaId": 11457,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-16.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2021/11/apv.png",
+   "width": 770,
+   "height": 476,
+   "bytes": 106174,
+   "alt": "apv",
+   "mediaId": 7414,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-17.jpg",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2024/05/6cd2e0d6-eb0a-43db-a532-35408f33b883.jpeg",
+   "width": 876,
+   "height": 535,
+   "bytes": 209257,
+   "alt": "6cd2e0d6-eb0a-43db-a532-35408f33b883",
+   "mediaId": 10863,
+   "usedBy": [
+    "page:rent-car"
+   ]
+  },
+  {
+   "file": "scratch/photos-raw/rent-car-18.png",
+   "sourceUrl": "https://balimajestytour.com/wp-content/uploads/2021/11/about.png",
+   "width": 983,
+   "height": 700,
+   "bytes": 699678,
+   "alt": "about",
+   "mediaId": 7425,
+   "usedBy": [
+    "page:rent-car",
+    "page:syarat-ketentuan"
+   ]
+  }
+ ]
+}

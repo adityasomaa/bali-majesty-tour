@@ -1,73 +1,41 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans, Bricolage_Grotesque } from "next/font/google";
+import type { ReactNode } from "react";
 import "./globals.css";
-import { site } from "@/lib/site";
-import LenisProvider from "@/components/providers/LenisProvider";
-import { Navbar } from "@/components/site/Navbar";
-import { Footer } from "@/components/site/Footer";
-import { SiteLoader } from "@/components/site/SiteLoader";
-import { RouteTransition } from "@/components/site/RouteTransition";
-import { CookieConsent } from "@/components/site/CookieConsent";
-import { WhatsAppFloat } from "@/components/site/WhatsAppFloat";
+import { UIProvider } from "@/components/shared/UIProvider";
+import { ConsentProvider } from "@/components/shared/ConsentProvider";
+import { SmoothScroll } from "@/components/shared/SmoothScroll";
+import { SITE_URL } from "@/lib/seo";
 
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-jakarta",
-  display: "swap",
-});
-
-const bricolage = Bricolage_Grotesque({
-  subsets: ["latin"],
-  variable: "--font-bricolage",
-  display: "swap",
-});
-
+/**
+ * The root only holds what every preview shares: the UI state (so Lenis can
+ * stop while a popup is open), consent, and Lenis itself. Each preview's own
+ * layout adds its fonts, palette, header, footer, loaders and cookie banner,
+ * because those look different in each of the three directions.
+ */
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
-  title: {
-    default: `${site.name} — Paket Tour & Sewa Mobil Bali Terpercaya`,
-    template: `%s — ${site.name}`,
-  },
-  description: site.description,
-  keywords: [
-    "paket tour bali",
-    "sewa mobil bali",
-    "tour nusa penida",
-    "bulan madu bali",
-    "sewa bus bali",
-    "bali majesty tour",
-  ],
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: site.url,
-    siteName: site.name,
-    title: `${site.name} — Discover Your Perfect Holiday in Bali`,
-    description: site.description,
-    images: ["/images/Ulun-Danu-Beratan.jpg"],
-  },
-  icons: { icon: "/favicon.png", apple: "/favicon.png" },
-  alternates: { canonical: site.url },
+  metadataBase: new URL(SITE_URL),
+  title: { default: "Bali Majesty Tour", template: "%s — Bali Majesty Tour" },
+  description:
+    "Private Bali tours, honeymoon packages, Nusa Penida trips, ATV rides and car hire with an English-speaking driver.",
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#15130d",
+  themeColor: "#0a0a0a",
   width: "device-width",
   initialScale: 1,
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="id" className={`${jakarta.variable} ${bricolage.variable}`}>
+    <html lang="en">
       <body>
-        <SiteLoader />
-        <LenisProvider />
-        <RouteTransition />
-        <Navbar />
-        <main className="min-h-screen">{children}</main>
-        <Footer />
-        <CookieConsent />
-        <WhatsAppFloat />
+        <UIProvider>
+          <ConsentProvider>
+            <SmoothScroll />
+            {children}
+          </ConsentProvider>
+        </UIProvider>
       </body>
     </html>
   );

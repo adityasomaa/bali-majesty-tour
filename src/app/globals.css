@@ -1,161 +1,123 @@
 @import "tailwindcss";
+@import "./motion.css";
 
-/* ===========================================================================
-   Bali Majesty Tour — design tokens (gold & ink luxury theme)
-   =========================================================================== */
-@theme {
-  --color-gold: #f2b819;
-  --color-gold-soft: #f7cd55;
-  --color-gold-dark: #c8920a;
-  --color-ink: #15130d;
-  --color-ink-soft: #2a261c;
-  --color-sand: #faf6ec;
-  --color-sand-deep: #f1e9d6;
-  --color-cream: #fffdf8;
+/* =============================================================================
+   BALI MAJESTY TOUR — SHARED TOKENS
+   -----------------------------------------------------------------------------
+   Brand, sampled from the logo: gold #F2B81A on black. Gold is 1.7:1 on white,
+   so it is never text on a light ground — it is a fill (black text on it,
+   10.9:1), a rule, an icon, or text on black.
 
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-bricolage), var(--font-jakarta), ui-sans-serif, sans-serif;
+   Each preview sets its own palette and fonts under [data-theme="pN"] in
+   src/app/preview-N/theme.css, using the token NAMES below. Shared components
+   (cookie banner, calendar, dropdowns, loaders) only ever use these names, so
+   they pick up each preview's look automatically.
 
-  --radius: 1rem;
-  --shadow-soft: 0 18px 50px -20px rgba(21, 19, 13, 0.35);
-  --shadow-gold: 0 18px 40px -16px rgba(242, 184, 25, 0.5);
+   `@theme inline` is load-bearing: it makes `text-ink` emit var(--c-ink) so the
+   value resolves where the element sits (per preview), not at build time.
+   ========================================================================== */
+@theme inline {
+  --color-canvas: var(--c-canvas);
+  --color-surface: var(--c-surface);
+  --color-raised: var(--c-raised);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-subtle: var(--c-subtle);
+  --color-line: var(--c-line);
+  --color-field: var(--c-field);
+  --color-accent: var(--c-accent);
+  --color-onaccent: var(--c-onaccent);
+  --color-gold: var(--c-gold);
+  --color-ongold: var(--c-ongold);
+  --color-deep: var(--c-deep);
+  --color-ondeep: var(--c-ondeep);
 
-  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-quint: cubic-bezier(0.64, 0, 0.78, 0);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --font-display: var(--f-display);
+  --font-body: var(--f-body);
 }
 
-* {
-  border-color: color-mix(in srgb, var(--color-ink) 10%, transparent);
-}
+@layer theme {
+  :root {
+    /* content < sticky header < mobile menu < calendar & modals
+             < cookie banner < page curtain < skip link */
+    --z-below: -1;
+    --z-content: 1;
+    --z-sticky-header: 100;
+    --z-mobile-menu: 300;
+    --z-overlay: 400;
+    --z-cookie: 500;
+    --z-curtain: 550;
+    --z-skip-link: 600;
 
-html {
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  scroll-behavior: auto;
-}
+    --r-sm: 8px;
+    --r-md: 16px;
+    --r-pill: 999px;
 
-body {
-  background: var(--color-cream);
-  color: var(--color-ink);
-  font-family: var(--font-sans);
-  overflow-x: hidden;
-}
+    --c-canvas: #ffffff;
+    --c-surface: #ffffff;
+    --c-raised: #f5f5f4;
+    --c-line: #e7e5e4;
+    --c-ink: #0a0a0a;
+    --c-muted: #44403c;
+    --c-subtle: #57534e;
+    --c-field: #8a8580;
+    --c-accent: #8a6400;
+    --c-onaccent: #ffffff;
+    --c-gold: #f2b81a;
+    --c-ongold: #0a0a0a;
+    --c-deep: #0a0a0a;
+    --c-ondeep: #ffffff;
 
-/* Lenis */
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-.lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
-}
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-
-/* When a popup is open we lock body scroll on all viewports */
-body.no-scroll {
-  overflow: hidden;
-}
-
-/* ===========================================================================
-   Typography helpers
-   =========================================================================== */
-.font-display {
-  font-family: var(--font-display);
-  letter-spacing: -0.01em;
-}
-.text-balance {
-  text-wrap: balance;
-}
-
-::selection {
-  background: var(--color-gold);
-  color: var(--color-ink);
-}
-
-/* ===========================================================================
-   Custom-styled controls (no default browser look).
-   Declared in @layer components so Tailwind utilities (e.g. pl-11) still win.
-   =========================================================================== */
-@layer components {
-  .field {
-    width: 100%;
-    border-radius: 0.85rem;
-    border: 1px solid color-mix(in srgb, var(--color-ink) 14%, transparent);
-    background: #fff;
-    padding: 0.85rem 1rem;
-    font-size: 0.95rem;
-    color: var(--color-ink);
-    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
-    outline: none;
-  }
-  .field::placeholder {
-    color: color-mix(in srgb, var(--color-ink) 42%, transparent);
-  }
-  .field:focus {
-    border-color: var(--color-gold);
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-gold) 24%, transparent);
+    --f-display: ui-sans-serif, system-ui, sans-serif;
+    --f-body: ui-sans-serif, system-ui, sans-serif;
   }
 }
 
-/* ===========================================================================
-   Animations / keyframes
-   =========================================================================== */
-@keyframes mj-spin {
-  to { transform: rotate(360deg); }
-}
-@keyframes mj-float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-@keyframes mj-shimmer {
-  100% { transform: translateX(100%); }
-}
-@keyframes mj-marquee {
-  to { transform: translateX(-50%); }
-}
-@keyframes mj-pop-in {
-  from { opacity: 0; transform: scale(0.94) translateY(12px); }
-  to { opacity: 1; transform: scale(1) translateY(0); }
-}
-
-.animate-float { animation: mj-float 6s ease-in-out infinite; }
-.animate-marquee { animation: mj-marquee 28s linear infinite; }
-.animate-pop-in { animation: mj-pop-in 0.35s var(--ease-out-expo) both; }
-
-.shimmer {
-  position: relative;
-  overflow: hidden;
-}
-.shimmer::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  transform: translateX(-100%);
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
-  animation: mj-shimmer 1.6s infinite;
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background: var(--c-canvas);
+    color: var(--c-ink);
+    font-family: var(--f-body);
+  }
+  [data-theme] {
+    background: var(--c-canvas);
+    color: var(--c-ink);
+    font-family: var(--f-body);
+    min-height: 100dvh;
+  }
+  :focus-visible {
+    outline: 2px solid var(--c-gold);
+    outline-offset: 3px;
+  }
+  /* Lenis */
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-stopped { overflow: hidden; }
 }
 
-/* Scroll reveal base (driven by IntersectionObserver via Reveal component) */
-[data-reveal] {
-  opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.8s var(--ease-out-expo), transform 0.8s var(--ease-out-expo);
-  will-change: opacity, transform;
-}
-[data-reveal].is-visible {
-  opacity: 1;
-  transform: none;
-}
+@layer utilities {
+  .z-below { z-index: var(--z-below); }
+  .z-content { z-index: var(--z-content); }
+  .z-sticky-header { z-index: var(--z-sticky-header); }
+  .z-mobile-menu { z-index: var(--z-mobile-menu); }
+  .z-overlay { z-index: var(--z-overlay); }
+  .z-cookie { z-index: var(--z-cookie); }
+  .z-curtain { z-index: var(--z-curtain); }
+  .z-skip-link { z-index: var(--z-skip-link); }
 
-@media (prefers-reduced-motion: reduce) {
-  [data-reveal] { opacity: 1 !important; transform: none !important; }
-  .animate-float, .animate-marquee { animation: none !important; }
+  .r-sm { border-radius: var(--r-sm); }
+  .r-md { border-radius: var(--r-md); }
+  .r-pill { border-radius: var(--r-pill); }
+  .display { font-family: var(--f-display); }
+  .bg-gold { background-color: var(--c-gold); }
+  .text-ongold { color: var(--c-ongold); }
 }
-
-/* Hide scrollbar utility for horizontal scrollers */
-.no-bar::-webkit-scrollbar { display: none; }
-.no-bar { -ms-overflow-style: none; scrollbar-width: none; }

@@ -1,0 +1,5912 @@
+{
+ "source": "page/post/tour_category sitemaps",
+ "extracted": "2026-12-18T09:17:12.020Z",
+ "skipped": [
+  "/dashboard/ (user account page)",
+  "/register/ (user account page)"
+ ],
+ "count": 37,
+ "pages": [
+  {
+   "slug": "home",
+   "kind": "page",
+   "url": "https://balimajestytour.com/",
+   "wpId": 4684,
+   "title": "Bali Majesty Tour",
+   "documentTitle": "Bali Majesty Tour - Bali Tours Packages - Bali Private Car Hire - Bali Tours",
+   "metaDescription": "Discover and book your perfect holiday in Bali and get unforgettable memories under our assist offer best prices",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [],
+   "lang": "en",
+   "date": "2017-01-13T08:48:09",
+   "modified": "2026-03-09T06:08:46",
+   "featuredImage": null,
+   "toursListed": [
+    "bali-tour-package-7-days-6-nights",
+    "bali-tour-package-6days-5nights",
+    "bali-tour-package-5days-4nights",
+    "bali-tour-package-4days-3nights",
+    "bali-tour-package-3days-2nights",
+    "bali-honeymoon-4-days-3-nights",
+    "bali-honeymoon-5-days-4-nights",
+    "bali-honeymoon-6-days-5-nights",
+    "bali-honeymoon-7-days-6-nights",
+    "bali-activities-parasailing-adventure-jet-ski",
+    "bali-atv-ride",
+    "bali-atv-ride-and-kintamani-batur-volcano-tour",
+    "bali-ayung-rafting-tanah-lot-tour",
+    "bali-activity-cycling-ubud",
+    "bali-tour-package-5-days",
+    "bali-tour-package-4-days",
+    "bali-tour-package-3-days",
+    "bali-tour-package-2-days",
+    "bali-private-car-hire",
+    "bali-private-car-hire-2",
+    "hire-bali-driver-toyota-innova",
+    "hire-bali-driver-toyota-hiace"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "slider": [
+      {
+       "title": "Slide",
+       "thumb": "//balimajestytour.com/wp-content/uploads/2019/05/pura-ulun-danu-bratan-temple-hindu-temple-sunset-lake-bali-100x50.jpg",
+       "images": [
+        "https://balimajestytour.com/wp-content/uploads/2019/05/pura-ulun-danu-bratan-temple-hindu-temple-sunset-lake-bali.jpg"
+       ],
+       "text": "",
+       "links": [],
+       "video": []
+      },
+      {
+       "title": "Slide",
+       "thumb": null,
+       "images": [],
+       "text": "",
+       "links": [],
+       "video": []
+      },
+      {
+       "title": "Slide",
+       "thumb": "//balimajestytour.com/wp-content/uploads/2022/12/mobile-100x50.png",
+       "images": [
+        "https://balimajestytour.com/wp-content/uploads/2022/12/mobile.png"
+       ],
+       "text": "",
+       "links": [],
+       "video": []
+      }
+     ]
+    },
+    {
+     "heading": "Featuring Unique Experience",
+     "level": 3,
+     "paragraphs": [
+      "Making Trip to Bali Memorable"
+     ]
+    },
+    {
+     "heading": "Get The Cheap Price",
+     "level": 3,
+     "paragraphs": [
+      "Rates & Services Guarantee"
+     ]
+    },
+    {
+     "heading": "Great Customer Support",
+     "level": 3,
+     "paragraphs": [
+      "We Ready To Assist You 24/7 Hours"
+     ]
+    },
+    {
+     "heading": "Super Fast & Easy Booking",
+     "level": 3,
+     "paragraphs": [
+      "Book Online To Secure Your Spot"
+     ]
+    },
+    {
+     "heading": "Bali Tours Packages",
+     "level": 3
+    },
+    {
+     "heading": "View All Tours",
+     "level": 6,
+     "tours": [
+      {
+       "slug": "bali-tour-package-7-days-6-nights",
+       "title": "BALI TOUR PACKAGE 7 DAYS 6 NIGHTS",
+       "price": "IDR 7,200,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-tour-package-6days-5nights",
+       "title": "BALI TOUR PACKAGE 6 DAYS 5 NIGHTS",
+       "price": "IDR 6,099,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-5days-4nights",
+       "title": "BALI TOUR PACKAGE 5 DAYS 4 NIGHTS",
+       "price": "IDR 4,750,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-4days-3nights",
+       "title": "BALI TOUR PACKAGE 4 DAYS 3 NIGHTS",
+       "price": "IDR 4,250,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-tour-package-3days-2nights",
+       "title": "BALI TOUR PACKAGE 3 DAYS 2 NIGHTS",
+       "price": "IDR 3,450,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ]
+    },
+    {
+     "heading": "Bali Honeymoon Packages",
+     "level": 3
+    },
+    {
+     "heading": "View All Tours",
+     "level": 6,
+     "tours": [
+      {
+       "slug": "bali-honeymoon-4-days-3-nights",
+       "title": "BALI HONEYMOON 4 DAYS 3 NIGHTS",
+       "price": "IDR 4,900,000",
+       "info": "",
+       "ribbon": "TOP SELLER"
+      },
+      {
+       "slug": "bali-honeymoon-5-days-4-nights",
+       "title": "BALI HONEYMOON 5 DAYS 4 NIGHTS",
+       "price": "IDR 4,600,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-honeymoon-6-days-5-nights",
+       "title": "BALI HONEYMOON 6 DAYS 5 NIGHTS",
+       "price": "IDR 5,150,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-honeymoon-7-days-6-nights",
+       "title": "BALI HONEYMOON 7 DAYS 6 NIGHTS",
+       "price": "IDR 6,100,000",
+       "info": "",
+       "ribbon": "BEST CHOICE"
+      }
+     ]
+    },
+    {
+     "heading": "Popular Tours in Bali",
+     "level": 3
+    },
+    {
+     "heading": "View All Tours",
+     "level": 6,
+     "tours": [
+      {
+       "slug": "bali-activities-parasailing-adventure-jet-ski",
+       "title": "BALI ACTIVITIES PARASAILING ADVENTURE & JET SKI (INCLUDE PRIVATE TRANSFER)",
+       "price": "IDR 890,000",
+       "info": "4 Hours",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-atv-ride",
+       "title": "BALI ATV RIDE (INCLUDED LUNCH AND PRIVATE TRANSFER)",
+       "price": "IDR 850,000",
+       "info": "5 Hours",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-atv-ride-and-kintamani-batur-volcano-tour",
+       "title": "BALI ATV RIDE & KINTAMANI BATUR VOLCANO TOUR (INCLUDE ALL TICKETS & LUNCH)",
+       "price": "IDR 899,000",
+       "info": "8 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-ayung-rafting-tanah-lot-tour",
+       "title": "BALI AYUNG RIVER RAFTING & TANAH LOT SUNSET (INCLUDE ALL TICKETS)",
+       "price": "IDR 975,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-activity-cycling-ubud",
+       "title": "BALI COUNTRYSIDE CYCLING TOUR (INCLUDED PRIVATE TRANSFER & LUNCH)",
+       "price": "IDR 690,000",
+       "info": "7 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-honeymoon-4-days-3-nights",
+       "title": "BALI HONEYMOON 4 DAYS 3 NIGHTS",
+       "price": "IDR 4,900,000",
+       "info": "",
+       "ribbon": "TOP SELLER"
+      },
+      {
+       "slug": "bali-honeymoon-5-days-4-nights",
+       "title": "BALI HONEYMOON 5 DAYS 4 NIGHTS",
+       "price": "IDR 4,600,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-honeymoon-6-days-5-nights",
+       "title": "BALI HONEYMOON 6 DAYS 5 NIGHTS",
+       "price": "IDR 5,150,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      }
+     ]
+    },
+    {
+     "heading": "Multi-Day Tours & Tickets",
+     "level": 3
+    },
+    {
+     "heading": "View All Tours",
+     "level": 6,
+     "tours": [
+      {
+       "slug": "bali-tour-package-5-days",
+       "title": "BALI TOUR PACKAGE 5 DAYS",
+       "price": "IDR 5,600,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-tour-package-4-days",
+       "title": "BALI TOUR PACKAGE 4 DAYS",
+       "price": "IDR 4,400,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-3-days",
+       "title": "BALI TOUR PACKAGE 3 DAYS",
+       "price": "IDR 3,800,000",
+       "info": "",
+       "ribbon": "BEST OFFER"
+      },
+      {
+       "slug": "bali-tour-package-2-days",
+       "title": "BALI TOUR PACKAGE 2 DAYS",
+       "price": "IDR 3,200,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ]
+    },
+    {
+     "heading": "Rates Vehicles",
+     "level": 3
+    },
+    {
+     "heading": "View All Vehicles",
+     "level": 6,
+     "tours": [
+      {
+       "slug": "bali-private-car-hire",
+       "title": "TOYOTA AVANZA",
+       "price": "IDR 650,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-private-car-hire-2",
+       "title": "SUZUKI APV",
+       "price": "IDR 650,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "hire-bali-driver-toyota-innova",
+       "title": "TOYOTA INNOVA",
+       "price": "IDR 950,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "hire-bali-driver-toyota-hiace",
+       "title": "TOYOTA HIACE MINIBUS",
+       "price": "IDR 1,200,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "about-us",
+   "kind": "page",
+   "url": "https://balimajestytour.com/about-us/",
+   "wpId": 2876,
+   "title": "About us",
+   "documentTitle": "About us - Bali Majesty Tour",
+   "metaDescription": "Our professional Bali Tour organizers Discover the best rates from us in accordance with your budget, provides package tours,adventure tours & activities,",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "About us"
+   ],
+   "lang": "en",
+   "date": "2016-09-05T10:56:21",
+   "modified": "2026-02-24T11:55:00",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2026/02/1.jpg"
+     ]
+    },
+    {
+     "heading": "About us",
+     "level": 1,
+     "paragraphs": [
+      "BALI MAJESTY TOUR\nBali Majesty Tour, We are a company’s tour Bali law with reasonable prices on the island of Bali. With experienced more than 10 years, part of tourism.",
+      "Discover the best rates from us in accordance with your budget. And we will make sure it is an activity that is better. Our provides TOUR PACKAGES, TOUR ADVENTURE, TOUR ACTIVITIES AND TRANSPORT SERVICES at an affordable price. We very carefully select the driver English speaking local knowledge should be capable, reliable, trustworthy, honest and experience our Bali Tours drivers. Our professional Bali tour organizers and many of our customers are happy, our great pleasure to welcome you as our client to Bali and to make your vacation an unforgettable and memorable experience with us.",
+      "Our Goal\nOur goal is to make every traveler’s journey in Bali effortless and extraordinary combining innovation, authenticity, and local expertise to craft memorable, high quality experiences that last a lifetime.",
+      "We are committed to providing a professional, responsive, and caring team who understand Bali’s culture deeply, ensuring every guest feels valued, guided, and delighted from start to finish.",
+      "What You Get\nBenefit 1\nCustomers Simplicity\nProviding the easiest way to book tours, activities, and experiences for all customers through technology innovation.",
+      "Benefit 2\nAccentuate Local Culture\nOur teams knowledgeable of Balinese culture with safety and comfortable services as top priority concern.",
+      "Benefit 3\nTogetherness\nEnriching collaborations with others for uniqueness and sustainable tours and activities experiences."
+     ],
+     "links": [
+      {
+       "label": "TOUR PACKAGES,",
+       "href": "https://balimajestytour.com/"
+      },
+      {
+       "label": "TOUR ADVENTURE,",
+       "href": "https://balimajestytour.com/"
+      },
+      {
+       "label": "TOUR ACTIVITIES AND TRANSPORT SERVICES",
+       "href": "https://balimajestytour.com/"
+      }
+     ]
+    },
+    {
+     "heading": "Trusted & Legit!",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "kind": "page",
+   "url": "https://balimajestytour.com/contact/",
+   "wpId": 1964,
+   "title": "Contact",
+   "documentTitle": "Contact - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [],
+   "lang": "en",
+   "date": "2016-05-19T12:24:04",
+   "modified": "2016-05-19T12:24:04",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Contact Us",
+     "level": 3,
+     "paragraphs": [
+      "Get Intouch"
+     ]
+    },
+    {
+     "heading": "Phone",
+     "level": 3,
+     "paragraphs": [
+      "A wonderful serenity has taken possession of my entire soul, like these sweet mornings.",
+      "+1-2345-2345"
+     ],
+     "links": [
+      {
+       "label": "+1-2345-2345",
+       "href": "about:blank#"
+      }
+     ]
+    },
+    {
+     "heading": "Email",
+     "level": 3,
+     "paragraphs": [
+      "A wonderful serenity has taken possession of my entire soul, like these sweet mornings.",
+      "Contact@goodlayers.com"
+     ],
+     "links": [
+      {
+       "label": "Contact@goodlayers.com",
+       "href": "about:blank#"
+      }
+     ]
+    },
+    {
+     "heading": "Location",
+     "level": 3,
+     "paragraphs": [
+      "4 apt. Flawing Street. The Grand Avenue.\nLiverpool, UK 33342",
+      "View On Google Map"
+     ],
+     "links": [
+      {
+       "label": "View On Google Map",
+       "href": "about:blank#"
+      }
+     ]
+    },
+    {
+     "heading": "Leave us your info",
+     "level": 3,
+     "paragraphs": [
+      "and we will get back to you."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "activities",
+   "kind": "page",
+   "url": "https://balimajestytour.com/activities/",
+   "wpId": 5256,
+   "title": "Activities",
+   "documentTitle": "Activities - Bali Majesty Tour",
+   "metaDescription": "Discover & Book tickest your activities and adventure, during holiday in Bali top price and guarantee. Bali Top Activities 2019",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Activities"
+   ],
+   "lang": "en",
+   "date": "2019-03-12T05:39:25",
+   "modified": "2019-11-22T05:50:22",
+   "featuredImage": null,
+   "toursListed": [
+    "mount-batur-sunrise-jeep-tour",
+    "bali-romantic-sunset-dinner-cruise",
+    "nusa-dua-activities-sea-walking",
+    "bali-activity-cycling-ubud",
+    "bali-activities-parasailing-adventure-jet-ski",
+    "mount-batur-sunrise-trekking",
+    "bali-gili-sea-express",
+    "nusa-lembongan-day-activity",
+    "bali-rafting-activities"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Activities",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "mount-batur-sunrise-jeep-tour",
+       "title": "MOUNT BATUR SUNRISE JEEP TOUR",
+       "price": "IDR 400,000",
+       "info": "",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "bali-romantic-sunset-dinner-cruise",
+       "title": "BALI ROMANTIC SUNSET DINNER CRUISE",
+       "price": "IDR 850,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "nusa-dua-activities-sea-walking",
+       "title": "NUSA DUA UNDERWATER SEA WALKING EXPERIENCE",
+       "price": "IDR 750,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-activity-cycling-ubud",
+       "title": "BALI COUNTRYSIDE CYCLING TOUR (INCLUDED PRIVATE TRANSFER & LUNCH)",
+       "price": "IDR 690,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-activities-parasailing-adventure-jet-ski",
+       "title": "BALI ACTIVITIES PARASAILING ADVENTURE & JET SKI (INCLUDE PRIVATE TRANSFER)",
+       "price": "IDR 890,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "mount-batur-sunrise-trekking",
+       "title": "MOUNT BATUR SUNRISE TREKKING ALL INCLUDE",
+       "price": "IDR 750,000",
+       "info": "",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "bali-gili-sea-express",
+       "title": "BALI GILI SEA EXPRESS (INCLUDE PICK UP SERVICES)",
+       "price": "FromIDR 800,000IDR 650,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "nusa-lembongan-day-activity",
+       "title": "NUSA LEMBONGAN ACTIVITIES ALL INCLUDED",
+       "price": "IDR 945,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-rafting-activities",
+       "title": "BALI RAFTING ACTIVITIES (INCLUDE PRIVATE TRANSFER & LUNCH)",
+       "price": "IDR 650,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bali-honeymoon-tour-packages",
+   "kind": "page",
+   "url": "https://balimajestytour.com/bali-honeymoon-tour-packages/",
+   "wpId": 7254,
+   "title": "Honeymoon Packages",
+   "documentTitle": "Honeymoon Packages - Bali Majesty Tour",
+   "metaDescription": "Discover and Book popular tour in Bali, tour packages, Bali activity and customized tour with best rates and service guarantee",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Honeymoon Packages"
+   ],
+   "lang": "en",
+   "date": "2020-12-19T03:26:49",
+   "modified": "2026-03-01T14:07:38",
+   "featuredImage": null,
+   "toursListed": [
+    "bali-honeymoon-4-days-3-nights",
+    "bali-honeymoon-5-days-4-nights",
+    "bali-honeymoon-6-days-5-nights",
+    "bali-honeymoon-7-days-6-nights"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/11/36711810353_e9037b84d1_b.jpg"
+     ]
+    },
+    {
+     "heading": "Honeymoon Packages",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "bali-honeymoon-4-days-3-nights",
+       "title": "BALI HONEYMOON 4 DAYS 3 NIGHTS",
+       "price": "IDR 4,900,000",
+       "info": "",
+       "ribbon": "TOP SELLER"
+      },
+      {
+       "slug": "bali-honeymoon-5-days-4-nights",
+       "title": "BALI HONEYMOON 5 DAYS 4 NIGHTS",
+       "price": "IDR 4,600,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-honeymoon-6-days-5-nights",
+       "title": "BALI HONEYMOON 6 DAYS 5 NIGHTS",
+       "price": "IDR 5,150,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-honeymoon-7-days-6-nights",
+       "title": "BALI HONEYMOON 7 DAYS 6 NIGHTS",
+       "price": "IDR 6,100,000",
+       "info": "",
+       "ribbon": "BEST CHOICE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bali-tour-packages",
+   "kind": "page",
+   "url": "https://balimajestytour.com/bali-tour-packages/",
+   "wpId": 5247,
+   "title": "Bali Tours Packages",
+   "documentTitle": "Bali Tours Packages - Bali Majesty Tour",
+   "metaDescription": "Discover and Book your Bali tour packages and get unforgettable memories under our assist, offer best prices and guaranteed services.",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Bali Tours Packages"
+   ],
+   "lang": "en",
+   "date": "2019-03-12T05:37:51",
+   "modified": "2026-03-09T06:17:47",
+   "featuredImage": null,
+   "toursListed": [
+    "bali-tour-package-7-days-6-nights",
+    "bali-tour-package-6days-5nights",
+    "bali-tour-package-5days-4nights",
+    "bali-tour-package-4days-3nights",
+    "bali-tour-package-3days-2nights"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/11/36711810353_e9037b84d1_b.jpg"
+     ]
+    },
+    {
+     "heading": "Bali Tours Packages",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "bali-tour-package-7-days-6-nights",
+       "title": "BALI TOUR PACKAGE 7 DAYS 6 NIGHTS",
+       "price": "IDR 7,200,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-tour-package-6days-5nights",
+       "title": "BALI TOUR PACKAGE 6 DAYS 5 NIGHTS",
+       "price": "IDR 6,099,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-5days-4nights",
+       "title": "BALI TOUR PACKAGE 5 DAYS 4 NIGHTS",
+       "price": "IDR 4,750,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-4days-3nights",
+       "title": "BALI TOUR PACKAGE 4 DAYS 3 NIGHTS",
+       "price": "IDR 4,250,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-tour-package-3days-2nights",
+       "title": "BALI TOUR PACKAGE 3 DAYS 2 NIGHTS",
+       "price": "IDR 3,450,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "best-atv-adventure-in-bali",
+   "kind": "page",
+   "url": "https://balimajestytour.com/best-atv-adventure-in-bali/",
+   "wpId": 9360,
+   "title": "Best Bali  ATV",
+   "documentTitle": "Best Bali ATV - Bali Majesty Tour",
+   "metaDescription": "Discover and Book popular tour in Bali, tour packages, Bali activity and customized tour with best rates and service guarantee",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2023/02/e242a26a-5006-425e-b0b3-767557dd7246.webp",
+   "h1": [],
+   "lang": "en",
+   "date": "2022-12-08T00:37:42",
+   "modified": "2024-03-21T06:08:17",
+   "featuredImage": "https://balimajestytour.com/wp-content/uploads/2023/02/e242a26a-5006-425e-b0b3-767557dd7246.webp",
+   "toursListed": [
+    "kuber-atv-ride",
+    "batubulan-atv-ride",
+    "tampak-siring-atv-ride",
+    "atv-ride-and-ubud-rafting",
+    "atv-ride-and-bali-swing",
+    "singapadu-atv-ride"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "slider": [
+      {
+       "title": "Slide",
+       "thumb": null,
+       "images": [
+        "https://balimajestytour.com/wp-content/uploads/2022/12/mobile.png"
+       ],
+       "text": "",
+       "links": [],
+       "video": []
+      }
+     ]
+    },
+    {
+     "heading": "Thrilling Bali ATV | Bali Budget ATV Ride | The Cheapest ATV Bali Ride",
+     "level": 3,
+     "paragraphs": [
+      "Warmest greeting from Bali Majesty Tour we are proudly present our Bali ATV ride with the cheapest, Reliable with 2 Hours ATV Trek. Bali ATV or Quad Bike offer an exciting experience during your vacation on Bali island. Our experience instructor will carry out a full safety briefing before riding through rice terrace, plantation, bamboo forest, jungle, river, villages, and picturesque panorama. If it’s more of a challenge that you crave, our instructor will guide you through some of the most technical terrain our site has to offer, traverse seemingly impossible slopes, down hill and then use the full power of the bikes to ascend back to the up hill. The inner side of Bali by exploring the island’s hidden beauty in a way that you’ve never done before. Experience the excitement of riding a powerful semi automatic 250 cc ATV in central of the most stunning countryside Bali has to offer. Bali ATV activity are daily trips, dry or raining season the activity challenge must go on, depend to your self preference. Do you really want to be back to the nature while pampering your adrenaline on quad bike? Let’s join with us and feel the unforgettable memories during explore Bali from your ATV motor."
+     ]
+    },
+    {
+     "heading": "BALI MAJESTY TOUR SPECIAL ONLINE RATE | One Stop Site for ATV Adventure in Bali",
+     "level": 5,
+     "paragraphs": [
+      "We provide a variety of ATV adventure tours in Bali, available in numerous locations near Ubud. Please choose Bali ATV Ride tour that meets all your needs and budget."
+     ],
+     "tours": [
+      {
+       "slug": "kuber-atv-ride",
+       "title": "KUBER ATV RIDE",
+       "price": "IDR 899,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "batubulan-atv-ride",
+       "title": "BATUBULAN ATV RIDE",
+       "price": "IDR 650,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "tampak-siring-atv-ride",
+       "title": "TAMPAK SIRING ATV RIDE",
+       "price": "IDR 750,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "atv-ride-and-ubud-rafting",
+       "title": "COMBO ATV RIDE & UBUD RAFTING",
+       "price": "IDR 1,100,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "atv-ride-and-bali-swing",
+       "title": "COMBO ATV RIDE & BALI SWING",
+       "price": "IDR 999,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "singapadu-atv-ride",
+       "title": "SINGAPADU ATV RIDE",
+       "price": "IDR 550,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ],
+     "buttons": [
+      {
+       "label": "EASY BOOKING",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "blog",
+   "kind": "page",
+   "url": "https://balimajestytour.com/blog/",
+   "wpId": 5939,
+   "title": "Blog",
+   "documentTitle": "Blog - Bali Majesty Tour",
+   "metaDescription": "Bali Majesty Tour blog, Discover and Book your private tour, Bali activities, tour packages, ticket and customized tour with best rates and services",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Home Page"
+   ],
+   "lang": "id",
+   "date": "2019-04-13T04:08:44",
+   "modified": "2019-05-05T04:15:16",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Home Page",
+     "level": 1,
+     "paragraphs": [
+      "Warga Bali dan wisatawan yang berkunjung ke pualu Dewata dimanjakan dengan sejumlah objek wisata baru, sehingga kunjungan ataupun liburan tidak akan membosankan, Bali tidak hanya sekedar pantainya saja yang didominasi oleh kawasan wisata Bali Selatan, ataupun pemandangan sawah terasering yang banyak anda temukan di kawan Ubud dan Tabanan. Kini di wilayah Bali Barat atau kabupaten […]",
+      "Pantai memang mendominasi objek wisata yang ada di Bali dan menyuguhkan berbagai keindahan flash loan comparisons dan keunikannya tersendiri, mungkin sementara ini wisatawan masih menjadikan kawasan pantai Bali Selatan menjadi tujuan wisata favorit seperti Kuta, Jimbaran, Tanjung Benoa dan Pandawa dan tentunya tempat-tempat tersebut selalu ramai pengunjung dan tidak pernah sepi aktivitas. Nah jika anda […]"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "destinations",
+   "kind": "page",
+   "url": "https://balimajestytour.com/destinations/",
+   "wpId": 4860,
+   "title": "Destinations",
+   "documentTitle": "Destinations - Bali Majesty Tour",
+   "metaDescription": "Choose all destinations around Bali with our best price and service, best thing to do in Bali",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Destinations"
+   ],
+   "lang": "en",
+   "date": "2017-01-25T06:52:02",
+   "modified": "2019-04-26T04:44:03",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/04/Farizun-Amrod-Saad-1281x500.jpg"
+     ]
+    },
+    {
+     "heading": "Destinations",
+     "level": 1,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/04/tegallalang-ubud-1-1.jpg"
+     ]
+    },
+    {
+     "heading": "Ubud",
+     "level": 3,
+     "paragraphs": [
+      "16 tours",
+      "View all tours"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/04/foto_Tanah_Lot_Bali.jpg"
+     ]
+    },
+    {
+     "heading": "Tabanan",
+     "level": 3,
+     "paragraphs": [
+      "19 tours",
+      "View all tours"
+     ]
+    },
+    {
+     "heading": "Nusa Penida",
+     "level": 3,
+     "paragraphs": [
+      "2 tours",
+      "View all tours"
+     ]
+    },
+    {
+     "heading": "Nusa Lembongan",
+     "level": 3,
+     "paragraphs": [
+      "1 tour",
+      "View all tours"
+     ]
+    },
+    {
+     "heading": "East Bali",
+     "level": 3,
+     "paragraphs": [
+      "2 tours",
+      "View all tours"
+     ]
+    },
+    {
+     "heading": "Buleleng",
+     "level": 3,
+     "paragraphs": [
+      "1 tour",
+      "View all tours"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/03/kecak-dance-at-uluwatu-temple-bemyguest-kecak-dance-story.jpg"
+     ]
+    },
+    {
+     "heading": "Badung",
+     "level": 3,
+     "paragraphs": [
+      "22 tours",
+      "View all tours"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "multi-day-tour-tickets",
+   "kind": "page",
+   "url": "https://balimajestytour.com/multi-day-tour-tickets/",
+   "wpId": 5245,
+   "title": "Multi Day Tours",
+   "documentTitle": "Multi Day Tours - Bali Majesty Tour",
+   "metaDescription": "Discover and Book your Bali tour packages and get unforgettable memories under our assist offer best prices",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2019/11/tukad-cepung-waterfall-4-1140x855.jpg",
+   "h1": [
+    "Multi Day Tours"
+   ],
+   "lang": "en",
+   "date": "2019-03-12T05:37:23",
+   "modified": "2026-03-09T06:18:39",
+   "featuredImage": "https://balimajestytour.com/wp-content/uploads/2019/11/tukad-cepung-waterfall-4-1140x855.jpg",
+   "toursListed": [
+    "bali-tour-package-5-days",
+    "bali-tour-package-4-days",
+    "bali-tour-package-3-days",
+    "bali-tour-package-2-days"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/11/36711810353_e9037b84d1_b.jpg"
+     ]
+    },
+    {
+     "heading": "Multi Day Tours",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "bali-tour-package-5-days",
+       "title": "BALI TOUR PACKAGE 5 DAYS",
+       "price": "IDR 5,600,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-tour-package-4-days",
+       "title": "BALI TOUR PACKAGE 4 DAYS",
+       "price": "IDR 4,400,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-3-days",
+       "title": "BALI TOUR PACKAGE 3 DAYS",
+       "price": "IDR 3,800,000",
+       "info": "",
+       "ribbon": "BEST OFFER"
+      },
+      {
+       "slug": "bali-tour-package-2-days",
+       "title": "BALI TOUR PACKAGE 2 DAYS",
+       "price": "IDR 3,200,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "nusa-penida-tour-1-hari-snorkeling",
+   "kind": "page",
+   "url": "https://balimajestytour.com/nusa-penida-tour-1-hari-snorkeling/",
+   "wpId": 7975,
+   "title": "Nusa Penida Tour 1 Hari + Snorkeling",
+   "documentTitle": "Nusa Penida Tour 1 Hari + Snorkeling - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/ac.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T01:43:02",
+   "modified": "2024-11-25T06:11:31",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/ac.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Nusa Penida Tour 1 Hari + Snorkeling",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4
+    },
+    {
+     "heading": "Island trip :",
+     "level": 4,
+     "lists": [
+      [
+       "Angels Billabong",
+       "Broken Beach ( Pasih Uug )",
+       "Kelingking Beach"
+      ]
+     ]
+    },
+    {
+     "heading": "Snorkeling trip :",
+     "level": 4,
+     "lists": [
+      [
+       "Gamat Bay",
+       "Wall Point",
+       "Manta Bay"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary : Nusa Penida Tour 1 Hari + Snorkeling",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:30",
+        "Pengambilan tiket boat di Pelabuhan Sanur"
+       ],
+       [
+        "08:00",
+        "Boat berangkat ke Nusa Penida"
+       ],
+       [
+        "09:00",
+        "Sampai di Nusa Penida"
+       ],
+       [
+        "10:00",
+        "Sampai di Angel Billabong dan Broken Beach"
+       ],
+       [
+        "12:00",
+        "Makan siang sambil beristirahat"
+       ],
+       [
+        "12:45",
+        "Sampai di Kingking Beach"
+       ],
+       [
+        "14:15",
+        "Sampai di Pelabuhan Toyapakeh untuk berangkat snorkelin dengan boat ke 3 spot"
+       ],
+       [
+        "15:15",
+        "Berangkat ke pelabuhan"
+       ],
+       [
+        "17.00",
+        "Berangkat dari pelabuhan Nusa Penida ke pelabuhan Sanur Bali"
+       ],
+       [
+        "17:45",
+        "Sampai di pelabuhan Sanur Bali dan selesai."
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Mobil Full AC, BBM, Parkir, Driver Sebagai Tour Guide & Photographer"
+      ],
+      [
+       "Private Tour Tidak Akan Di Gabung Dengan Peserta Lain"
+      ],
+      [
+       "Retribusi Kunjungan Ke Pulau Nusa Penida"
+      ],
+      [
+       "Tickets Masuk Wisata"
+      ],
+      [
+       "Makan Siang Di Resto"
+      ],
+      [
+       "Biaya Sewa Alat Snorkeling & Boat Menuju Spots Snorkeling"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Penjemputan Dari Hotel Menuju Pelabuhan Sanur"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 1.160.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 805.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 735.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 685.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 660.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 640.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ],
+      [
+       "+62 819-1628-9844"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "nusa-penida-tour-kombinasi-barat-dan-timur",
+   "kind": "page",
+   "url": "https://balimajestytour.com/nusa-penida-tour-kombinasi-barat-dan-timur/",
+   "wpId": 7954,
+   "title": "Nusa Penida Tour Kombinasi (Barat dan Timur)",
+   "documentTitle": "Nusa Penida Tour Kombinasi (Barat dan Timur) - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/diamond-beach-nusa-penida-bali.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T00:54:55",
+   "modified": "2024-11-25T06:09:22",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/diamond-beach-nusa-penida-bali.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Nusa Penida Tour Kombinasi (Barat dan Timur)",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4,
+     "lists": [
+      [
+       "Diamond Beach",
+       "Raja Lima / Pulau Seribu",
+       "Rumah Pohon Mollenteng",
+       "Angels Billabong",
+       "Broken Beach / Pasih Uug",
+       "Kelingking Beach"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary: Nusa Penida Tour Kombinasi (Barat dan Timur)",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:30",
+        "Pengambilan tiket fast boat di pelabuhan Sanur"
+       ],
+       [
+        "08:00",
+        "Boat berangkat ke Nusa Penida"
+       ],
+       [
+        "09:00",
+        "Boat sampai di Nusa Penida"
+       ],
+       [
+        "10:00",
+        "Sampai di Diamond Beach"
+       ],
+       [
+        "11.00",
+        "Sampai di Raja Lima dan Rumah Pohon Molenteng"
+       ],
+       [
+        "12:00",
+        "Makan siang di restaurant dan istirahat"
+       ],
+       [
+        "13:30",
+        "Sampai di Angel Billabong dan Broken Beach"
+       ],
+       [
+        "14:30",
+        "Sampai di Klingking Beach"
+       ],
+       [
+        "15.30",
+        "Berangkat dari Kelingking menuju Pelabuhan Nusa Penida"
+       ],
+       [
+        "16:30",
+        "Berangkat dari pelabuhan Nusa Penida ke pelabuhan Sanur"
+       ],
+       [
+        "17.25",
+        "Sampai di pelabuhan Sanur dan selesai"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Mobil Full AC, BBM, Parkir, Driver Sebagai Tour Guide & Photographer"
+      ],
+      [
+       "Private Tour Tidak Digabung Dengan Peserta Lain"
+      ],
+      [
+       "Tickets Masuk Wisata"
+      ],
+      [
+       "Retribusi Kunjungan Ke Pulau Nusa Penida"
+      ],
+      [
+       "Makan Siang Di Resto"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Penjemputan Dari Hotel Menuju Pelabuhan Sanur"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 1.065.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 730.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 615.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 570.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 430.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 510.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-nusa-penida-tour",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-nusa-penida-tour/",
+   "wpId": 7758,
+   "title": "Paket Nusa Penida Tour",
+   "documentTitle": "Paket Nusa Penida Tour - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/elementor/thumbs/logo-rentcar_1@100x-ppni87c3efod46hkggu2v6q2vrcqqmu8pmarzitggm.png",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-19T02:21:37",
+   "modified": "2026-06-16T07:52:13",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "lists": [
+      [
+       "+62 819-1628-9844"
+      ]
+     ],
+     "slider": [
+      {
+       "title": "Slide",
+       "thumb": "//balimajestytour.com/wp-content/uploads/2022/04/1-3-100x50.jpg",
+       "images": [
+        "https://balimajestytour.com/wp-content/uploads/2022/04/1-3.jpg"
+       ],
+       "text": "",
+       "links": [],
+       "video": []
+      },
+      {
+       "title": "Slide",
+       "thumb": "//balimajestytour.com/wp-content/uploads/2022/04/8-1-100x50.jpg",
+       "images": [
+        "https://balimajestytour.com/wp-content/uploads/2022/04/8-1.jpg"
+       ],
+       "text": "",
+       "links": [],
+       "video": []
+      },
+      {
+       "title": "Slide",
+       "thumb": "//balimajestytour.com/wp-content/uploads/2022/04/wisata-alam-raja-lima-atau-rumah-pohon-molenteng-100x50.jpg",
+       "images": [
+        "https://balimajestytour.com/wp-content/uploads/2022/04/wisata-alam-raja-lima-atau-rumah-pohon-molenteng.jpg"
+       ],
+       "text": "",
+       "links": [],
+       "video": []
+      }
+     ]
+    },
+    {
+     "heading": "Ingin Liburan ke Nusa Penida?",
+     "level": 3,
+     "paragraphs": [
+      "Percayakan Kepada Kami Untuk Memandu Liburan Anda di Nusa Penida. Driver Yang Ramah, Bisa Bantu Photo Sepuasnya."
+     ]
+    },
+    {
+     "heading": "Temukan Paket Wisata Nusa Penida Yang Cocok Untukmu",
+     "level": 3,
+     "paragraphs": [
+      "Berikut paket wisata Nusa Penida tour yang kami rancang dengan pengalaman kami dan berdasarkan permintaan wisatawan",
+      "Jika kalian punya itinerary tersendiri diluar paket wisata nusa penida tour yang kami sediakan, Silahkan hubungi kami untuk konsultasi harga terbaik paket wisata Nusa Penida"
+     ]
+    },
+    {
+     "heading": "WELCOME TO",
+     "level": 5
+    },
+    {
+     "heading": "Bali Majesty Tour",
+     "level": 3,
+     "paragraphs": [
+      "Dengan senang hati kami menyambut anda di Pulau Dewata. Kami menyertakan di sini layanan tour Bali & paket tour Nusa Penida mengunjungi banyak tempat menarik, baik menyediakan Program paket tour Bali, paket tour Nusa Penida, layanan transportasi dan pemesanan ticket aktivitas atau pertualangan. Untuk kenyamanan Anda sendiri perjalanan dapat disesuaikan sesuai keinginan anda. untuk permintaan anda.\nKami akan membantu anda dari kedatangan tepat di bandara hingga keberangkatan anda dari Bali, Tujuan kami adalah membuat perjalanan anda menjadi berkesan. Kami juga dapat membantu anda mengatur itinerary selama menggunakan jasa layanan kami dan tentu dengan harga bersaing dengan memperioritaskan pelayanan terbaik.\nSalam hormat dan sampai jumpa di Bali"
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida",
+     "level": 3,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/99bde200-fe7f-46b9-bcb7-071aeacb95c7.jpg"
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida Barat 1 Hari",
+     "level": 5,
+     "paragraphs": [
+      "Start - IDR",
+      "460.000",
+      "/Pax"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/tree-house.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Lihat Detail",
+       "href": "https://balimajestytour.com/paket-tour-nusa-penida-1-hari-barat/"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida Timur 1 Hari",
+     "level": 5,
+     "paragraphs": [
+      "Start - IDR",
+      "490.000",
+      "/Pax"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/diamond-beach-nusa-penida-bali.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Lihat Detail",
+       "href": "https://balimajestytour.com/paket-tour-nusa-penida-1-hari-timur/"
+      }
+     ]
+    },
+    {
+     "heading": "Nusa Penida Tour Kombinasi (Barat Dan Timur)",
+     "level": 5,
+     "paragraphs": [
+      "Start - IDR",
+      "510.000",
+      "/Pax"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2024/01/326138890.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Lihat Detail",
+       "href": "https://balimajestytour.com/nusa-penida-tour-kombinasi-barat-dan-timur/"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour 2 Hari 1 Malam Nusa Penida",
+     "level": 5,
+     "paragraphs": [
+      "Start - IDR",
+      "950.000",
+      "/Pax"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/ac.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Lihat Detail",
+       "href": "https://balimajestytour.com/paket-tour-2-hari-1-malam-nusa-penida/"
+      }
+     ]
+    },
+    {
+     "heading": "Nusa Penida Tour 1 Hari + Snorkeling",
+     "level": 5,
+     "paragraphs": [
+      "Start - IDR",
+      "640.000",
+      "/Pax"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/broken-beach-villa.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Lihat Detail",
+       "href": "https://balimajestytour.com/nusa-penida-tour-1-hari-snorkeling/"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida 2 Hari 1 Malam + Snorkeling",
+     "level": 5,
+     "paragraphs": [
+      "Start - IDR",
+      "1.099.000",
+      "/Pax"
+     ],
+     "buttons": [
+      {
+       "label": "Lihat Detail",
+       "href": "https://balimajestytour.com/paket-tour-nusa-penida-2-hari-1-malam-snorkeling/"
+      }
+     ]
+    },
+    {
+     "heading": "Kenapa Harus Pilih Kami",
+     "level": 3,
+     "paragraphs": [
+      "Berikut ini adalah kelebihan yang kami tawarkan ketika liburan menggunakan jasa layanan BALI MAJESTY TOUR"
+     ]
+    },
+    {
+     "heading": "Harga Terjangkau & Jujur",
+     "level": 5,
+     "paragraphs": [
+      "Harga yang ditawarkan merupakan harga jujur. Tidak akan ada kenaikan harga setelah booking. tidak ada tambahan biaya selama trip (diluar kebutuhan pribadi)"
+     ]
+    },
+    {
+     "heading": "Free Edit Photo (optional)",
+     "level": 5,
+     "paragraphs": [
+      "Jika anda memerlukan bantuan untuk editing photo maka kami siap membantu anda."
+     ]
+    },
+    {
+     "heading": "Fasilitas Super Komplit",
+     "level": 5,
+     "paragraphs": [
+      "Semua kebutuhann selama trip sudah masuk dalam paket lhoo.. so kamu gak perlu pusing mikirin ini itu."
+     ]
+    },
+    {
+     "heading": "Guide Rasa Teman",
+     "level": 5,
+     "paragraphs": [
+      "Guide yang friendly banget yang membuat liburan anda nyaman dan berkesan."
+     ]
+    },
+    {
+     "heading": "Free Photographer",
+     "level": 5,
+     "paragraphs": [
+      "Liburan bersama BALI MAJESTY TOUR akan dipotoin sepuasnya dengan hasil yang memuaskan"
+     ]
+    },
+    {
+     "heading": "BALI MAJESTY Poin",
+     "level": 5,
+     "paragraphs": [
+      "BALI MAJESTY Poin adalah program loyalti yang didapatkan oleh pelanggan yang sudah liburan bersama kami yang berupa kupon diskon"
+     ]
+    },
+    {
+     "heading": "Kepuasan Pelanggan Kami !",
+     "level": 3,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/05/Untitled-1-copy.png"
+     ],
+     "buttons": [
+      {
+       "label": "Write a Review",
+       "href": "https://www.tripadvisor.ca/UserReview-g297694-d15082627-Bali_Majesty_Tour-Denpasar_Bali.html"
+      }
+     ],
+     "reviews": [
+      {
+       "text": "Overall the tour program was excellent. Our itinerary for 6 nights and 7 days. We had the most remarkable family tour with majesty tours Not only everything was perfect, but we felt, in every instance, that our guide (Putu) truly cared about us, and did their best to make this trip memorable. For us this definitely has become the most enjoyable adventurous, and stunning journey of our life -",
+       "stars": 5,
+       "name": "prabhusp2023",
+       "date": "February 4, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Putu was great leading us everywhere we went in bali! He gave us great tips about ubud! Highly recommended!!",
+       "stars": 5,
+       "name": "saloc792",
+       "date": "January 5, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Bali Majesty Tour is highly recommended as they are trusted and easy going with our requests and changes. Very accommodating,\nWe were assigned a very active driver who are knowledgeable and good.\nWe had a great time in Bali and wish to convey our thanks to Mr Putu and Mr Kadek.",
+       "stars": 4,
+       "name": "PJKho",
+       "date": "October 21, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Putu (our tour guide) responded to our request within a few hours and arranged a wonderful tour for us with very little notice.\nWe asked to see the coffee plantation, the waterfall, artists village, rice terraces and a temple (at his recommendation). He created the perfect itinerary for this and whilst entrance fees were not included this was no issue at all as they are so cheap. We were very impressed with the cost of the tour aswell.\nA wonderful day overall and he even took photos for us which are brilliant.\nThanks Putu!",
+       "stars": 5,
+       "name": "eamackay",
+       "date": "March 7, 2020",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "This summer vacations we booked with Bali Majesty Tour, and they helped to make our vacation as maximum confortable as possible . The service of the workers of the company, specially Putu, was very kind asking us all the time if we needed anything, also we had a problem with une of the hotels we booked and they kindly helped us without asking back for anything.\nIf you want your vacations to be fully organised by the best specialist of Bali, book with Bali Majesty.\nThank you so much team majesty tour.",
+       "stars": 5,
+       "name": "karimb643",
+       "date": "August 18, 2019",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "It’s amazing\nAll staff are very kindnesses\nThey can speak several word\nI wanna come again and need their supporting",
+       "stars": 5,
+       "name": "Traveler12702770350",
+       "date": "November 7, 2018",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Our drivers went above and beyond for us in both Nusa Penida and Ubud! We drove all over both islands on multiple different days and saw several attractions per day. Our drivers would recommend better places based on our interests and show us things we didn’t even know where there.\nThis is the best way to see Bali!! They will help you navigate every thing and take pictures along the way. 11/10 highly recommend. From getting us local snacks\nDriving in Bali isn’t for the faint of heart, we were so grateful that Bali Majesty accommodated us on short notice. They were always on time even when we were not. And made sure we got to see everything and more that we wanted to as well as made lunch recommendations for places that were safe for us to eat. We cannot wait to come back and book with them again, to see more of what Bali has to offer!",
+       "stars": 5,
+       "name": "516alysec",
+       "date": "February 7, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Putu has been wonderful in providing tailor made packages for holidays. He is really informative and has helped us by giving amazing experience. Always on time and polite for listening to all our small and big requests. Highly recommended!",
+       "stars": 5,
+       "name": "rachitd2022",
+       "date": "September 5, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Wonderful experience with Bali tours. Mr. Puttu was kind and considerate. He helped us with all the arrangements. Our driver n guide who took us around Mr. Gede Ariawan was excellent. He took us around and explained everything so patiently. He took us to really nice places for lunch and dinner. Very dedicated. Highly recommend these guys. They offer excellent service",
+       "stars": 5,
+       "name": "Prathika H",
+       "date": "March 1, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Get recommendation from my friend, me and my family 3 days using the Bali Majesty Tour service, we were very helped by the driver Putu he was very deft in providing us services and arranging our vacation trips, exceptional service and high recommended,thank you Putu our will planning vacation next year came to Bali and using again Bali majesty tour service",
+       "stars": 5,
+       "name": "Putu Y",
+       "date": "September 11, 2019",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "I loved every moment of my trip to Bali and that is thanks to Putu and Gede. I could never have imagined a better experience. Gede was a fantastic guide and driver and showed me so many wonderful things. This was a trip of a lifetime and I will never forget it.",
+       "stars": 5,
+       "name": "monicacR2455RY",
+       "date": "June 7, 2021",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "I used Mr Putu company services for Kota Bali 3 days he send for us guide Mr Made he is really amazing guy. Mr made make our 3 days Kota Bali trip wonderful. But on 4th day we want to Go Nusa penida Island and Mr Putu arrange for us the tour guide I think he is the wrost guide in Nusa penida he spoiled our day and I pay him extra money for don't rush us . Our all pictures he took it was like he don't want to take pictures for us some of sample I already uploaded here. For go to Nusa Penida tour please don't use Mr Putu service he recommended tour guide will spoiled Ur day. And Mr Putu will not take responsibility for that and will he will try to balme u that he done with me. His tour guide very smart he took some photos by his phone every single place it's very nice but when give our phone for take pics it's really bad way he take pictures just simply clicking. So best way To tour Nusa penida Island find good tour guide by YouTube or online with good Review.",
+       "stars": 1,
+       "name": "Amir_Wang20",
+       "date": "December 1, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "My partner and I celebrated our 20th wedding anniversary with an incredible experience with Bali Majesty during our couples' vacation. Puttu, the owner, who also served as our guide, was punctual and proficient in English. They not only ensured our itinerary ran smoothly but also enriched our journey with insightful historical explanations. We felt well taken care of throughout our trip. Highly recommended!",
+       "stars": 5,
+       "name": "dhirajbt",
+       "date": "October 6, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "We were in Bali 1st week of Jun for 1 week holiday and hired a taxi from Bali majesty tours and services - Putu was my driver n he is really amazing person and I recommend Putu for anyone travelling Bali for holidays — his whats app +62 819-1628-9844",
+       "stars": 5,
+       "name": "Nagraj G",
+       "date": "June 20, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Satisfied of the service, friendly guide/driver and provided all the necessary information for me for the trip",
+       "stars": 4,
+       "name": "HooT5",
+       "date": "December 18, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "We visit Bali for a week annually, a few years ago, Bali Majesty Tours were recommended to provide our daily transport needs. Mr Putu has never let us down. Consistent friendly, reliable, and high quality service, every time we are here. We make a 7 day block, whole day, every day booking. It is so comforting to know, from when we walk out of the terminal, to when we return to leave, that we have a reliable and trusted driver, with a quality reliable vehicle, to drive us where we would like to go. I feel especially at ease that when my wife goes out for shopping or massage etc, she has a trusted high quality service to drop of and pick her up when she’s ready. Mr Putu has a wealth of information and experience, on places and things to do also. If your searching for a high quality, very reliable driver or Bali Tour Service company, look no further than Mr Putu, and his Bali Majesty Tour company. I cannot recommend highly enough!",
+       "stars": 5,
+       "name": "Nontoxicbeds",
+       "date": "January 22, 2019",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "The trip was very good and we really like this tour service. The tour guide also very nice and friendly",
+       "stars": 5,
+       "name": "SaraniyaaP",
+       "date": "December 22, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Chartered a car for a day for our pre-wedding photoshoot and the driver was on time. The car is well-maintained too. We did a customize tour the very next day! Even though it was a last minute decision to do so, Bli Putu had recommended really nice places and good local Bali food. We love the experience and planned to book him again shall we visit Bali next time with our friends and family~ Thank you Bli Putu for the wonderful experience!",
+       "stars": 5,
+       "name": "meilianaha",
+       "date": "July 22, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Putu did an amazing job! Felt like a VIP throughout the tour he made us feels safe and manage to cover everything & everywhere as listed in the tour itinerary Highly recommended to all Not only we gained memories and experiences, we also made friends many thanks Putu!",
+       "stars": 5,
+       "name": "Christine A",
+       "date": "November 26, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "The best tour provided by the company and our driver cum guide Mr Puttu was just amazing very cooperative and friendly.. he made our tour very rasy and comfortable.. Thank you Mr Puttu .",
+       "stars": 5,
+       "name": "anita s",
+       "date": "July 7, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "all very organized and neat this incredible trip, we first used the service to Bali BALI MAJESTY TOUR. Recommended from my friend, very wonderful and memorable. We have a trip to Bali, a beautiful destination are all already in the include in this package, and the drivers are very friendly help during our vacation in Bali. THANKS",
+       "stars": 5,
+       "name": "84berry",
+       "date": "October 7, 2019",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Exceptionally professional services and a proficient guide in Putu. Was very friendly,helpful and punctual",
+       "stars": 5,
+       "name": "917indranild",
+       "date": "January 30, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "The service, driver behaviour, plan and every thing was nice. The package was planned very well even we prioritize the place and activities and driver helped us to cover all on time.",
+       "stars": 5,
+       "name": "Excursion10136368651",
+       "date": "July 4, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Putu and the team at Majesty were such a huge help during our first visit to Bali. The communication was reliable from the beginning and all questions and requests were seen to immediately. Putu was so accommodating and ensured every need was met in order to give us the perfect holiday.\nWe took day trips around Ubud and Seminyak, as well as flawless airport transfers. Putu arranged discounted tickets for the Nusa Lembongan fast boat, which saved us a few headaches. Being a local himself, Putu offered detailed explanations about Balinese culture and Hindu customs and ceremonies. He was also very handy with cuisine and activity recommendations.\nWe look forward to returning and using this service again.",
+       "stars": 5,
+       "name": "african_bean26",
+       "date": "January 31, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "First time went overseas holiday. Putu is the best, will return to Bali to visit putu. my family love his company, he look after so well. putu you’re the best",
+       "stars": 5,
+       "name": "Cindy T",
+       "date": "December 10, 2018",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Putu did an amazing job! Felt like a VIP throughout the tour he made us feels safe and manage to cover everything & everywhere as listed in the tour itinerary Highly recommended to all Not only we gained memories and experiences, we also made friends many thanks Putu!",
+       "stars": 5,
+       "name": "131christineannep",
+       "date": "November 26, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "This review is overdue and I finally able to sit down and spill all the good experiences with Bli Putu. I communicated and planned with him months prior to the trip. He suggested a few changes on my itinerary according to his past experiences and he made sure that nothing was extra expenses for us. As time is important to us, he's always punctual. Did Bli Putu not just showed up clean and professional, he offered beyond my expectation, like bought pain killer or other medicine or local fruits for our members without being asked. I felt blessed being escorted with Bli Putu in this tour. Thank you for being an amazing guide and looking forward to have him when I will visit Bali.",
+       "stars": 5,
+       "name": "Wiwiek J",
+       "date": "October 12, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "It was an amazing tour discovering all of bali. The Tour was beautiful with amazing locations and best instgram-able spots. The tour guide was the best, Putu took care of us, provided us great tips, and most of all guaranteed our safety. The tour was also very flexible with our arrangments, overall a true local balienese experience.",
+       "stars": 5,
+       "name": "Bep1s",
+       "date": "November 26, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "It was a great experience traveling with Bali Majesty. The driver, Bli Kadek is very nice & ontime..",
+       "stars": 5,
+       "name": "sujanto_1",
+       "date": "April 29, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Thanks for Putu for transport arrangement.. He always check with us, if we were happy and enjoy with the driver service provided..",
+       "stars": 5,
+       "name": "Eye Nation Medi... M",
+       "date": "September 4, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "The service, driver behaviour, plan and every thing was nice. The package was planned very well even we prioritize the place and activities and driver helped us to cover all on time.",
+       "stars": 5,
+       "name": "Excursion10136368651",
+       "date": "July 4, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Pickup at our hotel was right on time. We were brought to and around Ubud by Bli Putu, who guided us through our visit to a Hindu temple, monkey forest, rice fields and coffee plantation. He knows how to get the most bang for our buck and also gave us awesome food recommendation. We had a pleasant chat about Balinese culture and other places we can go to in our next visit.",
+       "stars": 5,
+       "name": "stevenpP321ME",
+       "date": "July 22, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Bli Putu was super nice and my frienda and I enjoyed the trip so much. Great and friendly. Highly recommended service to book when you are in Bali!",
+       "stars": 5,
+       "name": "olizaa2022",
+       "date": "March 27, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Putu was great leading us everywhere we went in bali! He gave us great tips about ubud! Highly recommended!!",
+       "stars": 5,
+       "name": "saloc792",
+       "date": "January 5, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "I had a wonderful time in Bali thanks to Tour Guide Putu. I enjoyed the fact that Putu allowed us to customized our tour and provided helpful information to help us make our decision. He was very knowledgeable, friendly, and punctual. He showed me the amazing scenery of Bali, from the beautiful rice fields to the majestic temples. He also gave me tips on where to eat, shop, and relax. He made sure I was comfortable and happy throughout the tour. I highly recommend Tour Guide Putu to anyone who wants to experience the best of Bali. I would not hesitate to use or recommend Putu and his company.",
+       "stars": 5,
+       "name": "Randy T",
+       "date": "January 15, 2024",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Friendly tour guide n fantastic places to visit in Bali. Have a romantic honeymoon too n sweet memories.",
+       "stars": 5,
+       "name": "RoyKogila",
+       "date": "March 5, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "At first I didn’t really like Bali but as soon as putu (our driver) took us to places and helped us with things I began to enjoy my holiday. I was very scared as it was my first time at Bali and over seas but putu helped all of us feel like we were at home. He is not only friendly but also very honest. I don’t know what we would have done without putu. He was the best driver we could of had. Overall, I was very happy we chose this company on our trip to Bali as they were not only kind but honest when it came to things we didn’t understand and needed help with.",
+       "stars": 5,
+       "name": "vvtae",
+       "date": "December 11, 2018",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "I visited to bali in early Nov with my mom. We joined with bali majesty tour along our journey and satisfied with their great services. Especially Mr.Putu, he was so kind, respect to his customers and explained everything about bali. We were really appreciated for joining this tour. We had only 3 and half day to visit in bali but bali majesty arranged for us to visit many locations with best price also. I would say bali is amazing. If we have chance to visit bali again in future, we would join bali majesty and explore all the natures in Bali Island!",
+       "stars": 5,
+       "name": "NehNe",
+       "date": "November 2, 2022",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "I loved every moment of my trip to Bali and that is thanks to Putu and Gede. I could never have imagined a better experience. Gede was a fantastic guide and driver and showed me so many wonderful things. This was a trip of a lifetime and I will never forget it.",
+       "stars": 5,
+       "name": "monicacR2455RY",
+       "date": "June 7, 2021",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      },
+      {
+       "text": "Exceptionally professional services and a proficient guide in Putu. Was very friendly,helpful and punctual",
+       "stars": 5,
+       "name": "917indranild",
+       "date": "January 30, 2023",
+       "link": "https://www.tripadvisor.com/Attraction_Review-g297694-d15082627-Reviews-Bali_Majesty_Tour-Denpasar_Bali.html"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Wisata Nusa Penida Tour",
+     "level": 3,
+     "paragraphs": [
+      "Bali Majesty Tour adalah Travel Agency lokal Bali yang menyediakan paket wisata Nusa Penida tour dengan harga terjangkau namun akan tetap memastikan kepuasan dan keselamatan pelanggan.",
+      "Pengalaman kami lebih dari 7 tahun dibidang pariwisata, maka dengan skill layanan yang baik dan bagus akan mampu memuaskan pelanggan kami.",
+      "Kami dari Bali Majesty Tour hadir untuk melayani travel perjalanan kalian ke Nusa Penida dengan memberikan beberapa penawaran paket wisata Nusa Penida tour yang bisa disesuaikan dengan kondisi dan bujed kalian.",
+      "Karena itu, bagi kalian yang ingin liburan ke Nusa Penida kami sangat merekomendasikan untuk mempercayakan liburan kalian bersama Bali Majesty Tour, dimana kalian bisa memilih sendiri paket wisata Nusa Penida tour yang kami sediakan atau bisa juga pesan secara costume."
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Alamat Kantor",
+     "level": 5,
+     "lists": [
+      [
+       "Jalan Palapa 7, No. 1A, Sesetan, Denpasar – Bali",
+       "Email: hello@balimajestytour.com"
+      ],
+      [
+       "Phone / WhatsApp : +6281916289844"
+      ]
+     ]
+    },
+    {
+     "heading": "Pembayaran",
+     "level": 5
+    },
+    {
+     "heading": "Sosial Media",
+     "level": 5,
+     "paragraphs": [
+      "Asset 1",
+      "PT Bali Majesty Tour\nNOMOR : AHU-02673.AH.01.30.Tahun 2023"
+     ],
+     "lists": [
+      [
+       "Copyright © 2022 Bali Majesty Tour. All Right Reserved.",
+       "Theme & Design"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-1-hari-1-malam-ke-nusa-penida",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-1-hari-1-malam-ke-nusa-penida/",
+   "wpId": 8021,
+   "title": "Paket Tour 1 Hari 1 Malam ke Nusa Penida",
+   "documentTitle": "Paket Tour 1 Hari 1 Malam ke Nusa Penida - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/6-1.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T02:42:16",
+   "modified": "2022-04-25T12:31:34",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/6-1.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour 1 Hari 1 Malam ke Nusa Penida",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4,
+     "lists": [
+      [
+       "Diamond Beach",
+       "Raja Lima / Pulau Seribu",
+       "Rumah Pohon Molenteng /Tree House",
+       "Angel Billabong",
+       "Broken Beach / Pasih Uug",
+       "Klingking Beach",
+       "Crystal Bay Beach (Sunset)"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary: Paket Tour 1 Hari 1 Malam ke Nusa Penida",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:15",
+        "Meeting point pengambilan tiket fast boat di pelabuhan pantai sanur"
+       ],
+       [
+        "08:00",
+        "Boat berangkat ke nusa penida"
+       ],
+       [
+        "08.45",
+        "Sampai di nusa penida"
+       ],
+       [
+        "10.15",
+        "Sampai di objek wisata Diamond Beach"
+       ],
+       [
+        "11.00",
+        "Sampai di Objek wisata Raja Lima dan Ruah Pohon Molenteng"
+       ],
+       [
+        "12.00",
+        "Makan siang di restaurant dan istirahat"
+       ],
+       [
+        "14.00",
+        "Sampai di Angel Billabong dan broken Beach"
+       ],
+       [
+        "15.30",
+        "Sampai di Klingking Beach"
+       ],
+       [
+        "17.00",
+        "Sampai di Crystral Bay Beach Sambil Menunggu sunset"
+       ],
+       [
+        "18.00",
+        "Ke Hotel dan istirahat"
+       ],
+       [
+        "19.00",
+        "Diantar Dinner sampai selesai"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:00",
+        "Breacfast di hotel"
+       ],
+       [
+        "08:50",
+        "Berangkat Ke Pelabuhan"
+       ],
+       [
+        "08.45",
+        "Sampai di pelabuhan sanur - selesai"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Air Mineral"
+      ],
+      [
+       "Mobil Full AC"
+      ],
+      [
+       "Bahan Bakar (BBM)"
+      ],
+      [
+       "Driver Profesional"
+      ],
+      [
+       "Driver Rangkap Photographer"
+      ],
+      [
+       "Parkir"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Dinner"
+      ],
+      [
+       "Pengeluaran Pribadi"
+      ],
+      [
+       "Tiket Masuk Wisata"
+      ],
+      [
+       "Tiping Guide"
+      ],
+      [
+       "Penjemputan (Pick Up and Drop). Area Ubud, Seminyak, Kuta, Airport dan Legian, Price : Rp. 350.000 PP / Mobil. Area Tanjung Benoa, Nusa Dua, Canggu dan Jimbaran, Price : Rp. 400.000 PP / Mobil"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 1.385.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 935.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 819.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 710.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 705.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 635.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-1-hari-1-malam-snorkeling",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-1-hari-1-malam-snorkeling/",
+   "wpId": 7991,
+   "title": "Paket Tour 1 Hari 1 Malam + Snorkeling",
+   "documentTitle": "Paket Tour 1 Hari 1 Malam + Snorkeling - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/bc.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T02:19:14",
+   "modified": "2022-04-29T04:28:56",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/bc.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour 1 Hari 1 Malam + Snorkeling",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4
+    },
+    {
+     "heading": "Destinasi Land Tour :",
+     "level": 4,
+     "lists": [
+      [
+       "Diamond Beach",
+       "Raja Lima / Pulau Seribu",
+       "Rumah Pohon Molenteng /Tree House",
+       "Angel Billabong",
+       "Broken Beach / Pasih Uug",
+       "Crystal Bay Beach (Sunset)"
+      ]
+     ]
+    },
+    {
+     "heading": "Spot Snorkeling :",
+     "level": 4,
+     "lists": [
+      [
+       "Gamat Bay",
+       "Wall Point",
+       "Manta Bay"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary: Paket Tour 1 Hari 1 Malam + Snorkeling",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:15",
+        "Meeting Point di Pelabuhan Sanur"
+       ],
+       [
+        "08:00",
+        "Berangkat ke Nusa Penida dengan Speedboat"
+       ],
+       [
+        "08.45",
+        "Tiba di Nusa Penida (Driver standby di Pelabuhan dengan Kertas Nama)"
+       ],
+       [
+        "10.15",
+        "Tiba di Angels Billabong dan Broken Beach"
+       ],
+       [
+        "12:00",
+        "Tiba di Kelingking Beach dan Pohon Cinta"
+       ],
+       [
+        "13.00",
+        "Makan Siang di Area Kelingking Beach"
+       ],
+       [
+        "13.30",
+        "Tiba di Crystal Bay Beach"
+       ],
+       [
+        "14.30",
+        "Snorkeling 3 Spot / Lokasi"
+       ],
+       [
+        "18.30",
+        "Mengantar makan malam di Restoran"
+       ],
+       [
+        "20.00",
+        "Tiba di Hotel"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:00",
+        "Breakfast di Hotel"
+       ],
+       [
+        "07.50",
+        "Balik ke Pelabuhan Sanur dengan Speedboat"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Mobil Full AC, BBM, Parkir, Driver Sebagai Tour Guide & Photographer"
+      ],
+      [
+       "Private Tour Tidak Akan Di Gabung Dengan Peserta Lain"
+      ],
+      [
+       "Retribusi Kunjungan Ke Pulau Nusa Penida"
+      ],
+      [
+       "Tickets Masuk Wisata"
+      ],
+      [
+       "1 X Makan Siang Di Resto & 1 X Breakfast Di Hotel"
+      ],
+      [
+       "Biaya Sewa Alat Snorkeling & Boat Menuju Spots Snorkeling"
+      ],
+      [
+       "1 Malam Stay Di Hotel Nusa Penida"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Penjemputan Dari Hotel Menuju Pelabuhan Sanur"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 1.60.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 1.085.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 1.035.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 885.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 860.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 785.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-2-hari-1-malam-nusa-penida",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-2-hari-1-malam-nusa-penida/",
+   "wpId": 8057,
+   "title": "Paket Tour 2 Hari 1 Malam Nusa Penida",
+   "documentTitle": "Paket Tour 2 Hari 1 Malam Nusa Penida - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2024/01/326138890.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T06:42:13",
+   "modified": "2025-05-17T13:15:24",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2024/01/326138890.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour 2 Hari 1 Malam Nusa Penida",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "lists": [
+      [
+       "Diamond Beach",
+       "Atuh Beach (Pantai Atuh)",
+       "Pulau Seribu/ Raja Lima",
+       "Rumah Pohon (Molenteng)",
+       "Bukit Teletubies",
+       "Crystal Bay Beach (Sunset Panorama)"
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "lists": [
+      [
+       "Paluang Cliff",
+       "Kelingking Beach",
+       "Broken Beach (Pasih Uug)",
+       "Angel’s Billabong"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary: Paket Tour 2 Hari 1 Malam Nusa Penida",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07.15",
+        "Meeting poin di Pelabuhan Sanur"
+       ],
+       [
+        "08.00",
+        "Fast boat berangkat dari Pelabuhan Sanur menuju Nusa Penida"
+       ],
+       [
+        "08.45",
+        "Tiba di Nusa Penida (driver siap jemput bawa kertas isi nama)"
+       ],
+       [
+        "10.00",
+        "Tiba di Raja lima dan Rumah Pohon Mollenteng"
+       ],
+       [
+        "12.00",
+        "Makan siang di area Raja lima"
+       ],
+       [
+        "12.30",
+        "Tiba di Diamond Beach"
+       ],
+       [
+        "13.30",
+        "Tiba di Atuh Beach"
+       ],
+       [
+        "14.30",
+        "Tiba di Bukit Teletubies (Teletubies Hill)"
+       ],
+       [
+        "17.00",
+        "Tiba di Crystal Bay Beach (Sunset Panorama)"
+       ],
+       [
+        "19.00",
+        "Mengantar makan malam di Restoran"
+       ],
+       [
+        "20.00",
+        "Tiba di Hotel"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:30",
+        "Breakfast di hotel"
+       ],
+       [
+        "08:30",
+        "Berangkat dari Hotel menuju destinasi"
+       ],
+       [
+        "09:15",
+        "Tiba di Angles Tree, Angels Billabong dan Broken Beach"
+       ],
+       [
+        "11:00",
+        "Tiba di Kelingking Beach dan Paluang Cliff"
+       ],
+       [
+        "13.00",
+        "Makan siang di area Kelingking Beach"
+       ],
+       [
+        "15.00",
+        "Balik menuju pelabuhan Nusa Penida"
+       ],
+       [
+        "16.00",
+        "Sampai di pelabuhan Nusa Penida dan check in di fast boat"
+       ],
+       [
+        "16.30",
+        "Keberangkatan fast boat dari Nusa Penida"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Mobil Full AC, BBM, Parkir, Driver Sebagai Tour Guide & Photographer"
+      ],
+      [
+       "Private Tour Tidak Akan Di Gabung Dengan Peserta Lain"
+      ],
+      [
+       "Retribusi Kunjungan Ke Pulau Nusa Penida"
+      ],
+      [
+       "Tickets Masuk Wisata"
+      ],
+      [
+       "1 X Makan Siang Di Resto & 1 X Breakfast Di Hotel"
+      ],
+      [
+       "1 Malam Stay Di Hotel Nusa Penida 1 Room Max 2 Pax"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Penjemputan Dari Hotel Menuju Pelabuhan Sanur"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 2.075.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 1.300.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 1.210.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 1.050.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 1.035.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 950.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-nusa-penida-1-hari-barat",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-nusa-penida-1-hari-barat/",
+   "wpId": 7858,
+   "title": "Paket Tour Nusa Penida 1 Hari Barat",
+   "documentTitle": "Paket Tour Nusa Penida 1 Hari Barat - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/99bde200-fe7f-46b9-bcb7-071aeacb95c7.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-19T14:04:11",
+   "modified": "2024-11-25T06:07:01",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/99bde200-fe7f-46b9-bcb7-071aeacb95c7.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida Barat 1 Hari",
+     "level": 5,
+     "paragraphs": [
+      "Paket Tour Nusa Penida Barat 1 hari adalah paket wisata tour nusa penida yang kami rancang untuk wisatawan yang ingin liburan dan explore Nusa Penida bagian barat.",
+      "Paket wisata Nusa Penida ini sangat cocok untuk wisatawan yang tidak memiliki waktu banyak namun masih bisa liburan ke tempat wisata top yang ada di Nusa Penida."
+     ]
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4,
+     "lists": [
+      [
+       "Klingking Beach",
+       "Broken Beach",
+       "Angel Billabong",
+       "Crystal Bay Beach",
+       "Paluang Cliff"
+      ]
+     ]
+    },
+    {
+     "heading": "Itenerary : Paket Tour Nusa Penida Barat 1 Hari",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:30",
+        "Pengambilan tiket fast boat di pelabuhan Sanur"
+       ],
+       [
+        "08:00",
+        "Boat berangkat ke Nusa Penida"
+       ],
+       [
+        "09.00",
+        "Sampai di Nusa Penida"
+       ],
+       [
+        "10.00",
+        "Sampai di Angel bilabong dan Broken beach"
+       ],
+       [
+        "12.00",
+        "Makan siang di restoran dan bersantai"
+       ],
+       [
+        "13.00",
+        "Sampai di Kelingking beach dan Paluang cliff"
+       ],
+       [
+        "14.30",
+        "Sampai di Crystal bay beach utk bersantai dan bisa berenang"
+       ],
+       [
+        "15.45",
+        "Berangkat ke pelabuhan"
+       ],
+       [
+        "17.00",
+        "Berangkat dari pelabuhan Nusa Penida ke pelabuhan Sanur Bali"
+       ],
+       [
+        "17.45",
+        "Sampai di pelabuhan Sanur Bali dan selesai."
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Mobil Full AC, BBM, Parkir, Driver Sebagai Tour Guide & Photographer"
+      ],
+      [
+       "Private Tour Tidak Akan Di Gabung Dengan Peserta Lain"
+      ],
+      [
+       "Retribusi Kunjungan Ke Pulau Nusa Penida"
+      ],
+      [
+       "Tickets Masuk Wisata"
+      ],
+      [
+       "Makan Siang Di Resto"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Penjemputan Dari Hotel Menuju Pelabuhan Sanur"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 965.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 655.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 555.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 505.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 485.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 460.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-nusa-penida-1-hari-timur",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-nusa-penida-1-hari-timur/",
+   "wpId": 7936,
+   "title": "Paket Tour Nusa Penida 1 Hari Timur",
+   "documentTitle": "Paket Tour Nusa Penida 1 Hari Timur - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/tree-house.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T00:24:56",
+   "modified": "2024-11-25T06:08:12",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/tree-house.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida Timur 1 Hari",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4,
+     "lists": [
+      [
+       "Diamond Beach",
+       "Atuh Beach",
+       "Rumah Pohon Mollenteng",
+       "Raja Lima",
+       "Teletubies Hill (Bukit Teletubies)"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary : Paket Tour Nusa Penida Timur 1 Hari",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07:30",
+        "Pengambilan tiket fast boat di pelabuhan Sanur"
+       ],
+       [
+        "08:00",
+        "Boat berangkat ke Nusa Penida"
+       ],
+       [
+        "09:00",
+        "Boat sampai di Nusa Penida"
+       ],
+       [
+        "10:00",
+        "Sampai di Raja Lima dan Rumah Pohon Mollenteng"
+       ],
+       [
+        "12:00",
+        "Makan siang sambil beristirahat"
+       ],
+       [
+        "13:00",
+        "Sampai di Diamond Beach"
+       ],
+       [
+        "14:30",
+        "Sampai di Atuh Beach"
+       ],
+       [
+        "15:45",
+        "Berangkat ke pelabuhan"
+       ],
+       [
+        "17.00",
+        "Berangkat dari pelabuhan Nusa Penida ke pelabuhan Sanur Bali"
+       ],
+       [
+        "17:45",
+        "Sampai di pelabuhan Sanur Bali dan selesai"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Mobil Full AC, BBM, Parkir, Driver Sebagai Tour Guide & Photographer"
+      ],
+      [
+       "Private Tour Tidak Digabung Dengan Peserta Lain"
+      ],
+      [
+       "Tickets Masuk Wisata"
+      ],
+      [
+       "Retribusi Kunjungan Ke Pulau Nusa Penida"
+      ],
+      [
+       "Makan Siang Di Resto"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Penjemputan Dari Hotel Menuju Pelabuhan Sanur"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 970.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 670.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 580.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 550.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 530.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 490.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-nusa-penida-2-hari-1-malam-snorkeling",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-nusa-penida-2-hari-1-malam-snorkeling/",
+   "wpId": 8038,
+   "title": "Paket Tour Nusa Penida 2 Hari 1 Malam + Snorkeling",
+   "documentTitle": "Paket Tour Nusa Penida 2 Hari 1 Malam + Snorkeling - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/broken-beach-villa.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T03:00:08",
+   "modified": "2024-11-25T06:12:48",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/broken-beach-villa.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida 2 Hari 1 Malam + Snorkeling",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4
+    },
+    {
+     "heading": "Destinasi Land Tour :",
+     "level": 4,
+     "lists": [
+      [
+       "Diamond Beach",
+       "Raja Lima / Pulau Seribu",
+       "Rumah Pohon Molenteng /Tree House",
+       "Angel Billabong",
+       "Broken Beach / Pasih Uug",
+       "Klingking Beach",
+       "Crystal Bay Beach (Sunset)"
+      ]
+     ]
+    },
+    {
+     "heading": "Spot Snorkeling :",
+     "level": 4,
+     "lists": [
+      [
+       "Gamat Bay",
+       "Wall Point",
+       "Manta Bay"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary : Paket Tour Nusa Penida 2 Hari 1 Malam + Snorkeling",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07.15",
+        "Meeting point pengambilan tiket fast boat di pelabuhan Pantai Sanur"
+       ],
+       [
+        "08.00",
+        "Boat berangkat ke Nusa Penida"
+       ],
+       [
+        "08.45",
+        "Sampai di Nusa Penida"
+       ],
+       [
+        "10.15",
+        "Tiba di Angels Billabong dan Broken Beach"
+       ],
+       [
+        "11.00",
+        "Tiba di Kelingking Beach"
+       ],
+       [
+        "13.00",
+        "Makan siang di area Kelingking Beach"
+       ],
+       [
+        "15.00",
+        "Tiba di Crystal Bay Beach"
+       ],
+       [
+        "15.30",
+        "Snorkeling 3 Spot / Lokasi"
+       ],
+       [
+        "17.00",
+        "Mengantar makan malam di Restoran"
+       ],
+       [
+        "18.00",
+        "Ke hotel dan istirahat"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07.00",
+        "Breakfast di hotel"
+       ],
+       [
+        "08.00",
+        "Berangkat dari hotel menuju destinasi"
+       ],
+       [
+        "09.00",
+        "Sampai di Raja Lima dan Rumah Pohon"
+       ],
+       [
+        "11.00",
+        "Sampai di Diamond Beach"
+       ],
+       [
+        "13.00",
+        "Sampai di Atuh Beach"
+       ],
+       [
+        "15.00",
+        "Berangkat menuju Pelabuhan Nusa Penida"
+       ],
+       [
+        "16.15",
+        "Tiba di Pelabuhan Nusa Penida dan check in di fast boat"
+       ],
+       [
+        "16.30",
+        "Keberangkatan fast boat dari Nusa Penida"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Mobil Full AC, BBM, Parkir, Driver Sebagai Tour Guide & Photographer"
+      ],
+      [
+       "Private Tour Tidak Akan Di Gabung Dengan Peserta Lain"
+      ],
+      [
+       "Retribusi Kunjungan Ke Pulau Nusa Penida"
+      ],
+      [
+       "Tickets Masuk Wisata & Aktivitas snorkeling"
+      ],
+      [
+       "1 X Makan Siang Di Resto & 1 X Breakfast Di Hotel"
+      ],
+      [
+       "1 Malam Stay Di Hotel Nusa Penida"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Penjemputan Dari Hotel Menuju Pelabuhan Sanur"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 2.220.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 1.470.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 1.370.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 1.200.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 1.160.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 1.099.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-nusa-penida-3-hari-2-malam",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-nusa-penida-3-hari-2-malam/",
+   "wpId": 8074,
+   "title": "Paket Tour Nusa Penida 3 Hari 2 Malam",
+   "documentTitle": "Paket Tour Nusa Penida 3 Hari 2 Malam - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/9-1.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T06:59:53",
+   "modified": "2022-04-25T12:45:03",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/9-1.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida 3 Hari 2 Malam",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "lists": [
+      [
+       "Kelingking Beach",
+       "Pohon Cinta",
+       "Broken Beach / Pasih Uug",
+       "Angel’s Billabong",
+       "Crystal Bay"
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "lists": [
+      [
+       "Atuh Beach",
+       "Atuh Cliff",
+       "Mollenteng / Pulau Seribu / Raja Lima",
+       "Teletubbies Hill"
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 3",
+     "level": 4,
+     "lists": [
+      [
+       "Tembeling Beach & Natural Pool",
+       "Banah Cliff",
+       "Peguyangan Water Fall",
+       "Pukul 15.30 naik boat untuk kembali ke Sanur…"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary: Paket Tour 2 Hari 1 Malam Nusa Penida",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07.15",
+        "Meeting point di Pelabuhan Pantai Sanur"
+       ],
+       [
+        "08.00",
+        "Berangkat ke Nusa Penida dengan fast boat"
+       ],
+       [
+        "08.45",
+        "Sampai di nusa penida"
+       ],
+       [
+        "10.15",
+        "Sampai di objek wisata Diamond Beach"
+       ],
+       [
+        "11.00",
+        "Sampai di Objek wisata Raja Lima dan Ruah Pohon Molenteng"
+       ],
+       [
+        "12.00",
+        "Makan siang di restaurant dan istirahat"
+       ],
+       [
+        "14.00",
+        "Sampai di Angel Billabong dan broken Beach"
+       ],
+       [
+        "15.30",
+        "Sampai di Klingking Beach"
+       ],
+       [
+        "17.00",
+        "Sampai di Crystral Bay Beach Sambil Menunggu sunset"
+       ],
+       [
+        "18.00",
+        "Ke Hotel dan istirahat"
+       ],
+       [
+        "19.00",
+        "Diantar Dinner sampai selesai"
+       ],
+       [
+        "07.30",
+        "Bali ke Plabuhan Sanur dengsn Speedboat"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07.00",
+        "Breakfast di hotel"
+       ],
+       [
+        "07.50",
+        "Berangkat Ke Pelabuhan"
+       ],
+       [
+        "08.45",
+        "Sampai di pelabuhan sanur - selesai"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Air Mineral"
+      ],
+      [
+       "Mobil Full AC"
+      ],
+      [
+       "Bahan Bakar (BBM)"
+      ],
+      [
+       "Driver Profesional"
+      ],
+      [
+       "Driver Rangkap Photographer"
+      ],
+      [
+       "Parkir"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Dinner"
+      ],
+      [
+       "Pengeluaran Pribadi"
+      ],
+      [
+       "Tiket Masuk Wisata"
+      ],
+      [
+       "Tiping Guide"
+      ],
+      [
+       "Penjemputan (Pick Up and Drop). Area Ubud, Seminyak, Kuta, Airport dan Legian, Price : Rp. 350.000 PP / Mobil. Area Tanjung Benoa, Nusa Dua, Canggu dan Jimbaran, Price : Rp. 400.000 PP / Mobil"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 3.185.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 1.835.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 1.685.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 1.385.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 1.335.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 1.235.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paket-tour-nusa-penida-3-hari-2-malam-snorkeling",
+   "kind": "page",
+   "url": "https://balimajestytour.com/paket-tour-nusa-penida-3-hari-2-malam-snorkeling/",
+   "wpId": 8091,
+   "title": "Paket Tour Nusa Penida 3 Hari 2 Malam + Snorkeling",
+   "documentTitle": "Paket Tour Nusa Penida 3 Hari 2 Malam + Snorkeling - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2022/04/10-2.jpg",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-04-20T07:15:15",
+   "modified": "2022-04-25T12:48:47",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/04/10-2.jpg"
+     ],
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Paket Tour Nusa Penida 3 Hari 2 Malam + Snorkeling",
+     "level": 5
+    },
+    {
+     "heading": "Tujuan Wisata :",
+     "level": 4
+    },
+    {
+     "heading": "Destinasi Land Tour :",
+     "level": 4,
+     "lists": [
+      [
+       "Diamond Beach",
+       "Raja Lima / Pulau Seribu",
+       "Rumah Pohon Molenteng /Tree House",
+       "Angel Billabong",
+       "Broken Beach / Pasih Uug",
+       "Klingking Beach",
+       "Crystal Bay Beach (Sunset)"
+      ]
+     ]
+    },
+    {
+     "heading": "Spot Snorkeling :",
+     "level": 4,
+     "lists": [
+      [
+       "Gamat Bay",
+       "Wall Point",
+       "Manta Bay"
+      ]
+     ]
+    },
+    {
+     "heading": "Itinerary: Paket Tour Nusa Penida 3 Hari 2 Malam + Snorkeling",
+     "level": 4
+    },
+    {
+     "heading": "Hari 1",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07.15",
+        "Meeting point pengambilan tiket fast boat di pelabuhan pantai sanur"
+       ],
+       [
+        "08.00",
+        "Boat berangkat ke nusa penida"
+       ],
+       [
+        "08.45",
+        "Sampai di nusa penida"
+       ],
+       [
+        "10.15",
+        "Sampai di objek wisata Diamond Beach"
+       ],
+       [
+        "11.00",
+        "Sampai di Objek wisata Raja Lima dan Ruah Pohon Molenteng"
+       ],
+       [
+        "12.00",
+        "Makan siang di restaurant dan istirahat"
+       ],
+       [
+        "14.00",
+        "Sampai di Angel Billabong dan broken Beach"
+       ],
+       [
+        "15.30",
+        "Sampai di Klingking Beach"
+       ],
+       [
+        "17.00",
+        "Sampai di Crystral Bay Beach Sambil Menunggu sunset"
+       ],
+       [
+        "18.00",
+        "Ke Hotel dan istirahat"
+       ],
+       [
+        "19.00",
+        "Diantar Dinner sampai selesai"
+       ],
+       [
+        "07.30",
+        "Bali ke Plabuhan Sanur dengsn Speedboat"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Hari 2",
+     "level": 4,
+     "tables": [
+      [
+       [
+        "",
+        ""
+       ],
+       [
+        "07.00",
+        "Breakfast di hotel"
+       ],
+       [
+        "07.50",
+        "Berangkat Ke Pelabuhan"
+       ],
+       [
+        "08.45",
+        "Sampai di pelabuhan sanur - selesai"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Include :",
+     "level": 4,
+     "lists": [
+      [
+       "Tour Journey Sesuai Paket"
+      ],
+      [
+       "Tiket Fast Boat PP"
+      ],
+      [
+       "Air Mineral"
+      ],
+      [
+       "Mobil Full AC"
+      ],
+      [
+       "Bahan Bakar (BBM)"
+      ],
+      [
+       "Driver Profesional"
+      ],
+      [
+       "Driver Rangkap Photographer"
+      ],
+      [
+       "Parkir"
+      ]
+     ]
+    },
+    {
+     "heading": "Paket Exclude :",
+     "level": 4,
+     "lists": [
+      [
+       "Dinner"
+      ],
+      [
+       "Pengeluaran Pribadi"
+      ],
+      [
+       "Tiket Masuk Wisata"
+      ],
+      [
+       "Tiping Guide"
+      ],
+      [
+       "Penjemputan (Pick Up and Drop). Area Ubud, Seminyak, Kuta, Airport dan Legian, Price : Rp. 350.000 PP / Mobil. Area Tanjung Benoa, Nusa Dua, Canggu dan Jimbaran, Price : Rp. 400.000 PP / Mobil"
+      ]
+     ]
+    },
+    {
+     "heading": "Harga Promo",
+     "level": 4,
+     "buttons": [
+      {
+       "label": "Dapatkan Promo",
+       "href": "http://wa.me/6281916289844"
+      }
+     ],
+     "tables": [
+      [
+       [
+        "Jum. Orang",
+        "Harga / Orang"
+       ],
+       [
+        "1 Orang",
+        "Rp 3.600.000"
+       ],
+       [
+        "2 Orang",
+        "Rp 1.885.000"
+       ],
+       [
+        "3 Orang",
+        "Rp 1.735.000"
+       ],
+       [
+        "4 Orang",
+        "Rp 1.435.000"
+       ],
+       [
+        "5 Orang",
+        "Rp 1.385.000"
+       ],
+       [
+        "6 Orang",
+        "Rp 1.285.000"
+       ]
+      ]
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 5
+    },
+    {
+     "heading": "+62 81-916-289-844",
+     "level": 6,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 5,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ],
+     "lists": [
+      [
+       "Dibuat Pada April 2022 | Oleh - Bali Majesty Tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "popular-tour-in-bali",
+   "kind": "page",
+   "url": "https://balimajestytour.com/popular-tour-in-bali/",
+   "wpId": 6207,
+   "title": "Popular Tours in Bali",
+   "documentTitle": "Popular Tours in Bali - Bali Majesty Tour",
+   "metaDescription": "Discover and Book popular tour in Bali, tour packages, Bali activity and customized tour with best rates and service guarantee",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Popular Tours in Bali"
+   ],
+   "lang": "en",
+   "date": "2019-04-23T07:20:08",
+   "modified": "2022-11-16T12:34:59",
+   "featuredImage": null,
+   "toursListed": [
+    "mount-batur-sunrise-jeep-tour",
+    "one-day-trip-east-nusa-penida",
+    "bali-private-car-charter-with-english-speaking-driver",
+    "north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+    "bali-instagram-tour",
+    "bali-romantic-sunset-dinner-cruise",
+    "nusa-dua-activities-sea-walking",
+    "bali-activity-cycling-ubud",
+    "bali-activities-parasailing-adventure-jet-ski"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/11/36711810353_e9037b84d1_b.jpg"
+     ]
+    },
+    {
+     "heading": "Popular Tours in Bali",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "mount-batur-sunrise-jeep-tour",
+       "title": "MOUNT BATUR SUNRISE JEEP TOUR",
+       "price": "IDR 400,000",
+       "info": "",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "one-day-trip-east-nusa-penida",
+       "title": "ONE DAY TRIP EAST NUSA PENIDA",
+       "price": "IDR 640,000",
+       "info": "",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "bali-private-car-charter-with-english-speaking-driver",
+       "title": "BALI PRIVATE CAR CHARTER WITH ENGLISH SPEAKING DRIVER",
+       "price": "IDR 650,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+       "title": "NORTH BALI OF INSTAGRAM TOUR – THE MOST BEAUTIFUL SPOTS (INCLUDE ALL TICKET ENTRANCE)",
+       "price": "IDR 785,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-instagram-tour",
+       "title": "BALI INSTAGRAM TOUR – THE MOST SCENIC SPOTS (INCLUDE ALL TICKETS ENTRANCE)",
+       "price": "IDR 770,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-romantic-sunset-dinner-cruise",
+       "title": "BALI ROMANTIC SUNSET DINNER CRUISE",
+       "price": "IDR 850,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "nusa-dua-activities-sea-walking",
+       "title": "NUSA DUA UNDERWATER SEA WALKING EXPERIENCE",
+       "price": "IDR 750,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-activity-cycling-ubud",
+       "title": "BALI COUNTRYSIDE CYCLING TOUR (INCLUDED PRIVATE TRANSFER & LUNCH)",
+       "price": "IDR 690,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-activities-parasailing-adventure-jet-ski",
+       "title": "BALI ACTIVITIES PARASAILING ADVENTURE & JET SKI (INCLUDE PRIVATE TRANSFER)",
+       "price": "IDR 890,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "privacy-policy-2",
+   "kind": "page",
+   "url": "https://balimajestytour.com/privacy-policy-2/",
+   "wpId": 6559,
+   "title": "Privacy Policy",
+   "documentTitle": "Privacy Policy - Bali Majesty Tour",
+   "metaDescription": "terms and condition privasy policy secure payment bali majesty tour, please read before make payment and all payment data are safe",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Privacy Policy"
+   ],
+   "lang": "en",
+   "date": "2019-11-21T05:13:04",
+   "modified": "2019-11-22T03:32:40",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Privacy Policy",
+     "level": 1
+    },
+    {
+     "heading": "TERMS CONDITION\nBALI MAJESTY TOUR",
+     "level": 4,
+     "paragraphs": [
+      "PRICE\nAll prices which is presented for service and product can change and the price not final yet until full payment of service and product pertinent accepted.",
+      "PRIVACY POLICY\nYour reservation is absolutely secure. All personal data is encrypted and will be processed in a secure way.\nBali Majesty Tour takes the privacy of your personal data very seriously. Your personal information will only be used to process your booking.",
+      "TRAVEL INSURANCE\nIt is advised that all travelers should purchase adequate travel insurance at the time of booking flights.",
+      "RULE OF ADDITION\nAdditional rule and condition valid for ordering, purchasing of service and product and other exploiting from the part of this site, and you agree to obey other terms and conditions, including additional terms and condition that is occurred in its bearing with certain service and product.",
+      "LAW AND JURISDICTION\nTerms and condition, performance and all arising out dispute from or in its relation with conditions and this rule is set by law of Indonesia. You herewith agree and bow to jurisdiction of non-exclusive justice of Republic Of Indonesia in all arising out question and controversy from or in its relation with conditions and rule, performance and usage of this site.",
+      "BALI MAJESTY TOUR PAYMENT METHOD\nEvery order for our products you can make a 30% deposit or order now to pay later when you arrive in Bali. For the payment system we provide the following",
+      "CASH PAYMENT\nIf you in Bali cash payment can be accepted, Payment you give to the driver before we start the tour, for booking more than 3 day need to give us deposit 50% from the total price",
+      "BANK TRANSFER\nBank Name : Bank Central Asia ( IDR )\nBranch : KCP Negara – Jembrana\nAcc No. : 2360408909\nAcc Name : I Putu Agus Wirawan\nSwift Code : CENAIDJA\nMONEY TRANSFER\nAccount PAY-PAL : marketingbalimajesty@gmail.com\nMONEY TRANSFER\nUsing Western Union\nName : I Putu Agus Wirawan\nAddress : Jalan Pulau Moyo Gg. Cemara B Blok D No. 3 Pedungan Denpasar Selatan 80222 Bali – Indonesia\nWhats-App Number : +6281916289844\nPhone : +6281236871818",
+      "For More information about BALI MAJESTY TOUR please don’t hesitate to contact us :\nAddress : Jalan Palapa 7 NO. 1 A Sesetan Denpasar Bali -Indonesia\nPhone : 081236871818\nWhats-app : +6281916289844\nEmail : balimajestytour@yahoo.com\nEmail : hello@balimajestytour.com (reservation)"
+     ],
+     "links": [
+      {
+       "label": "BALI MAJESTY TOUR",
+       "href": "https://balimajestytour.com/"
+      },
+      {
+       "label": "+6281916289844",
+       "href": "https://api.whatsapp.com/send?phone=6281916289844"
+      },
+      {
+       "label": "BALI MAJESTY TOUR",
+       "href": "https://balimajestytour.com/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "rates-vehicles",
+   "kind": "page",
+   "url": "https://balimajestytour.com/rates-vehicles/",
+   "wpId": 10995,
+   "title": "Rates Vehicles",
+   "documentTitle": "Rates Vehicles - Bali Majesty Tour",
+   "metaDescription": "Make your Bali vacation even more blissful by exploring the island on your own by private air conditioner car and be assisted our driver team",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2024/07/all-car.jpg",
+   "h1": [],
+   "lang": "en",
+   "date": "2024-07-05T04:13:41",
+   "modified": "2025-09-14T12:39:37",
+   "featuredImage": "https://balimajestytour.com/wp-content/uploads/2024/07/all-car.jpg",
+   "toursListed": [
+    "bali-private-car-hire",
+    "bali-private-car-hire-2",
+    "hire-bali-driver-toyota-innova",
+    "hire-bali-driver-toyota-hiace"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "paragraphs": [
+      "Make your Bali vacation even more blissful by exploring the island on your own terms. Travel by private air-conditioned luxury car or minivan and be assisted by an English-speaking driver. This full day car hire will be charged per car, according to the car book list below",
+      "You can choose your own destinations for a day without a predetermined itinerary. Pickup is included as well as fuel charges. See areas of service in the Inclusions section.",
+      "Private car full-day tour of Bali with your own chauffeur customize your tour to the locations you most want to see No need to worry about traffic, navigation, or parking hotel, port, or airport pickup is included.",
+      "We also serve airport pick up, hotel transfer and half-day according to your trip needs in our island of Bali. Please also check our recommended itineraries that we have arranged and popular tour in Bali, maybe can you be a reference for you while holiday in Bali."
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2024/07/all-car.jpg"
+     ],
+     "tours": [
+      {
+       "slug": "bali-private-car-hire",
+       "title": "TOYOTA AVANZA",
+       "price": "IDR 650,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-private-car-hire-2",
+       "title": "SUZUKI APV",
+       "price": "IDR 650,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "hire-bali-driver-toyota-innova",
+       "title": "TOYOTA INNOVA",
+       "price": "IDR 950,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "hire-bali-driver-toyota-hiace",
+       "title": "TOYOTA HIACE MINIBUS",
+       "price": "IDR 1,200,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ],
+     "links": [
+      {
+       "label": "Make your Bali vacation",
+       "href": "https://balimajestytour.com/rates-vehicles/"
+      },
+      {
+       "label": "Private car full-day tour of Bali",
+       "href": "https://balimajestytour.com/rates-vehicles/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "rent-car",
+   "kind": "page",
+   "url": "https://balimajestytour.com/rent-car/",
+   "wpId": 7338,
+   "title": "Rent Car",
+   "documentTitle": "Rent Car - Bali Majesty Tour",
+   "metaDescription": "Sewa mobil di Bali dengan armada lengkap dan biaya sewa yang sangat terjangkau hanya di Bali Majesty Tour",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/elementor/thumbs/logo-rentcar_1@100x-ppni87c3efod46hkggu2v6q2vrcqqmu8pmarzitggm.png",
+   "h1": [],
+   "lang": "id",
+   "date": "2021-11-02T12:09:42",
+   "modified": "2026-08-25T04:36:37",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "lists": [
+      [
+       "+62 819-1628-9844"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/elementor/thumbs/hiace-pfgz5w0xxz1a446agb9l6sww5sxbb94m0ou1bsy0zu.png"
+     ]
+    },
+    {
+     "heading": "Sewa Mobil di Bali",
+     "level": 2,
+     "paragraphs": [
+      "Sewa mobil di bali dengan armada lengkap dan biaya sewa yang sangat terjangkau hanya di BALI MAJESTY TOUR & RENT CAR"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/hiace.png"
+     ],
+     "buttons": [
+      {
+       "label": "Pesan Sekarang",
+       "href": "https://wa.me/6281916289844?text=Hallo%20Bali%20Majesty%20,%20saya%20mau%20booking%20mobil%20dengan%20supir%20di%20Bali"
+      }
+     ]
+    },
+    {
+     "heading": "Biaya Terjangkau",
+     "level": 5,
+     "paragraphs": [
+      "Harga yang ditawarkan lebih murah dibandingkan yang lain"
+     ]
+    },
+    {
+     "heading": "Mobil Lengkap",
+     "level": 5,
+     "paragraphs": [
+      "Armada lengkap silahkan pesan sesuai kebutuhan anda"
+     ]
+    },
+    {
+     "heading": "Driver Professional",
+     "level": 5,
+     "paragraphs": [
+      "Tim driver kami sangat ramah dan berpengalaman"
+     ]
+    },
+    {
+     "heading": "Armada Terawat",
+     "level": 5,
+     "paragraphs": [
+      "Semua armada selalu kami service secara berkala"
+     ]
+    },
+    {
+     "heading": "Daftar Harga & Armada Kami",
+     "level": 2,
+     "paragraphs": [
+      "Dibawah ini berbagai armada yang kami miliki, silahkan pilih armada sesuai kebutuhan anda."
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/09/bus-pariwisata.png"
+     ]
+    },
+    {
+     "heading": "Bus 45 Seat",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 2.700.000 / 12 Jam",
+       "Half Day Rp. 2.100.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/09/Medium-Bus-1.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Bus%2045%20Seat"
+      }
+     ]
+    },
+    {
+     "heading": "Bus 35 Seat",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 1.850.000 / 12 Jam",
+       "Half Day Rp. 1.400.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2024/05/alvaro-transport-jogja-sewa-bus-medium-jogja-murah-armada-terbaru-fasilitas-lengkap-082196027972-4.jpeg"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Bus%2035%20Seat"
+      }
+     ]
+    },
+    {
+     "heading": "Bus 30 Seat",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 1.700.000 / 12 Jam",
+       "Half Day Rp. 1.200.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/Hiace-1.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20bus%2030%20seat"
+      }
+     ]
+    },
+    {
+     "heading": "Hiace",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 1.200.000 / 12 Jam",
+       "Half Day Rp. 950.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2022/09/2-hiace-premio-white.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Hiace%20plus%20sopir"
+      }
+     ]
+    },
+    {
+     "heading": "Hiace Premio",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 1.500.000 / 12 Jam",
+       "Half Day Rp. 1.000.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2024/05/ELF-LONG-GIGA-19-seat-Kawanjelajahtor-Sewa-Mobil-Gresik.webp"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Hiace%20Premio"
+      }
+     ]
+    },
+    {
+     "heading": "Elf Long GIGA 19 Seat",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 1.400.000 / 12 Jam",
+       "Half Day Rp. 1.000.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/elg-short.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20booking%20Elf%20Long%20%20Giga"
+      }
+     ]
+    },
+    {
+     "heading": "Elf Short",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 900.000 / 12 Jam",
+       "Half Day Rp. 700.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/alphard.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Elf%20Short%20plus%20sopir"
+      }
+     ]
+    },
+    {
+     "heading": "Alphard Transformer",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 2.600.000 / 12 Jam",
+       "Half Day Rp. 2.100.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2024/05/Toyota-Fortuner-Legender-2023-1-wpv_600x_center_center.webp"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Alphard%20plus%20sopir"
+      }
+     ]
+    },
+    {
+     "heading": "Fortuner",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 1.500.000 / 12 Jam",
+       "Half Day Rp. 1.100.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/reborn.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Fortuner%20plus%20sopir"
+      }
+     ]
+    },
+    {
+     "heading": "Innova Reborn",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 900.000 / 12 Jam",
+       "Half Day Rp. 750.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ],
+      [
+       "Lepas Kunci Matic Rp. 500.000 / 24 Jam"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2023/10/mitsubishi_mitsubishi_full07.webp"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Innova%20Reborn"
+      }
+     ]
+    },
+    {
+     "heading": "Xpander",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 800.000 / 11 Jam",
+       "Half Day Rp. 600.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ],
+      [
+       "Lepas Kunci Matic Rp. 400.000 / 24 Jam"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2026/08/avanza-berapa-cc.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Xpander"
+      }
+     ]
+    },
+    {
+     "heading": "Avanza",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 650.000 / 11 Jam",
+       "Half Day Rp. 450.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ],
+      [
+       "Lepas Kunci Matic Rp. 300.000 / 24 Jam"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2026/08/file.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Avanza"
+      }
+     ]
+    },
+    {
+     "heading": "Xenia",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 650.000 / 11 Jam",
+       "Half Day Rp. 450.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ],
+      [
+       "Lepas Kunci Matic Rp. 300.000 / 24 Jam"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/apv.png"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Xenia"
+      }
+     ]
+    },
+    {
+     "heading": "Apv",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 650.000 / 11 Jam",
+       "Half Day Rp. 450.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ],
+      [
+       "Lepas Kunci Manual Rp. 300.000 / 24 Jam"
+      ]
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2024/05/6cd2e0d6-eb0a-43db-a532-35408f33b883.jpeg"
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Apv"
+      }
+     ]
+    },
+    {
+     "heading": "Ertiga",
+     "level": 6,
+     "lists": [
+      [
+       "Full Day Rp. 650.000 / 11 Jam",
+       "Half Day Rp. 450.000 / 6 Jam",
+       "Include Driver dan BBM"
+      ],
+      [
+       "Lepas Kunci Matic Rp. 300.000 / 24 Jam"
+      ]
+     ],
+     "buttons": [
+      {
+       "label": "BOOKING",
+       "href": "https://wa.me/6281916289844?text=Halo%20saya%20mau%20sewa%20Ertiga"
+      }
+     ]
+    },
+    {
+     "heading": "Booking Sekarang Dan Dapatkan Promo Terbaik !",
+     "level": 3,
+     "buttons": [
+      {
+       "label": "+6281916289844",
+       "href": "tel:+6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Bali Majesty Tour",
+     "level": 5
+    },
+    {
+     "heading": "Sewa Mobil Bali",
+     "level": 4,
+     "paragraphs": [
+      "Bali Majesty Tour sudah berjalan lebih dari 8 Tahun dalam melayani jasa sewa mobil di Bali dengan supir maupun lepas kunci. Dari pengalaman kami tersebut kami bisa belajar dalam melayani pelanggan dengan lebih baik. Kami memiliki armada yang sangat lengkap dan terawat namun harga yang kami tawarkan pun relatif lebih murah dari kompetitor kami."
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/about.png"
+     ],
+     "buttons": [
+      {
+       "label": "Hubungi CS Kami",
+       "href": "http://wa.me/628191628-9844"
+      }
+     ]
+    },
+    {
+     "heading": "Temukan Paket Wisata Nusa Penida Yang Cocok Untukmu !!",
+     "level": 3,
+     "buttons": [
+      {
+       "label": "+6281916289844",
+       "href": "tel:+6281916289844"
+      }
+     ]
+    },
+    {
+     "heading": "Bali Majesty Tour",
+     "level": 5
+    },
+    {
+     "heading": "Paket Tour Nusa Penida",
+     "level": 4,
+     "paragraphs": [
+      "Berikut paket wisata Nusa Penida tour yang kami rancang dengan pengalaman kami dan berdasarkan permintaan wisatawan",
+      "Jika kalian punya itinerary tersendiri diluar paket wisata nusa penida tour yang kami sediakan, Silahkan hubungi kami untuk konsultasi harga terbaik paket wisata Nusa Penida"
+     ],
+     "buttons": [
+      {
+       "label": "Lihat Detail Paket",
+       "href": "https://balimajestytour.com/paket-nusa-penida-tour/"
+      }
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 5,
+     "lists": [
+      [
+       "Paket Tour Nusa Penida",
+       "Rent Car",
+       "Paket Tour Bali",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Layanan Reservasi",
+     "level": 5,
+     "paragraphs": [
+      "24 / 7 Hours Services"
+     ]
+    },
+    {
+     "heading": "Alamat Kantor",
+     "level": 5,
+     "paragraphs": [
+      "Jalan Palapa 7, No. 1A, Sesetan, Denpasar – Bali Phone / WhatsApp : +6281916289844\nEmail : hello@balimajestytour.com"
+     ]
+    },
+    {
+     "heading": "Pembayaran",
+     "level": 5
+    },
+    {
+     "heading": "Sosial Media",
+     "level": 5,
+     "paragraphs": [
+      "Asset 1",
+      "PT Bali Majesty Tour\nNOMOR : AHU-02673.AH.01.30.Tahun 2023"
+     ],
+     "lists": [
+      [
+       "Copyright © 2021 Bali Majesty Tour. All Right Reserved.",
+       "Theme & Design"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "syarat-ketentuan",
+   "kind": "page",
+   "url": "https://balimajestytour.com/syarat-ketentuan/",
+   "wpId": 7620,
+   "title": "Syarat & Ketentuan",
+   "documentTitle": "Syarat & Ketentuan - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2021/11/about.png",
+   "h1": [],
+   "lang": "id",
+   "date": "2022-01-10T07:36:10",
+   "modified": "2022-01-10T08:26:40",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Syarat & Ketentuan Pemesanan Sewa Mobil Dan Driver Bali Majesty Tour",
+     "level": 4,
+     "paragraphs": [
+      "• Layanan penyewaan kendaraan dengan supir dihitung selama 10 jam. Kelebihan waktu pengunaan kendaraan, akan dikenakan biaya over time yang dihitung perjam. Untuk biaya overtime satu jam 10 % dari harga unit per hari.",
+      "• Jika pelanggan tidak menggunakan durasi rental penuh selama 10 jam dalam satu hari, sisa waktu tidak dapat ditambahkan ke hari berikutnya.",
+      "• Apabila lokasi penjemputan dan lokasi pengantaran kembali berbeda dengan lokasi yang dicantumkan saat pemesanan, akan ada kemungkinan biaya tambahan.",
+      "• Pelanggan diwajibkan untuk memberitahu kami, jika ada perubahan informasi pemesanan. Seperti perubahan lokasi penjemputan dan pengantaran kembali, waktu penjemputan, perubahan tanggal penjemputan.",
+      "• Pesanan khusus seperti baby car seat, english speaking driver, tergantung dari ketersediaan.",
+      "• Bali Majesty Tour berhak menolak pesanan pelanggan, jika pelanggan menunjukan perilaku tidak sopan, menghina, mencaci, melakukan tindak kekerasan. Bali Majesty Tour berhak untuk menolak pesanan apabila jumlah penumpang melebihi dari kapasitas mobil.",
+      "• Jika terjadi kecelakaan yang mengakibatkan kerusakan terhadap kendaraan yang di akibatkan oleh supir, sengaja atau tidak sengaja. Sepenuhnya akan menjadi tanggung jawab Bali Majesty Tour.",
+      "• Jika terjadi kecelakaan yang mengakibatkan kerusakan terhadap kendaraan yang di akibatkan oleh penyewa atau penumpang, sengaja atau tidak sengaja. Sepenuhnya akan menjadi tanggung jawab penyewa atau penumpang.",
+      "• Semua harga dari penyewaan kendaraan di Bali Majesty Tour, tidak termasuk asuransi jiwa dan tidak termasuk asuransi kecelakaan.",
+      "• Pembatalan bookingan kendaraan rental kurang dari 2 x 24 jam sebelum tanggal pemesanan, tidak dikenakan biaya pembatalan.\nApabila pelanggan membatalkan pesanan rental mobil kurang dari 1 x 24 jam sebelum tanggal pemesanan, akan dikenakan biaya pembatalan sebesar 50 % dari harga sewa kendaraan per hari.",
+      "• Jika pelanggan membatalkan pengunaan kendaraan sewa pada hari pemesanan rental kendaraan, maka akan dikenakan biaya pembatalan sebesar 1 hari dari harga sewa kendaraan.",
+      "• Pembatalan atau pengurangan waktu atau hari pemakaian dari pemesanan awal, akan dikenakan biaya penuh sesuai dari tagihan pemesanan awal."
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2021/11/about.png"
+     ],
+     "buttons": [
+      {
+       "label": "Hubungi CS Kami",
+       "href": "http://wa.me/628191628-9844"
+      }
+     ]
+    },
+    {
+     "heading": "Menu",
+     "level": 3,
+     "lists": [
+      [
+       "Paket Tour",
+       "Multi Day Bali Tour",
+       "Aktivitas",
+       "Syarat & Ketentuan"
+      ]
+     ]
+    },
+    {
+     "heading": "Jam Operasional",
+     "level": 3,
+     "paragraphs": [
+      "Senin - Minggu : 06.00 - 18.00 WITA",
+      "Hari Libur : BUKA"
+     ]
+    },
+    {
+     "heading": "Kontak Kami",
+     "level": 3
+    },
+    {
+     "heading": "+62 812-3687-1818",
+     "level": 4,
+     "paragraphs": [
+      "Hubungi melalui pesan whatsapp ataupun saluran Telepon."
+     ]
+    },
+    {
+     "heading": "Kunjungi Kami",
+     "level": 3,
+     "paragraphs": [
+      "Denpasar, Bali - Indonesia"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "term-of-service",
+   "kind": "page",
+   "url": "https://balimajestytour.com/term-of-service/",
+   "wpId": 6557,
+   "title": "Term Of Service",
+   "documentTitle": "Term Of Service - Bali Majesty Tour",
+   "metaDescription": "terms and condition our of services We have explained all the tour explanations between Include and exclude",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Term Of Service"
+   ],
+   "lang": "en",
+   "date": "2019-11-21T05:12:46",
+   "modified": "2019-11-22T03:28:38",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Term Of Service",
+     "level": 1
+    },
+    {
+     "heading": "TOUR CONDITION BALI MAJESTY TOUR",
+     "level": 4,
+     "paragraphs": [
+      "Get a special discount…………. for group booking."
+     ],
+     "lists": [
+      [
+       "All of our tour are started from Bali, any special request can be discussed with us.",
+       "All tour are in private car with fully air-conditioned car.",
+       "Tour prices are clear, mean NO HIDDEN CHARGE",
+       "The price of tour includes: Full AC Car, English Speaking Driver, Gasoline & Parking Fees",
+       "If you are in Bali, for booking our tours, just dial our local number at +6281916289844 (Whats App Number) then we’ll pick up as our timing schedule.",
+       "If you are in Bali, cash payment can accepted either in US$ and Rupiah or others currency Based on latest exchange rate.",
+       "Cancellation fee to 50% of the TOTAL payment will be charged if a confirmed booking is cancelled within one month prior to clients arrival",
+       "No-Show charge of 100% of the TOTAL Tour Price will be levied if Pax no show upon their confirmed arrival date"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "green-cliff-objek-wisata-baru-yang-ada-di-daerah-jembrana-bali",
+   "kind": "post",
+   "url": "https://balimajestytour.com/2019/04/23/green-cliff-objek-wisata-baru-yang-ada-di-daerah-jembrana-bali/",
+   "wpId": 6188,
+   "title": "GREEN CLIFF Objek Wisata Baru Yang Ada Di Daerah Jembrana-Bali",
+   "documentTitle": "GREEN CLIFF Objek Wisata Baru Yang Ada Di Daerah Jembrana-Bali - Bali Majesty Tour",
+   "metaDescription": "GREEN CLIFF YEH EMBANG KANGIN - The Hidden Paradise of West BaliEscape the crowds of Kuta and Ubud and discover the secret gem of West Bali!Green Cliff is a breathtaking bamboo platform built on the edge of a cliff in Jembrana, West Bali. Measuring 60 meters long and 10 meters high, this unique bamboo construction offers the most spectacular panoramic view you have never seen in Bali.",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2019/04/Pemandangan-di-Green-Cliff-Yehembang.jpg",
+   "h1": [
+    "GREEN CLIFF Objek Wisata Baru Yang Ada Di Daerah Jembrana-Bali"
+   ],
+   "lang": "id",
+   "date": "2019-04-23T04:29:13",
+   "modified": "2026-10-20T03:27:29",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "paragraphs": [
+      "Green Cliff Jembrana- Bali",
+      "Warga Bali dan wisatawan yang berkunjung ke pualu Dewata dimanjakan dengan sejumlah objek wisata baru, sehingga kunjungan ataupun liburan tidak akan membosankan, Bali tidak hanya sekedar pantainya saja yang didominasi oleh kawasan wisata Bali Selatan, ataupun pemandangan sawah terasering yang banyak anda temukan di kawan Ubud dan Tabanan. Kini di wilayah Bali Barat atau kabupaten Jembrana disuguhkan sebuah objek wisata baru yang sedang trend dan hits di media sosial (medsos), tempat tesebut adalah Green Cliff",
+      "Wisata alam yang ditawarkan oleh Bali Barat memang benar-benar mengagumkan setelah sebelumnya dibuka tempat wisata bukit JR di banjar Pasceming, kini Green Cliff yang terletak di Banjar Bangli, desa Yehembang Kangin, Kecamatan Mendoyo, Kabupaten Jembrana ini, menghadirkan tempat rekreasi spesial, memberikan kesempatan bagi mereka yang ingin menikmati objek wisata alam baru di Bali Barat, dengan pemandangan indah tebing, jurang, dan lembah-lembah hijau dengan latar belakang perbukitan yang sanggup membius setiap pengunjungnya untuk betah berlama-lama di tempat ini.",
+      "Green Cliff di Jembrana ini baru di buka pada bulan Juni 2017 lalu, tergolong tempat baru di Bali, menghadirkan pemandangan indah, yang bisa memberikan alternatif wisata selain pantai di Bali. Memang Bali Barat atau kabupaten Jembrana ini memiliki wilayah hutan yang cukup luas, ini dimanfaatkan oleh penglelola untuk menyajikan dan memberikan suasana dan sentuhan berbeda dengan suguhan alam yang mengagumkan yang jarang bisa anda temukan di Bali. Anda yang mulai jenuh dengan wisata alam pantai, maka Green Cliff di Banjar Bangli ini sanggup memberikan pengalaman berbeda dan spesial. Sebuah tempat wisata instagramable si Bali.",
+      "Bagi anda kawula muda atau keluarga, apalagi bagi mereka yang suka foto selfie dan ingin menemukan objek wisata baru agar selalu esksis mengunggah pengalaman-pengalamanan terbaru di beranda media sosial anda maka Green Cliff di Jembrana sangat direkomendasikan. Tempat yang tergolong baru ini belum begitu populer bagi wisatawan luar Bali, tetapi di media sosial seperti facebook dan instagram Jembranan Green Cliff (JGC) sudah menjadi viral bagi kalangan netizen, tidak mengherankan objek wisata ini selalu ramai dikunjungi oleh wisatawan terutama warga lokal Bali.",
+      "Liburan akhir pekan ataupun liburan hari raya, adalah hari yang menjadi pilihan warga Jembrana bahkan luar kota Negara menikmati suasana yang disuguhkan oleh Jembrana Green Cliff. Tiket masuk ke tempat ini cukup murah, hanya Rp 10.000/orang dewasa dan Rp 5.000/anak, sedangkan wisatawan asing dikenakan Rp. 25.000/orang sudah termasuk 1 botol minuman kemasan. Alamat atau lokasi dari Jembrana Green Cliff hanya berkisar 25 km sekitar 80 km atau sekitar 2.5 jam berkendara.",
+      "Objek wisata terbaru di Kabupaten Jembreana ini berdekatan dengan Pura Rambutsiwi, jika perjalanan dari arah Denpasar, maka sekitar 2,5 km sebelum pura Rambut Siwi ada pertigaan belok kanan menuju banjar Balian Yeh Embang sekitar 5km, maka anda akan tiba di lokasi. Sudah ada balihoo Green Cliff yang menuntun pengunjung menuju lokasi, jadi tidak perlu khawatir anda nyasar. Perjalanan menuju wilayah pedesaan yang masih hijau dan asri.",
+      "Sementara ini memang jarang agen perjalanan ataupun tour guide mengagendakan tour ke arah Bali Barat, terkecuali untuk tujuan tour Ziarah bagi umat Katolik yang ingin berkunjung ke Goa Maria. Tetatpi dengan hadirnya objek wisata baru seperti Jembrana Green Cliff ini bisa menjadi pilihan baru dalam mengagendakan tour ke kawasan wisata Bali Barat.",
+      "Daya tarik dari Jembrana Green Cliff di Banjar Bangli, Yehembang ini memang sangat menyejukkan mata, sejauh mata memandang, anda bisa menyaksikan alam hijau bersemi, terasa jauh dari hiruk pikuk kota dengan udara yang bersih khas pegunungan, perbukitan hijau dengan hutan-hutan yang lebat, serta pemandangan lembah dengan kumpulan pohon nyiur berpadu indah dengan pepohonan tropis dari ketinggian bukit, pesona alam hijau serta pemandangan langit dan laut biru dari kejauhan memang tampil spektakuler dan memukau.",
+      "Jembrana Green Cliff di desain dengan apik di atas ketinggian tebing bukit, dibangun dengan menggunakan kayu dan bambu, menyatu alami dengan alam sekitarnya, bangunan tersebut dibangun dengan ketinggian 10 meter di atas tebing dan dengan panjang 60 meter, diatasnya juga terdapat gazebo serta beberapa kursi panjang untuk bersantai dan berfoto ria. Bangunan dari bambu tersebut tentu ada batas pengunjung yang bisa masuk, sehingga hanya dibatasi 300 pengunjung saja untuk menjaga keamanan dan kenyamanan. Sehingga saat kunjungan ramai, petugas disiagakan untuk mengatur jumlah pengunjung.",
+      "Menikmati keindahan alam dari Green Cliff ini, anda memulainya dengan menapaki tangga demi tangga kayu yang setiap sudutnya menyuguhkan keindahan dan tentunya menjadi spot photo selfie yang istimewa, berkunjung ke sini tentu siapkan busana ataupun penampilan keren anda untuk hasil foto-foto terbaik anda. Semua yang disuguhkan di Jembrana Green Cliff, sanggup memberikan terapi pikiran dan menyejukkan mata serta membuat tubuh anda menjadi lebih segar kembali untuk aktifitas esok harinya. Objek wisata ini dikelola oleh Pokdarwis Banu Sejahtera, Banjar Bangli, Desa Yehembang Kangin.",
+      "bali",
+      "destination",
+      "Prev"
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/04/Pemandangan-di-Green-Cliff-Yehembang.jpg",
+      "https://balimajestytour.com/wp-content/uploads/2019/04/Green-Cliff-Banjar-Bangli-Jembrana.jpg"
+     ]
+    },
+    {
+     "heading": "Leave a Reply",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "slug": "objek-wisata-pantai-ujung-perancak-jembrana",
+   "kind": "post",
+   "url": "https://balimajestytour.com/2019/04/23/objek-wisata-pantai-ujung-perancak-jembrana/",
+   "wpId": 6178,
+   "title": "Objek Wisata Pantai Ujung Perancak Jembrana",
+   "documentTitle": "Objek Wisata Pantai Ujung Perancak Jembrana - Bali Majesty Tour",
+   "metaDescription": null,
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2019/04/sdaf.jpeg",
+   "h1": [
+    "Objek Wisata Pantai Ujung Perancak Jembrana"
+   ],
+   "lang": "id",
+   "date": "2019-04-23T01:51:48",
+   "modified": "2021-11-15T10:42:10",
+   "featuredImage": null,
+   "toursListed": [],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": null,
+     "level": null,
+     "paragraphs": [
+      "Pantai Ujung Perancak Jembrana-Bali",
+      "Pantai memang mendominasi objek wisata yang ada di Bali dan menyuguhkan berbagai keindahan flash loan comparisons dan keunikannya tersendiri, mungkin sementara ini wisatawan masih menjadikan kawasan pantai Bali Selatan menjadi tujuan wisata favorit seperti Kuta, Jimbaran, Tanjung Benoa dan Pandawa dan tentunya tempat-tempat tersebut selalu ramai pengunjung dan tidak pernah sepi aktivitas. Nah jika anda perlu menikmati pantai dengan suguhan berbeda lebih sepi wisatawan, tenang dan damai maka pantai Perancak bisa menjadi tujuan objek wisata selanjutnya\nPantai Perancak terletak di desa Perancak, Kecamatan Jembranan, Kab. Jembrana Bali. Jarak dari pusat kota Negara hanya sekitar 10 km, sedangkan dari Denpasar berjarak 104 km. Lokasi pantai ini memang jauh dari ibu kota Propinsi, bandara dan juga pusat-pusat pariwisata Bali, itulah sebabnya pantai Perancak jarang dikunjungi wisatawan domestik maupun asing, padahal pantai ini cukup menarik, dengan jejeran perahu nelayan menghiasi bibir pantai, terlihat berpadu indah dengan nuansa alam pedesaan dan juga pemandangan laut, memberikan nuansa berbeda yang mana jarang bisa anda temukan nuansa alam seperti ini ."
+     ],
+     "images": [
+      "https://balimajestytour.com/wp-content/uploads/2019/04/sdaf.jpeg"
+     ],
+     "links": [
+      {
+       "label": "flash loan comparisons",
+       "href": "https://flashloans.ai/"
+      }
+     ]
+    },
+    {
+     "heading": "Daya Tarik Objek Wisata Pantai Perancak Yang Berada Di Jembrana Ini",
+     "level": 5,
+     "paragraphs": [
+      "Kabupaten Jembrana atau sering juga disebut bumi Mekepung ini terletak di kawasan Bali Barat, wilayah kabupatenn ini memang memiliki wilayah pesisir pantai berpasir hitam seperti halnya yang disajikan pantai Perancak, perkembangan pariwisata di kawasan ini memang tidak bisa disamakan dengan kawasan Bali Selatan ataupun Ubud, tetapi keindahan alam yang disuguhkan bisa menjadi alternatif lain disaat anda mulai jenuh dengan tempat rekreasi itu-itu saja atau bosan dengan hiruk pikuk kota, dan butuh tempat berbeda yang bisa memberikan nuanda lain dalam liburan anda di pulau Bali, untuk itulah pantai Perancak di Jembranan ini siap menyajikan suguhan spesial.\nSejumlah daya tarik dari pantai Perancak ini, sanggup membuat pengunjung anda merasa betah, pantai ini adalah juga sebagai kampung nelayan, deretan perahu tradisional penuh warna-warni menghiasi pantai in, sudah dipastikan pemandangan seperti ini jarang bisa kita temukan di tempat lainnya. Pantai Perancak bisa menjadi objek ideal bagi bidikan kamera anda, alam sekitarnya masih asri dan alami, segernya angin laut dan indahnya pemandangan alam laut seolah membawa anda pada sisi lain pualu Bali ini. Dari pemandangan yang disuguhkan bisa diketahui mayoritas mata pencaharian warga adalah sebagai nelayan, sehingga anda bisa menyaksikan aktivitas nelayan saat melaut dan saat mereka mengolah hasil tangkapannya.\nSeperti halnya kegiatan membajak sawah yang akhirnya muncul sebuah pacuan yang dinamakan Makepung, menggunakan sepasang kerbau yang dihiasi berpacu saling mengejar. Karena di panai Perancak ini didominasi oleh kegiatan nelayan, maka setiap memperingati ulang tahun kota Negara pada tanggal 20 Juli maka anda bisa menyaksikan lomba perahu dayung tradisional, evenn tahunan ini tentu bisa menjadi agenda wisata menarik, sehingga anda bisa bertandang ke tempat ini, menyaksikan nuansa rekreasi berbeda, tentunya pada saat perayaan tersebut banyak pengunjung, tetapi jika ingin nuansa tenang pilihlah di hari yang berbeda.\nSelain sebagai tempat lomba dayung tradisional, di dekat pantai Perancak juga terdapat sebuah sirkuit untuk balapan motor cross dan road race, di sirkuit ini sering diadakan balapan skala nasional. Kegiatan motor cross tersebut sekarang sekarang sedang trend, sehingga bagi para kawula muda yang ingin menjajal kemampuan bisa mencoba sirkuit tersebut. Sirkuit tersebut ditata dengan baik dilengkapi taman-taman indah tertata rapi, tempat ini dikenal dengan sirkuit Perancak. Pantai Perancak juga berdekatan dengan pusat Riset Teknologi kelautan milik stasiun bumi NOAA, yang bisa memantau titik berkumpul ikan dengan satelit.\nPenangkaran penyu di Bali tidak hanya bisa ditemukan di perairn Tanjung Benoa atau di pulau Serangan saja, tetapi juga bisa anda temukan di pantai Perancak juga. Sebuah kelompok pelestari penyu bernama Kurma Asih, pusan konsevasi penyu di pantai Perancak ini bisa menjadi tujuan widata menarik juga bagi wisatawan, terutama bagi anak-anak sekolah. Mereka bisa menyaksikan sejumlah penyu dewasa, bagaimana penyu itu diselamatkan, pengembangbiakan, melihat telur penyu, penetasan hingga menjadi tukik (anak peny) yang lucu dan apabila waktunya tepat bisa ikut melepaskan tukit ke laut. Pantai Perancak merupakan sarang bertelur penyu paling banyak di Bali, sehingga tempat ini memang cocok untuk konservasi penyu dan ideal untuk penelitian dan wisata edukasi."
+     ]
+    },
+    {
+     "heading": "Cara Untuk Menjangkau Pantai Perancak Jembrana",
+     "level": 5,
+     "paragraphs": [
+      "Kalau dari pusat kota Denpasar butuh waktu 2,5 jam berkendara, itupun dengan kendaraan pribadi, kalau dengan angkutan umum seperti busa maka butuh waktu tempuh lebih lama. Menghindari anda kesasar akan lebih baik anda sewa mobil di Bali berikut dengan sopir, sopir yang disediakan oleh agen perjalanan biasanya sudah paham akan peta ke lokasi objek wisata, sehingga tidak perlu bingung lagi memikirkan peta jalan, atau bisa melanjutkan perjalanan tour lagi mengunjungi sejumlah objek wisata lainnya di kawan Bali Barat.\nTerimakasih Sudah Membaca",
+      "jembrana",
+      "pantai",
+      "ujungperancak",
+      "Next"
+     ]
+    },
+    {
+     "heading": "Leave a Reply",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "slug": "bali-activity",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/tour-category/bali-activity/",
+   "wpId": null,
+   "title": "Bali Activity Archives - Bali Majesty Tour",
+   "documentTitle": "Bali Activity Archives - Bali Majesty Tour",
+   "metaDescription": "Discover & Book Your Private Tour, Bali Activities, Tour Packages, Honeymoon Packages & Customize With Your OwnItinerary. Best Rates & Guarantee Services Get Unforgettable Memories Your Holiday Under Our Assist.",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Bali Activity"
+   ],
+   "lang": "en",
+   "date": null,
+   "modified": null,
+   "featuredImage": null,
+   "toursListed": [
+    "mount-batur-sunrise-jeep-tour",
+    "north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+    "nusa-dua-activities-sea-walking",
+    "bali-activity-cycling-ubud",
+    "bali-activities-parasailing-adventure-jet-ski",
+    "mount-batur-sunrise-trekking",
+    "bali-gili-sea-express",
+    "nusa-lembongan-day-activity",
+    "bali-rafting-activities",
+    "bali-atv-ride"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Bali Activity",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "mount-batur-sunrise-jeep-tour",
+       "title": "Mount Batur Sunrise Jeep Tour",
+       "price": "IDR 400,000",
+       "info": "8 Hours",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+       "title": "North Bali of Instagram Tour – The Most Beautiful Spots (Include All Ticket Entrance)",
+       "price": "IDR 785,000",
+       "info": "10 Hours",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "nusa-dua-activities-sea-walking",
+       "title": "Nusa Dua Underwater Sea Walking Experience",
+       "price": "IDR 750,000",
+       "info": "4 Hours",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-activity-cycling-ubud",
+       "title": "Bali Countryside Cycling Tour (Included Private Transfer & Lunch)",
+       "price": "IDR 690,000",
+       "info": "7 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-activities-parasailing-adventure-jet-ski",
+       "title": "Bali Activities Parasailing Adventure & Jet Ski (Include Private Transfer)",
+       "price": "IDR 890,000",
+       "info": "4 Hours",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "mount-batur-sunrise-trekking",
+       "title": "Mount Batur Sunrise Trekking All Include",
+       "price": "IDR 750,000",
+       "info": "10 Hours",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "bali-gili-sea-express",
+       "title": "Bali Gili Sea Express (Include Pick Up Services)",
+       "price": "FromIDR 800,000IDR 650,000",
+       "info": "5 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "nusa-lembongan-day-activity",
+       "title": "Nusa Lembongan Activities All Included",
+       "price": "IDR 945,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-rafting-activities",
+       "title": "Bali Rafting Activities (Include Private Transfer & Lunch)",
+       "price": "IDR 650,000",
+       "info": "6 Hours",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-atv-ride",
+       "title": "Bali ATV Ride (Included Lunch and Private Transfer)",
+       "price": "IDR 850,000",
+       "info": "5 Hours",
+       "ribbon": "BEST SELLER"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bali-atv-tour",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/tour-category/bali-atv-tour/",
+   "wpId": null,
+   "title": "Bali ATV Tour Archives - Bali Majesty Tour",
+   "documentTitle": "Bali ATV Tour Archives - Bali Majesty Tour",
+   "metaDescription": "Discover & Book Your Private Tour, Bali Activities, Tour Packages, Honeymoon Packages & Customize With Your OwnItinerary. Best Rates & Guarantee Services Get Unforgettable Memories Your Holiday Under Our Assist.",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Bali ATV Tour"
+   ],
+   "lang": "en",
+   "date": null,
+   "modified": null,
+   "featuredImage": null,
+   "toursListed": [
+    "kuber-atv-ride",
+    "batubulan-atv-ride",
+    "tampak-siring-atv-ride",
+    "atv-ride-and-ubud-rafting",
+    "atv-ride-and-bali-swing",
+    "singapadu-atv-ride"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Bali ATV Tour",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "kuber-atv-ride",
+       "title": "Kuber ATV Ride",
+       "price": "IDR 899,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "batubulan-atv-ride",
+       "title": "Batubulan ATV Ride",
+       "price": "IDR 650,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "tampak-siring-atv-ride",
+       "title": "Tampak Siring ATV Ride",
+       "price": "IDR 750,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "atv-ride-and-ubud-rafting",
+       "title": "Combo ATV Ride & Ubud Rafting",
+       "price": "IDR 1,100,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "atv-ride-and-bali-swing",
+       "title": "Combo ATV Ride & Bali Swing",
+       "price": "IDR 999,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "singapadu-atv-ride",
+       "title": "Singapadu ATV Ride",
+       "price": "IDR 550,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bali-honeymoon-tour-packages",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/bali-honeymoon-tour-packages/",
+   "wpId": 7254,
+   "title": "Honeymoon Packages",
+   "documentTitle": "Bali Honeymoon Tour Packages Archives - Bali Majesty Tour",
+   "metaDescription": "Discover and Book popular tour in Bali, tour packages, Bali activity and customized tour with best rates and service guarantee",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Bali Honeymoon Tour Packages"
+   ],
+   "lang": "en",
+   "date": "2020-12-19T03:26:49",
+   "modified": "2026-03-01T14:07:38",
+   "featuredImage": null,
+   "toursListed": [
+    "bali-honeymoon-4-days-3-nights",
+    "bali-honeymoon-5-days-4-nights",
+    "bali-honeymoon-6-days-5-nights",
+    "bali-honeymoon-7-days-6-nights"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Bali Honeymoon Tour Packages",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "bali-honeymoon-4-days-3-nights",
+       "title": "Bali Honeymoon 4 Days 3 Nights",
+       "price": "IDR 4,900,000",
+       "info": "",
+       "ribbon": "TOP SELLER"
+      },
+      {
+       "slug": "bali-honeymoon-5-days-4-nights",
+       "title": "Bali Honeymoon 5 Days 4 Nights",
+       "price": "IDR 4,600,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-honeymoon-6-days-5-nights",
+       "title": "Bali Honeymoon 6 Days 5 Nights",
+       "price": "IDR 5,150,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-honeymoon-7-days-6-nights",
+       "title": "Bali Honeymoon 7 Days 6 Nights",
+       "price": "IDR 6,100,000",
+       "info": "",
+       "ribbon": "BEST CHOICE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bali-tour-packages",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/bali-tour-packages/",
+   "wpId": 5247,
+   "title": "Bali Tours Packages",
+   "documentTitle": "Bali Tour Packages Archives - Bali Majesty Tour",
+   "metaDescription": "Discover and Book your Bali tour packages and get unforgettable memories under our assist, offer best prices and guaranteed services.",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Bali Tour Packages"
+   ],
+   "lang": "en",
+   "date": "2019-03-12T05:37:51",
+   "modified": "2026-03-09T06:17:47",
+   "featuredImage": null,
+   "toursListed": [
+    "bali-tour-package-7-days-6-nights",
+    "bali-tour-package-6days-5nights",
+    "bali-tour-package-5days-4nights",
+    "bali-tour-package-4days-3nights",
+    "bali-tour-package-3days-2nights"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Bali Tour Packages",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "bali-tour-package-7-days-6-nights",
+       "title": "Bali Tour Package 7 Days 6 Nights",
+       "price": "IDR 7,200,000",
+       "info": "",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-tour-package-6days-5nights",
+       "title": "Bali Tour Package 6 Days 5 Nights",
+       "price": "IDR 6,099,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-5days-4nights",
+       "title": "Bali Tour Package 5 Days 4 Nights",
+       "price": "IDR 4,750,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-4days-3nights",
+       "title": "Bali Tour Package 4 Days 3 Nights",
+       "price": "IDR 4,250,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-tour-package-3days-2nights",
+       "title": "Bali Tour Package 3 Days 2 Nights",
+       "price": "IDR 3,450,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "multi-day-tour-tickets",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/multi-day-tour-tickets/",
+   "wpId": 5245,
+   "title": "Multi Day Tours",
+   "documentTitle": "Multi Day Tour & Tickets Archives - Bali Majesty Tour",
+   "metaDescription": "Discover and Book your Bali tour packages and get unforgettable memories under our assist offer best prices",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2019/11/tukad-cepung-waterfall-4-1140x855.jpg",
+   "h1": [
+    "Multi Day Tour & Tickets"
+   ],
+   "lang": "en",
+   "date": "2019-03-12T05:37:23",
+   "modified": "2026-03-09T06:18:39",
+   "featuredImage": "https://balimajestytour.com/wp-content/uploads/2019/11/tukad-cepung-waterfall-4-1140x855.jpg",
+   "toursListed": [
+    "bali-tour-package-5-days",
+    "bali-tour-package-4-days",
+    "bali-tour-package-3-days",
+    "bali-tour-package-2-days"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Multi Day Tour & Tickets",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "bali-tour-package-5-days",
+       "title": "Bali Tour Package 5 Days",
+       "price": "IDR 5,600,000",
+       "info": "",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-tour-package-4-days",
+       "title": "Bali Tour Package 4 Days",
+       "price": "IDR 4,400,000",
+       "info": "",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-tour-package-3-days",
+       "title": "Bali Tour Package 3 Days",
+       "price": "IDR 3,800,000",
+       "info": "",
+       "ribbon": "BEST OFFER"
+      },
+      {
+       "slug": "bali-tour-package-2-days",
+       "title": "Bali Tour Package 2 Days",
+       "price": "IDR 3,200,000",
+       "info": "",
+       "ribbon": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "popular-tour-in-bali",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/popular-tour-in-bali/",
+   "wpId": 6207,
+   "title": "Popular Tours in Bali",
+   "documentTitle": "Popular Tour in Bali Archives - Bali Majesty Tour",
+   "metaDescription": "Discover and Book popular tour in Bali, tour packages, Bali activity and customized tour with best rates and service guarantee",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Popular Tour in Bali"
+   ],
+   "lang": "en",
+   "date": "2019-04-23T07:20:08",
+   "modified": "2022-11-16T12:34:59",
+   "featuredImage": null,
+   "toursListed": [
+    "mount-batur-sunrise-jeep-tour",
+    "one-day-trip-east-nusa-penida",
+    "bali-private-car-charter-with-english-speaking-driver",
+    "north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+    "bali-instagram-tour",
+    "bali-romantic-sunset-dinner-cruise",
+    "nusa-dua-activities-sea-walking",
+    "bali-activity-cycling-ubud",
+    "bali-activities-parasailing-adventure-jet-ski",
+    "mount-batur-sunrise-trekking"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Popular Tour in Bali",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "mount-batur-sunrise-jeep-tour",
+       "title": "Mount Batur Sunrise Jeep Tour",
+       "price": "IDR 400,000",
+       "info": "8 Hours",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "one-day-trip-east-nusa-penida",
+       "title": "One Day Trip East Nusa Penida",
+       "price": "IDR 640,000",
+       "info": "9 Hours",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "bali-private-car-charter-with-english-speaking-driver",
+       "title": "Bali Private Car Charter With English Speaking Driver",
+       "price": "IDR 650,000",
+       "info": "10 Hours",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "north-bali-of-instagram-tour-the-most-beautiful-spots-include-all-ticket-entrance",
+       "title": "North Bali of Instagram Tour – The Most Beautiful Spots (Include All Ticket Entrance)",
+       "price": "IDR 785,000",
+       "info": "10 Hours",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "bali-instagram-tour",
+       "title": "Bali Instagram Tour – The Most Scenic Spots (Include All Tickets Entrance)",
+       "price": "IDR 770,000",
+       "info": "10 Hours",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-romantic-sunset-dinner-cruise",
+       "title": "Bali Romantic Sunset Dinner Cruise",
+       "price": "IDR 850,000",
+       "info": "5 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "nusa-dua-activities-sea-walking",
+       "title": "Nusa Dua Underwater Sea Walking Experience",
+       "price": "IDR 750,000",
+       "info": "4 Hours",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-activity-cycling-ubud",
+       "title": "Bali Countryside Cycling Tour (Included Private Transfer & Lunch)",
+       "price": "IDR 690,000",
+       "info": "7 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-activities-parasailing-adventure-jet-ski",
+       "title": "Bali Activities Parasailing Adventure & Jet Ski (Include Private Transfer)",
+       "price": "IDR 890,000",
+       "info": "4 Hours",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "mount-batur-sunrise-trekking",
+       "title": "Mount Batur Sunrise Trekking All Include",
+       "price": "IDR 750,000",
+       "info": "10 Hours",
+       "ribbon": "SPECIAL OFFER"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "rates-vehicles",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/rates-vehicles/",
+   "wpId": 10995,
+   "title": "Rates Vehicles",
+   "documentTitle": "Rates Vehicles Archives - Bali Majesty Tour",
+   "metaDescription": "Make your Bali vacation even more blissful by exploring the island on your own by private air conditioner car and be assisted our driver team",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2024/07/all-car.jpg",
+   "h1": [
+    "Rates Vehicles"
+   ],
+   "lang": "en",
+   "date": "2024-07-05T04:13:41",
+   "modified": "2025-09-14T12:39:37",
+   "featuredImage": "https://balimajestytour.com/wp-content/uploads/2024/07/all-car.jpg",
+   "toursListed": [
+    "bali-private-car-hire",
+    "bali-private-car-hire-2",
+    "hire-bali-driver-toyota-innova",
+    "hire-bali-driver-toyota-hiace"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Rates Vehicles",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "bali-private-car-hire",
+       "title": "Toyota Avanza",
+       "price": "IDR 650,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-private-car-hire-2",
+       "title": "Suzuki APV",
+       "price": "IDR 650,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "hire-bali-driver-toyota-innova",
+       "title": "Toyota Innova",
+       "price": "IDR 950,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "hire-bali-driver-toyota-hiace",
+       "title": "Toyota Hiace Minibus",
+       "price": "IDR 1,200,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ticket",
+   "kind": "tour-category",
+   "url": "https://balimajestytour.com/tour-category/ticket/",
+   "wpId": null,
+   "title": "Ticket Archives - Bali Majesty Tour",
+   "documentTitle": "Ticket Archives - Bali Majesty Tour",
+   "metaDescription": "Discover & Book Your Private Tour, Bali Activities, Tour Packages, Honeymoon Packages & Customize With Your OwnItinerary. Best Rates & Guarantee Services Get Unforgettable Memories Your Holiday Under Our Assist.",
+   "ogImage": "https://balimajestytour.com/wp-content/uploads/2026/03/style4-logo@100x-100-scaled.jpg",
+   "h1": [
+    "Ticket"
+   ],
+   "lang": "en",
+   "date": null,
+   "modified": null,
+   "featuredImage": null,
+   "toursListed": [
+    "mount-batur-sunrise-jeep-tour",
+    "bali-romantic-sunset-dinner-cruise",
+    "nusa-dua-activities-sea-walking",
+    "bali-activity-cycling-ubud",
+    "bali-activities-parasailing-adventure-jet-ski",
+    "mount-batur-sunrise-trekking",
+    "bali-gili-sea-express",
+    "nusa-lembongan-day-activity",
+    "bali-rafting-activities",
+    "bali-atv-ride"
+   ],
+   "youtube": [],
+   "sections": [
+    {
+     "heading": "Category",
+     "level": 3
+    },
+    {
+     "heading": "Ticket",
+     "level": 1,
+     "tours": [
+      {
+       "slug": "mount-batur-sunrise-jeep-tour",
+       "title": "Mount Batur Sunrise Jeep Tour",
+       "price": "IDR 400,000",
+       "info": "8 Hours",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "bali-romantic-sunset-dinner-cruise",
+       "title": "Bali Romantic Sunset Dinner Cruise",
+       "price": "IDR 850,000",
+       "info": "5 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "nusa-dua-activities-sea-walking",
+       "title": "Nusa Dua Underwater Sea Walking Experience",
+       "price": "IDR 750,000",
+       "info": "4 Hours",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-activity-cycling-ubud",
+       "title": "Bali Countryside Cycling Tour (Included Private Transfer & Lunch)",
+       "price": "IDR 690,000",
+       "info": "7 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-activities-parasailing-adventure-jet-ski",
+       "title": "Bali Activities Parasailing Adventure & Jet Ski (Include Private Transfer)",
+       "price": "IDR 890,000",
+       "info": "4 Hours",
+       "ribbon": "BEST SELLER"
+      },
+      {
+       "slug": "mount-batur-sunrise-trekking",
+       "title": "Mount Batur Sunrise Trekking All Include",
+       "price": "IDR 750,000",
+       "info": "10 Hours",
+       "ribbon": "SPECIAL OFFER"
+      },
+      {
+       "slug": "bali-gili-sea-express",
+       "title": "Bali Gili Sea Express (Include Pick Up Services)",
+       "price": "FromIDR 800,000IDR 650,000",
+       "info": "5 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "nusa-lembongan-day-activity",
+       "title": "Nusa Lembongan Activities All Included",
+       "price": "IDR 945,000",
+       "info": "10 Hours",
+       "ribbon": ""
+      },
+      {
+       "slug": "bali-rafting-activities",
+       "title": "Bali Rafting Activities (Include Private Transfer & Lunch)",
+       "price": "IDR 650,000",
+       "info": "6 Hours",
+       "ribbon": "TOP PICK"
+      },
+      {
+       "slug": "bali-atv-ride",
+       "title": "Bali ATV Ride (Included Lunch and Private Transfer)",
+       "price": "IDR 850,000",
+       "info": "5 Hours",
+       "ribbon": "BEST SELLER"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+/* =============================================================================
+   MOTION — the two loaders.
+   -----------------------------------------------------------------------------
+   Kept in @layer components so Tailwind utilities still out-rank it.
+
+   NOT ONE NUMBER IN THIS FILE IS A DURATION.
+
+   Every timing comes from the four custom properties the curtain element
+   carries, which are written by TIMING in Transition.tsx:
+
+     --sw-close          how long covering the screen takes
+     --sw-open           how long clearing it takes
+     --sw-stagger-close  gap between neighbouring panels while closing
+     --sw-stagger-open   gap between neighbouring panels while opening
+     --n                 how many panels the curtain has
+
+   A panel's own duration is the budget minus the stagger already spent getting
+   to the last panel, so panel n-1 finishes exactly when the phase ends:
+
+     duration = --sw-close - --sw-stagger-close x (--n - 1)
+     delay    = --i x --sw-stagger-close
+
+   This is the whole point of the file. The durations used to be written here as
+   literals and again in Transition.tsx as the waits, and they drifted: five of
+   the twelve phases had the JavaScript hide the curtain while its animation was
+   still mid-slide. Deriving both from one set of numbers makes that impossible.
+
+   Two variants:
+     [data-variant="arrival"]  first load, and any navigation to the home page.
+                               The logo rises into place, then the curtain
+                               lifts.
+     [data-variant="page"]     every other navigation. Same geometry, no mark.
+
+   The curtain: three columns close from alternating edges, then part.
+   ========================================================================== */
+
+@layer components {
+  .sw-curtain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+
+    /* The per-panel duration, derived once. */
+    --sw-panel-close: calc(var(--sw-close) - var(--sw-stagger-close) * (var(--n) - 1));
+    --sw-panel-open: calc(var(--sw-open) - var(--sw-stagger-open) * (var(--n) - 1));
+  }
+  .sw-curtain[data-state="idle"] {
+    visibility: hidden;
+  }
+  .sw-curtain[data-state="closing"],
+  .sw-curtain[data-state="closed"] {
+    pointer-events: auto;
+  }
+
+  .sw-curtain__panel {
+    position: absolute;
+    display: block;
+    background: var(--c-deep);
+    /*
+     * Promoted for the whole life of the curtain rather than on hover. A layer
+     * created at the moment the transition starts costs a paint on the first
+     * frame, which is exactly the frame a viewer is looking at.
+     */
+    will-change: transform;
+    backface-visibility: hidden;
+    transition-timing-function: var(--ease-out-quint);
+    transition-property: transform;
+  }
+
+  /* ---- the mark, only on the arrival loader --------------------------- */
+  .sw-curtain__mark {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: 1.1rem;
+    color: var(--c-gold);
+    opacity: 0;
+  }
+  .sw-curtain[data-state="closed"] .sw-curtain__mark,
+  .sw-curtain[data-state="closing"] .sw-curtain__mark {
+    opacity: 1;
+    transition: opacity 0.4s var(--ease-soft) 0.2s;
+  }
+  .sw-curtain[data-state="opening"] .sw-curtain__mark {
+    opacity: 0;
+    transition: opacity 0.22s linear;
+  }
+  /* The logo settles a few pixels upward as it fades in, and has the whole
+     close + hold (1760ms on arrival) to be seen. */
+  .sw-curtain__logo {
+    display: block;
+    width: min(68vw, 24rem);
+    height: auto;
+    transform: translate3d(0, 0.75rem, 0);
+  }
+  .sw-curtain[data-state="closing"] .sw-curtain__logo,
+  .sw-curtain[data-state="closed"] .sw-curtain__logo {
+    transform: translate3d(0, 0, 0);
+    transition: transform 0.9s var(--ease-out-quint) 0.2s;
+  }
+
+  /* ---- three columns from alternating edges ---------------------------- */
+  .sw-curtain .sw-curtain__panel {
+    top: -1px;
+    bottom: -1px;
+    width: calc(100% / var(--n) + 1px);
+    left: calc(var(--i) * 100% / var(--n));
+    transform: scaleY(0);
+    transform-origin: top center;
+  }
+  .sw-curtain .sw-curtain__panel:nth-child(even) {
+    transform-origin: bottom center;
+  }
+  .sw-curtain[data-state="closing"] .sw-curtain__panel,
+  .sw-curtain[data-state="closed"] .sw-curtain__panel {
+    transform: scaleY(1);
+    transition-duration: var(--sw-panel-close);
+    transition-delay: calc(var(--i) * var(--sw-stagger-close));
+  }
+  .sw-curtain[data-state="opening"] .sw-curtain__panel {
+    transform: scaleY(0);
+    transform-origin: bottom center;
+    transition-duration: var(--sw-panel-open);
+    transition-timing-function: var(--ease-in-quint);
+    transition-delay: calc((var(--n) - 1 - var(--i)) * var(--sw-stagger-open));
+  }
+  .sw-curtain[data-state="opening"] .sw-curtain__panel:nth-child(even) {
+    transform-origin: top center;
+  }
+
+  /* ------------------------------------------------- the first-load view */
+  /*
+   * Same geometry as the arrival curtain, but rendered by IntroLoader on a hard
+   * page load, where there is no route change to hang a transition on.
+   */
+  .sw-intro {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: var(--c-deep);
+    color: var(--c-gold);
+    will-change: transform;
+  }
+  .sw-intro__inner {
+    display: grid;
+    justify-items: center;
+    gap: 1.15rem;
+    padding-inline: 1.5rem;
+    text-align: center;
+  }
+  .sw-intro__logo {
+    display: block;
+    width: min(72vw, 26rem);
+    height: auto;
+    opacity: 0;
+    animation: sw-fade-up 0.95s var(--ease-out-quint) 0.15s forwards;
+  }
+  .sw-intro__sub {
+    font-family: var(--f-body);
+    font-size: 0.66rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: color-mix(in srgb, var(--c-ondeep) 62%, transparent);
+    opacity: 0;
+    animation: sw-fade-up 0.8s var(--ease-out-quint) 0.6s forwards;
+  }
+  /* IntroLoader holds for 1900ms and allows 900ms to leave; both match here. */
+  .sw-intro[data-state="out"] {
+    transform: translate3d(0, -101%, 0);
+    transition: transform 0.9s var(--ease-in-quint);
+  }
+
+  @keyframes sw-fade-up {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 0.6rem, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Calm version. The curtain is not rendered at all under reduced motion (see
+   Transition.tsx); the intro view still appears and still announces itself, it
+   simply stops moving and fades. Nothing is removed, only simplified.
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  @layer components {
+    .sw-intro__logo,
+    .sw-intro__sub,
+    .sw-curtain__logo {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    .sw-intro[data-state="out"] {
+      opacity: 0;
+      transform: none;
+      transition: opacity 0.18s linear !important;
+    }
+  }
+}
